@@ -16,7 +16,27 @@
 :is(#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s71,#s72){background:#f8f9fa}
 :is(#s62,#s63,#s69,#s70){background:#fff}
 
+/* ───── 움직임 ─────
+   data-at="0"은 장표에 들어올 때, "1"·"2"는 클릭. --d 지연, --t 길이, --f 시작 자세.
+   UI 화면과 목업은 감싸는 상자에만 data-at을 줘서 통째로 나온다 */
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-at]{--ez:var(--ease);transform:var(--f,translateY(28px));transition:opacity var(--t,600ms) var(--ez),transform var(--t,600ms) var(--ez),filter var(--t,600ms) var(--ez);transition-delay:calc(var(--d,0)*1ms)}
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-fx=fade]{--f:none}
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-fx=scale]{--f:scale(.94)}
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-fx=right]{--f:translateX(60px)}
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-fx=pop]{--f:scale(.6);--ez:cubic-bezier(.3,1.7,.5,1)}
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-fx=x]{--f:scaleX(0)}
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-fx=y]{--f:scaleY(0)}
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-fx=blur]{--f:none;filter:blur(24px)}
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-at].in{opacity:1;transform:none;filter:none}
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76) [data-at]:not(.in){transition-duration:.3s;transition-delay:0s}
+/* 떠난 장표는 다 사라진 뒤 처음 자세로 되돌려, 다시 들어와도 움직임이 처음부터 나온다 */
+:is(#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76):not(.on) [data-at]{opacity:0;transform:var(--f,translateY(28px));transition-duration:0s;transition-delay:.5s}
+:is(#s67,#s68,#s69,#s70,#s71,#s72,#s73) .one{position:absolute}
+/* 선은 길이 방향으로 자라고, 화살촉은 선 끝을 따라간다 */
+:is(#s62,#s63,#s72,#s73) path[data-at].in{transition:transform var(--t) linear calc(var(--d,0)*1ms),opacity 1ms linear calc(var(--d,0)*1ms)}
+
 /* ───── 61 ───── */
+#s61 .bg[data-at]{--f:scale(1.08);opacity:1}
 #s61 .bg{position:absolute;inset:0;background:linear-gradient(159.11deg,#ff8b24 20.21%,#fca944 92.99%)}
 #s61 .big{position:absolute;font-size:250px;font-weight:700;line-height:1.3;letter-spacing:-.04em;color:#fff;white-space:nowrap}
 
@@ -87,10 +107,12 @@
 #s65 .ex{border-radius:32px;background:#2e3135}
 #s65 .sm{font:600 24px/1.45 Pretendard;letter-spacing:-.02em;color:#ff8b24;white-space:nowrap}
 #s65 .lg{left:0;width:100%;text-align:center;font:500 36px/1.45 Pretendard;letter-spacing:-.02em;color:#fff}
+#s65.on .ex.in .plus{animation:s65-plus .7s var(--ease) .6s}
+@keyframes s65-plus{45%{transform:scale(1.9)}}
 
 /* ───── 66 ───── */
 #s66 .glow{left:-102px;top:799px;height:779px}
-#s66 .url{position:absolute;text-align:center;font:400 35px/1.1 Pretendard;letter-spacing:-.02em;color:#000;opacity:.5;text-decoration:none}
+#s66 .url{position:absolute;text-align:center;font:400 35px/1.1 Pretendard;letter-spacing:-.02em;color:rgba(0,0,0,.5);text-decoration:none}
 #s66 .url span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 
 /* ───── 67, 68 ───── */
@@ -99,6 +121,10 @@
 
 /* ───── 69, 70 ───── */
 #s69 .tag{position:absolute;display:flex;align-items:center;justify-content:center;background:#ff9436;font:600 20px/24px Pretendard;color:#fff}
+#s69 .grow{transform-origin:0 0}
+#s69 .grow[data-at].in{transition:transform var(--t) cubic-bezier(.5,0,.15,1),opacity 1ms}
+#s69 .from{transition:opacity .2s}
+#s69 .in .from{opacity:0;transition:opacity .22s .04s}
 
 /* ───── 71 ───── */
 #s71 .scr{position:absolute;overflow:hidden;border-radius:15.27px;background:#fff}
@@ -108,6 +134,12 @@
 #s71 .light{left:-201.66px;top:0;width:699.29px;height:118px;background:linear-gradient(rgba(255,224,191,.4),rgba(255,237,217,0))}
 #s71 .beam{border-radius:3px;background:linear-gradient(#fff,rgba(255,255,255,0))}
 #s71 .shade{left:-202.06px;top:0;width:701.88px;height:438.67px;box-shadow:inset 0 0 58.49px 15.6px rgba(0,0,0,.4)}
+#s71.on .scr.in .green{animation:s71-breathe 3.2s ease-in-out infinite alternate}
+@keyframes s71-breathe{to{opacity:.35;transform:scale(1.05)}}
+#s71 .rays{position:absolute;inset:0;opacity:0;transform:translateY(-118px)}
+#s71 .scr.in .rays{opacity:1;transform:none;transition:opacity 1.2s .5s,transform 1.6s var(--ease) .5s}
+#s71 .shade{opacity:0}
+#s71 .scr.in .shade{opacity:1;transition:opacity 1.6s .6s}
 #s71 .cap{position:absolute;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;color:#fff}
 #s71 .cap h3{height:51px;border:1px solid #f9fafb;border-radius:14px;font:600 22px/49px Pretendard;letter-spacing:-.02em;color:#f9fafb}
 #s71 .cap p{font:400 20px/1.5 Pretendard;letter-spacing:-.02em;white-space:nowrap}
@@ -125,15 +157,19 @@
 
 /* ───── 74, 75, 76 ───── */
 :is(#s74,#s75){background:#222831}
+#s74 .im[data-at]{--ez:cubic-bezier(.22,.7,.25,1)}
+#s74 .im[src*=sun],#s74 .im[data-src*=sun]{opacity:1}
 #s74 :is(.say,.more){position:absolute;left:0;width:1920px;text-align:center}
 #s74 .say{font-size:64px;font-weight:700;line-height:1.45;letter-spacing:-.02em;color:#222831}
 #s74 .more{font:400 40px/1.45 Pretendard;letter-spacing:-.02em;color:#323a44}
 #s75 .eye{position:absolute;width:104px;height:104px;border-radius:50%;background:#464646}
-#s75 .talk{position:absolute}
+#s75.on .eye{animation:s75-blink 1s ease-in-out .3s both}
+@keyframes s75-blink{0%{transform:scaleY(0)}30%{transform:none}50%{transform:none}62%{transform:scaleY(.06)}78%,100%{transform:none}}
+#s75 .talk{position:absolute;transform-origin:0 66%}
 #s75 .talk svg{position:absolute;left:0;top:0}
 #s75 .talk p{position:absolute;text-align:center;font:500 50px/1.45 Pretendard;color:#000}
 #s76{background:#080808;color:#fff}
 #s76 :is(.cls,.who,.end){position:absolute;white-space:pre;letter-spacing:-.02em}
-#s76 .cls{font-size:24px;font-weight:400;line-height:1.4;opacity:.9}
+#s76 .cls{font-size:24px;font-weight:400;line-height:1.4;color:rgba(255,255,255,.9)}
 #s76 .who{font-size:32px;font-weight:700;line-height:1.4}
 #s76 .end{font-size:120px;font-weight:700;line-height:1.35;color:transparent;background:linear-gradient(168.72deg,#ffffff 44.16%,#ff8b24 126.26%);-webkit-background-clip:text;background-clip:text}
