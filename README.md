@@ -28,7 +28,7 @@ npm run setup
 
 ## 장면 만드는 법
 
-`index.html`의 `#stage` 안에 적힌 순서가 발표 순서다. 맡은 자리(인트로 01~30, 중간 31~60, 최종 UI 61~76)에 `<section class="scene">`을 직접 쓰거나, 파일로 나눠 쓴다. 섞어 써도 된다. "준비 중" 한 줄은 실제 장표를 넣을 때 지운다.
+`index.html`의 `#stage` 안에 적힌 순서가 발표 순서다. 맡은 자리(인트로 01~30, 중간 31~60, 최종 UI 61~76)에 `<section class="scene">`을 직접 쓰거나, 파일로 나눠 쓴다. 섞어 써도 된다.
 
 파일로 나누면 장표 하나가 파일 하나다. 맡은 폴더에 `.js` 파일을 만들고 아래처럼 감싼 뒤, 들어갈 자리에 `<script src="폴더/파일.js"></script>` 한 줄을 넣는다.
 
@@ -121,13 +121,14 @@ sh scripts/optimize.sh assets/img/foo.png assets/video/bar.mov
 
 ```
 index.html      장면과 발표 순서
-1-intro/        인트로 장표 파일
 2-middle/       중간 장표 30장과 middle.css
-3-final-ui/     최종 UI 장표 파일
+front1.css      01~15 모양
+front2.css      16~30 모양
+back.css        61~76 모양
 parts.js        중간 장표가 같이 쓰는 조각
 deck.css        공통 모양 + 장면별 모양
 deck.js         넘기기, 단계, 이어지는 요소, 숫자 올리기
-assets/fonts    글꼴(SUIT, Pretendard)과 라이선스. 인터넷이 없어도 보인다
+assets/fonts    글꼴(SUIT, Pretendard, Poppins, Noto Sans KR)과 라이선스. 인터넷이 없어도 보인다
 assets/img      그림(webp, svg)
 assets/video    영상(mp4)
 scripts/        검수(check.mjs), 용량 줄이기(optimize.sh)

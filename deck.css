@@ -6,9 +6,16 @@
 @font-face{font-family:SUIT;font-weight:800;font-display:block;src:url(assets/fonts/suit-extrabold.woff2) format('woff2')}
 @font-face{font-family:SUIT;font-weight:900;font-display:block;src:url(assets/fonts/suit-heavy.woff2) format('woff2')}
 @font-face{font-family:Pretendard;font-weight:400;font-display:block;src:url(assets/fonts/pretendard-regular.woff2) format('woff2')}
+@font-face{font-family:Pretendard;font-weight:400;font-display:block;unicode-range:U+25B3;src:url(assets/fonts/pretendard-triangle.woff2) format('woff2')} /* 위 파일에 없는 △ (14번 표) */
 @font-face{font-family:Pretendard;font-weight:500;font-display:block;src:url(assets/fonts/pretendard-medium.woff2) format('woff2')}
 @font-face{font-family:Pretendard;font-weight:600;font-display:block;src:url(assets/fonts/pretendard-semibold.woff2) format('woff2')}
 @font-face{font-family:Pretendard;font-weight:700;font-display:block;src:url(assets/fonts/pretendard-bold.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:400;font-display:block;src:url(assets/fonts/poppins-regular.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:500;font-display:block;src:url(assets/fonts/poppins-medium.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:600;font-display:block;src:url(assets/fonts/poppins-semibold.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:700;font-display:block;src:url(assets/fonts/poppins-bold.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:800;font-display:block;src:url(assets/fonts/poppins-extrabold.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans KR';font-weight:500;font-display:block;src:url(assets/fonts/noto-sans-kr-medium.woff2) format('woff2')}
 
 /* 색·글꼴은 phew 프로토타입에서 쓰는 값 그대로. 새 값을 만들지 말고 여기 변수만 쓴다 */
 :root{

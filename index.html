@@ -7,6 +7,9 @@
 <link rel="icon" href="assets/favicon.svg">
 <link rel="stylesheet" href="deck.css">
 <link rel="stylesheet" href="2-middle/middle.css">
+<link rel="stylesheet" href="front1.css">
+<link rel="stylesheet" href="front2.css">
+<link rel="stylesheet" href="back.css">
 </head>
 <body>
 <!-- 장표 파일(.js)은 아래에 적힌 그 자리에 장면이 되어 들어간다. <section class="scene"> 을 직접 써도 된다. 위에서 아래가 발표 순서 -->
@@ -14,8 +17,675 @@
 <script src="parts.js"></script>
 <main id="stage">
 
-  <!-- 1. 인트로 01~30: 이 줄을 지우고 여기에 넣는다 -->
-  <script src="1-intro/01-ready.js"></script>
+  <!-- 1. 인트로 01~30. 모양은 front1.css(01~15), front2.css(16~30) -->
+
+  <!-- 01 표지 -->
+  <section class="scene" id="s01">
+    <div class="blob"><div class="blob-in"><img data-src="assets/img/front1/s01-blob.webp" alt="" width="700" height="921"></div></div>
+    <p class="class">사회문화적디자인스튜디오(2)</p>
+    <p class="team">T4  |  박하경  문수인  안가은  오상헌  최영재</p>
+    <div class="logo" role="img" aria-label="phew"></div>
+    <p class="sub">스스로를 밀어붙이는 프리워커에게<br>‘작은 나’를 통한 부드러운 휴식을 제안하는 솔루션</p>
+    <div class="sdg"><img data-src="assets/img/front1/s01-sdg.webp" alt="SDG 8 양질의 일자리와 경제성장" width="1630" height="1152"></div>
+    <div class="ch c1"><img data-src="assets/img/front1/s01-sprite.webp" alt="" width="2021" height="778"></div>
+    <div class="ch c2"><img data-src="assets/img/front1/s01-c2.webp" alt="" width="584" height="915"></div>
+    <div class="ch c3"><img data-src="assets/img/front1/s01-sprite.webp" alt="" width="2021" height="778"></div>
+    <div class="ch c4"><img data-src="assets/img/front1/s01-c4.webp" alt="" width="598" height="916"></div>
+    <div class="ch c5"><img data-src="assets/img/front1/s01-sprite.webp" alt="" width="2021" height="778"></div>
+    <div class="ch c6"><img data-src="assets/img/front1/s01-sprite.webp" alt="" width="2021" height="778"></div>
+    <div class="ch c7"><img data-src="assets/img/front1/s01-c7.webp" alt="" width="566" height="914"></div>
+  </section>
+
+  <!-- 02 목차 -->
+  <section class="scene" id="s02">
+    <img class="bg" data-src="assets/img/front1/s02-bg.svg" alt="" width="2838" height="1789">
+    <p data-at="0" style="--d:0" class="head">Contents</p>
+    <i data-at="0" style="--d:200" class="line"></i>
+    <ol class="toc">
+      <li style="width:177px"><i data-at="0" style="--d:490" class="dot"></i><div data-at="0" style="--d:590" class="tx"><b>Background</b></div></li>
+      <li style="width:229px"><i data-at="0" style="--d:740" class="dot"></i><div data-at="0" style="--d:840" class="tx"><b>Exploration</b><span>Flow&amp;Cultural Model</span><span>Review Matrix</span><span>Positioning Map</span></div></li>
+      <li style="width:221px"><i data-at="0" style="--d:1010" class="dot"></i><div data-at="0" style="--d:1110" class="tx"><b>Understanding</b><span>Workshop</span></div></li>
+      <li style="width:123px"><i data-at="0" style="--d:1240" class="dot"></i><div data-at="0" style="--d:1340" class="tx"><b>Solution</b></div></li>
+      <li style="width:218px"><i data-at="0" style="--d:1470" class="dot"></i><div data-at="0" style="--d:1570" class="tx"><b>Evaluation</b><span>Heuristic Evaluation</span><span>User Test 01</span><span>User Test 02</span></div></li>
+      <li style="width:183px"><i data-at="0" style="--d:1720" class="dot"></i><div data-at="0" style="--d:1820" class="tx"><b>Final Design</b></div></li>
+    </ol>
+  </section>
+
+  <!-- 03 Background 간지 -->
+  <section class="scene" id="s03">
+    <div data-at="0" style="--d:0" class="bg"></div>
+    <h2 data-at="0" style="--d:250" class="word">Background</h2>
+  </section>
+
+  <!-- 04 몰아붙인 적이 있나요 -->
+  <section class="scene" id="s04">
+    <div data-at="0" style="--d:100" class="ph p1"><img data-src="assets/img/front1/s04-p1.webp" alt="링거 사진" width="1290" height="2160"></div>
+    <div data-at="0" style="--d:400" class="ph p2"><img data-src="assets/img/front1/s04-p2.webp" alt="병원 침대에서 링거를 맞는 팔" width="1260" height="2160"></div>
+    <div data-at="0" style="--d:700" class="ph p3"><img data-src="assets/img/front1/s04-p3.webp" alt="39.5도를 가리키는 체온계" width="1290" height="2160"></div>
+    <div class="dim"></div>
+    <p data-at="0" data-fx="blur" style="--d:1100" class="q">무리한 작업으로<br>스스로를 몰아붙인 적이 있나요?</p>
+    <p class="sec">Background</p>
+    <p class="pg">04</p>
+  </section>
+
+  <!-- 05 지은의 하루 -->
+  <section class="scene" data-steps="2" id="s05">
+    <p class="sec">Background</p>
+    <p class="pg">05</p>
+    <h2 data-at="0" style="--d:0" class="title">프리랜서 디자이너 지은의 하루도 마찬가지였어요.</h2>
+    <img data-at="0" style="--d:150" class="cut k1" data-src="assets/img/front1/s05-cut1.webp" alt="마감 날 노트북 앞에서 일을 시작하는 지은" width="1244" height="700">
+    <img data-at="1" style="--d:0" class="cut k2" data-src="assets/img/front1/s05-cut2.webp" alt="점심을 넘기고 모니터 앞에 앉은 지은" width="1244" height="701">
+    <img data-at="2" style="--d:0" class="cut k3" data-src="assets/img/front1/s05-cut3.webp" alt="파일을 넘기고 의자에 기대 지친 지은" width="1244" height="700">
+    <p data-at="0" style="--d:250" class="txt t1">마감 날. 출퇴근 없이 일하는 프리랜서 디자이너 지은은 오늘도 혼자 일을 시작한다.</p>
+    <p data-at="1" style="--d:100" class="txt t2">점심을 대충 넘기고 다시 모니터 앞에 앉는다.<br>쉬면 늦어질까 불안해서다. 그렇게 일에 빠져,<br>목이 뻣뻣해진 것도 알아차리지 못한다.</p>
+    <p data-at="2" style="--d:100" class="txt t3">파일을 넘기고 나서야 몸이 무너지듯 지친 걸 느낀다.<br>"언제 쉬었더라?" 오늘 제대로 쉰 시간은 한 번도 없었다.<br>지은은 또 같은 하루를 시작한다.</p>
+  </section>
+
+  <!-- 06 건강 위험 -->
+  <section class="scene" id="s06">
+    <p class="sec">Background</p>
+    <p class="pg">06</p>
+    <h2 data-at="0" style="--d:0" class="title">이렇게 스스로를 밀어붙이는 근무는 건강에도 위험해요</h2>
+    <div class="cards">
+      <div data-at="0" style="--d:150" class="card">
+        <div class="top">
+          <span class="no">1</span>
+          <p class="head"><em>장시간 노동</em>에 기인한 뇌졸중·허혈성 심장질환으로<br>전세계에서 <em>연간 <span data-count="74.5" data-dec="1">74.5</span>만 명</em>이 사망했어요.</p>
+        </div>
+        <p class="body">주 55시간 이상 근로 집단은 주 35~40시간 대비<br>뇌졸중 위험이 35% 높게 추정됐어요.<br>허혈성 심장질환 사망 위험도 17% 높았어요.</p>
+        <p class="src">WHO · ILO 공동 추정 / 2021</p>
+      </div>
+      <div data-at="0" style="--d:450" class="card">
+        <div class="top">
+          <span class="no">2</span>
+          <p class="head">우리나라에서도 <em>업무상</em><br><em>뇌심혈관질환으로만 <span data-count="408">408</span>명</em>이 사망했어요.</p>
+        </div>
+        <p class="body">2025년 업무상 질병 사망 1,376명 중<br>뇌심혈관질환 사망은 408명이었어요.</p>
+        <p class="src">고용노동부 / 2025 산업재해 현황</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 Problem -->
+  <section class="scene" id="s07">
+    <div class="bgwrap"><div class="bg-in"><img data-src="assets/img/front1/s07-bg.svg" alt="" width="2838" height="1789"></div></div>
+    <p class="sec">Background</p>
+    <p class="pg">07</p>
+    <h2 data-at="0" style="--d:0" class="word">Problem</h2>
+    <p data-at="0" style="--d:150" class="l1">많은 프리워커가 이렇게 일하고 있어요.</p>
+    <p data-at="0" style="--d:500" class="l2">쉬는 시간도 마음대로 정할 수 있는데 왜 쉬지 않을까요?</p>
+    <img data-at="0" data-fx="scale" style="--d:900" class="star" src="assets/img/front1/s07-star.svg" alt="" width="24.75" height="25.44">
+    <img data-at="0" data-fx="scale" style="--d:1050" class="star-s" src="assets/img/front1/s07-star.svg" alt="" width="11" height="11">
+    <p data-at="0" style="--d:1050" class="note">프리워커(Free Worker): 정해진 회사나 조직에 매이지 않고, 자유롭게 일의 방식·시간·장소를 스스로 정하며 일하는 사람을 뜻하는 신조어.<br>프리랜서처럼 여러 일을 하거나, 자신만의 프로젝트·사업을 꾸리며 “회사원”이라는 틀 밖에서 주체적으로 일하는 것이 특징.</p>
+  </section>
+
+  <!-- 08 Exploration 간지 -->
+  <section class="scene" id="s08">
+    <div data-at="0" style="--d:0" class="bg"></div>
+    <h2 data-at="0" style="--d:250" class="word">Exploration</h2>
+  </section>
+
+  <!-- 09 모델 1, 일을 맡기는 쪽 -->
+  <section class="scene" data-steps="1" id="s09">
+    <div data-at="0" data-fx="scale" style="--d:950" class="grp fam"><p class="gt">가족 · 친구</p><p class="gs">· 일 밖의 나를 아는 사람</p><div class="chip o" style="left:30px;top:124px">가족</div><div class="chip o" style="left:158px;top:124px">친구</div></div>
+    <div data-at="0" data-fx="scale" style="--d:950" class="grp peer"><p class="gt">주변 사람</p><div class="gw"><div class="chip g">업계 동료,<br>선후배</div><div class="chip g">SNS 속<br>작업자</div><div class="chip g">일감 주선자</div></div></div>
+    <div data-at="0" data-fx="fade" style="--d:1050" class="legend"><i class="ld"></i><span class="lt">이해관계자    </span><span class="lp"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><span class="lt">문제</span></span></div>
+    <img data-at="0" class="ar dl" data-src="assets/img/front1/fcm-a-l1.svg" alt="" width="373" height="75.67" style="--d:450;left:363px;top:371px">
+    <p data-at="0" class="t18" style="--d:850;left:385px;top:338px">열심히 하는 모습만 봄</p>
+    <img data-at="0" class="ar dl" data-src="assets/img/front1/fcm-a-l2.svg" alt="" width="346.5" height="61.86" style="--d:520;left:363px;top:438.64px">
+    <p data-at="0" class="t18" style="--d:850;left:392px;top:410px">일하는 모습만 보여짐</p>
+    <div data-at="0" class="bt" style="--d:850;left:388px;top:540px;gap:1px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16">지치는 모습을 서로<br>보여주지 않아서<br>바쁨을 당연시하게 됨</p></div>
+    <ul data-at="0" class="bul" style="--d:850;left:424px;top:462px"><li>일감이 끊기지 않게<br>잘하는 모습만 보이고<br>싶어 함</li></ul>
+    <img data-at="0" class="ar dl" data-src="assets/img/front1/fcm-a-l3.svg" alt="" width="538.5" height="106.86" style="--d:590;left:363px;top:582.5px">
+    <p data-at="0" class="t18" style="--d:850;left:392px;top:646px">몸의 신호를 봄</p>
+    <img data-at="0" class="ar dl" data-src="assets/img/front1/fcm-a-l4.svg" alt="" width="492" height="105.1" style="--d:660;left:363px;top:667.9px">
+    <img data-at="0" data-fx="fade" class="ar" data-src="assets/img/front1/fcm-block.svg" alt="" width="18.81" height="45.4" style="--d:850;left:847.13px;top:648.05px;rotate:-4.49deg">
+    <p data-at="0" class="t18" style="--d:850;left:392px;top:736px">기다림, 걱정, 쉬라는 말</p>
+    <img data-at="0" class="ar dl" data-src="assets/img/front1/fcm-a-l5.svg" alt="" width="414.5" height="83.21" style="--d:730;left:363px;top:772.5px">
+    <p data-at="0" class="t18" style="--d:850;left:399px;top:850px">미안함 · 본가에서도 일함</p>
+    <div data-at="0" class="bt" style="--d:850;left:399px;top:878px;gap:0px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16 g">걱정은 해결해 주지 못하고,<br>오히려 부담이 된다</p></div>
+    <p data-at="0" class="t16 g" style="--d:850;left:392px;top:778px">많은 작업양과 지친 몸상태를 보고<br>걱정하며 쉬라고 말한다.</p>
+    <div data-at="1" data-fx="fade" style="--d:0" class="dim"></div>
+    <div data-at="0" style="--d:0" class="ring grow"></div><div data-at="0" style="--d:120" class="reason grow"><p class="rt">이성</p></div><p data-at="0" style="--d:300" class="me">나</p><p data-at="0" style="--d:360" class="mes">일의 시간과 휴식을 스스로 정하는 프리워커</p>
+    <p data-at="0" class="t18 w" style="--d:850;left:1371px;top:683px">24시간 일감을 주고받음</p>
+    <div data-at="0" class="bt" style="--d:850;left:1370px;top:711px;gap:1px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16 w">서로 일하는 시간이 따로<br>정해져 있지 않다.</p></div>
+    <p data-at="0" class="t18 w" style="--d:850;left:1370px;top:857px">일에 맞춰서 오래 일함</p>
+    <div data-at="0" class="bt" style="--d:850;left:1370px;top:885px;gap:0px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16 w">일한 만큼 벌기에, 일감이<br>끊길까 불안해 맞춘다</p></div>
+    <img data-at="0" class="ar w flip dr" data-src="assets/img/front1/fcm-a-r1.svg" alt="" width="406" height="77.87" style="--d:450;left:1188px;top:371px">
+    <img data-at="0" class="ar w flip dr" data-src="assets/img/front1/fcm-a-r2.svg" alt="" width="382" height="65.36" style="--d:520;left:1212px;top:438.64px">
+    <img data-at="0" class="ar w flip dr" data-src="assets/img/front1/fcm-a-r3.svg" alt="" width="400" height="66.24" style="--d:590;left:1194px;top:706.76px">
+    <img data-at="0" class="ar w flip dr" data-src="assets/img/front1/fcm-a-r4.svg" alt="" width="440.5" height="92.71" style="--d:660;left:1153.5px;top:763px">
+    <ul data-at="0" class="bul w" style="--d:850;left:1407px;top:774px"><li>일 관련 연락도 끊김없이<br>24시간 주고받게 된다.</li></ul>
+    <ul data-at="0" class="bul w" style="--d:850;left:1304px;top:475px"><li>일감이 끊기지 않게<br>리뷰를 신경쓰게 됨</li></ul>
+    <ul data-at="0" class="bul w" style="--d:850;left:1304px;top:530px"><li>수익 최대화를 위한 구조로 인해<br>휴식이 손해가 되도록 만든다.</li></ul>
+    <ul data-at="0" class="bul w" style="--d:850;left:1304px;top:309px"><li>일감을 제공하고<br>별점, 리뷰를 받음</li></ul>
+    <div data-at="0" style="--d:240" class="core grow">본성, 체력</div>
+    <div data-at="0" data-fx="scale" style="--d:950" class="ent"><p class="et">일을 맡기는 쪽</p><p class="es">· 일의 범위, 일정, 보수를 정함</p><div class="ec"><div class="chip b sq">발주처</div><div class="chip b">개인 고객</div></div></div>
+    <div data-at="0" data-fx="scale" class="chip b sq plat" style="--d:1000;top:349px">중개 플랫폼</div>
+    <p class="fcm">Flow-Cultural Model</p>
+    <h2 data-at="1" style="--d:200" class="hl">일을 맡기는 쪽과는, 24시간 연락과 별점이<br><b>휴식을 손해로</b> 만드는 구조적인 문제가 있어요</h2>
+    <p class="pg">09</p>
+    <i data-at="1" data-fx="fade" class="glow" style="--d:300;left:-12px;top:304px;width:375px;height:375px"></i>
+    <div data-at="1" class="card" style="--d:350;left:50px;top:250px"><p class="ck">Problem &amp; Insight</p><p class="ch">나 ↔ 일을 맡기는 쪽</p><i class="csp"></i><div class="row"><img data-src="assets/img/front1/fcm-bolt-red.svg" alt="문제" width="16.39" height="20"><p>일감이 오가는 시간이 정해져 있지 않아, 일 연락이 24시간 이어진다.</p></div><div class="row"><img data-src="assets/img/front1/fcm-bolt-red.svg" alt="문제" width="16.39" height="20"><p>별점·리뷰가 다음 일감으로 이어져, 끊기지 않으려 상대에 맞춰 오래 일한다.</p></div><div class="row"><span class="cs"><img data-src="assets/img/front1/fcm-star.svg" alt="인사이트" width="19.02" height="18.09"></span><p>업무 메시지에 빨리 답해야 한다는 압박은 번아웃, 수면의 질 저하와 이어졌다.<span class="src">Barber &amp; Santuzzi (2015), 직장인 대상</span></p></div><div class="row"><span class="cs"><img data-src="assets/img/front1/fcm-star.svg" alt="인사이트" width="19.02" height="18.09"></span><p>평점이 일감을 좌우하는 플랫폼 구조는 불규칙한 시간, 과로, 수면 부족으로 이어질 수 있다.<span class="src">Wood 외 (2019), 원격 플랫폼 노동자 인터뷰 107명 · 설문 679명</span></p></div></div>
+    <p class="sec">User Modeling</p>
+  </section>
+
+  <!-- 10 모델 2, 이성과 본성·체력 -->
+  <section class="scene" id="s10">
+    <div class="ent"><p class="et">일을 맡기는 쪽</p><p class="es">· 일의 범위, 일정, 보수를 정함</p><div class="ec"><div class="chip b sq">발주처</div><div class="chip b">개인 고객</div></div></div>
+    <div class="grp fam"><p class="gt">가족 · 친구</p><p class="gs">· 일 밖의 나를 아는 사람</p><div class="chip o" style="left:30px;top:124px">가족</div><div class="chip o" style="left:158px;top:124px">친구</div></div>
+    <div class="grp peer"><p class="gt">주변 사람</p><div class="gw"><div class="chip g">업계 동료,<br>선후배</div><div class="chip g">SNS 속<br>작업자</div><div class="chip g">일감 주선자</div></div></div>
+    <div class="chip b sq plat" style="top:329px">중개 플랫폼</div>
+    <div class="legend"><i class="ld"></i><span class="lt">이해관계자    </span><span class="lp"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><span class="lt">문제</span></span></div>
+    <p class="t18" style="left:1371px;top:683px">24시간 일감을 주고받음</p>
+    <div class="bt" style="left:1370px;top:711px;gap:1px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16">서로 일하는 시간이 따로<br>정해져 있지 않다.</p></div>
+    <p class="t18" style="left:1370px;top:857px">일에 맞춰서 오래 일함</p>
+    <div class="bt" style="left:1370px;top:885px;gap:0px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16">일한 만큼 벌기에, 일감이<br>끊길까 불안해 맞춘다</p></div>
+    <img class="ar" data-src="assets/img/front1/fcm-a-l1.svg" alt="" width="373" height="75.67" style="left:363px;top:371px">
+    <p class="t18" style="left:385px;top:338px">열심히 하는 모습만 봄</p>
+    <img class="ar" data-src="assets/img/front1/fcm-a-l2.svg" alt="" width="346.5" height="61.86" style="left:363px;top:438.64px">
+    <p class="t18" style="left:392px;top:410px">일하는 모습만 보여짐</p>
+    <div class="bt" style="left:388px;top:540px;gap:1px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16">지치는 모습을 서로<br>보여주지 않아서<br>바쁨을 당연시하게 됨</p></div>
+    <ul class="bul" style="left:424px;top:462px"><li>일감이 끊기지 않게<br>잘하는 모습만 보이고<br>싶어 함</li></ul>
+    <img class="ar flip" data-src="assets/img/front1/fcm-a-r1.svg" alt="" width="406" height="77.87" style="left:1188px;top:371px">
+    <img class="ar flip" data-src="assets/img/front1/fcm-a-r2.svg" alt="" width="382" height="65.36" style="left:1212px;top:438.64px">
+    <ul class="bul" style="left:1407px;top:774px"><li>일 관련 연락도 끊김없이<br>24시간 주고받게 된다.</li></ul>
+    <ul class="bul" style="left:1304px;top:475px"><li>일감이 끊기지 않게<br>리뷰를 신경쓰게 됨</li></ul>
+    <ul class="bul" style="left:1304px;top:530px"><li>수익 최대화를 위한 구조로 인해<br>휴식이 손해가 되도록 만든다.</li></ul>
+    <ul class="bul" style="left:1304px;top:309px"><li>일감을 제공하고<br>별점, 리뷰를 받음</li></ul>
+    <img class="ar" data-src="assets/img/front1/fcm-a-l3.svg" alt="" width="538.5" height="106.86" style="left:363px;top:582.5px">
+    <p class="t18" style="left:392px;top:646px">몸의 신호를 봄</p>
+    <img class="ar" data-src="assets/img/front1/fcm-a-l4.svg" alt="" width="492" height="105.1" style="left:363px;top:667.9px">
+    <img class="ar" data-src="assets/img/front1/fcm-block.svg" alt="" width="18.81" height="45.4" style="left:847.13px;top:648.05px;rotate:-4.49deg">
+    <p class="t18" style="left:392px;top:736px">기다림, 걱정, 쉬라는 말</p>
+    <img class="ar" data-src="assets/img/front1/fcm-a-l5.svg" alt="" width="414.5" height="83.21" style="left:363px;top:772.5px">
+    <p class="t18" style="left:399px;top:850px">미안함 · 본가에서도 일함</p>
+    <div class="bt" style="left:399px;top:878px;gap:0px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16 g">걱정은 해결해 주지 못하고,<br>오히려 부담이 된다</p></div>
+    <p class="t16 g" style="left:392px;top:778px">많은 작업양과 지친 몸상태를 보고<br>걱정하며 쉬라고 말한다.</p>
+    <img class="ar flip" data-src="assets/img/front1/fcm-a-r3.svg" alt="" width="400" height="66.24" style="left:1194px;top:706.76px">
+    <img class="ar flip" data-src="assets/img/front1/fcm-a-r4.svg" alt="" width="440.5" height="92.71" style="left:1153.5px;top:763px">
+    <div class="chip b plat" style="top:349px">중개 플랫폼</div>
+    <div class="dim"></div>
+    <div class="ring"></div><div class="reason"><p class="rt">이성</p><img data-at="0" class="ar pop" data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40" style="--d:900;left:126px;top:98px"><img data-at="0" class="ar pop" data-src="assets/img/front1/fcm-union.svg" alt="" width="13.53" height="22.73" style="--d:950;left:409.98px;top:108.76px;rotate:23.63deg"><p data-at="0" class="t17" style="--d:1000;left:302px;top:105px">불안 · 휴식 거부</p><p data-at="0" class="t16 lh" style="--d:1050;left:302px;top:132px">몸의 신호가 와도,<br>스스로 불안해하며<br>휴식을 거부한다</p></div><p class="me">나</p><p class="mes">일의 시간과 휴식을 스스로 정하는 프리워커</p>
+    <img data-at="0" class="ar up" data-src="assets/img/front1/fcm-v1.svg" alt="" width="14.73" height="129" style="--d:300;left:930.64px;top:402px">
+    <img data-at="0" class="ar down" data-src="assets/img/front1/fcm-v2.svg" alt="" width="14.73" height="122" style="--d:300;left:974.64px;top:402px">
+    <p data-at="0" class="t17 r" style="--d:1000;left:789.5px;top:422px;width:130px">몸의 신호</p>
+    <p data-at="0" class="t16 lh r" style="--d:1050;left:774px;top:449px;width:146px">몸이 아프거나 피로해도<br>대수롭지 않게 여겨<br>신호로 받아들이지 않음</p>
+    <div class="core">본성, 체력</div>
+    <p class="fcm">Flow-Cultural Model</p>
+    <h2 class="hl">스스로 <em>쉬어야만 할 때를 모르고</em>, 불안한 마음에 <b>휴식을 거부해요</b></h2>
+    <p class="pg">10</p>
+    <i data-at="0" data-fx="fade" class="glow" style="--d:1250;left:1534px;top:244px;width:409px;height:409px"></i>
+    <div data-at="0" class="card narrow" style="--d:1300;left:1166px;top:213px"><p class="ck">Problem &amp; Insight</p><p class="ch">이성 ↔ 본성 · 체력</p><i class="csp"></i><div class="row"><img data-src="assets/img/front1/fcm-bolt-red.svg" alt="문제" width="16.39" height="20"><p>몸이 아프거나 피로해도 ‘원래 이 정도는 힘들지’ 하며 신호로 받아들이지<br>않는다.</p></div><div class="row"><img data-src="assets/img/front1/fcm-bolt-red.svg" alt="문제" width="16.39" height="20"><p>신호를 알아차려도, 쉬면 뒤처질까 불안해 스스로 휴식을 거부한다.</p></div><div class="row"><span class="cs"><img data-src="assets/img/front1/fcm-star.svg" alt="인사이트" width="19.02" height="18.09"></span><p>피로가 쌓여도 본인이 느끼는 졸림은 거의 늘지 않아, 스스로는 알아차리기<br>어렵다.<span class="src">Van Dongen 외 (2003), 수면 제한 실험 48명</span></p></div><div class="row"><span class="cs"><img data-src="assets/img/front1/fcm-star.svg" alt="인사이트" width="19.02" height="18.09"></span><p>지친 몸의 신호를 대신 알아차리고 꺼내 줄 존재가 필요하다.</p></div></div>
+    <p class="sec">User Modeling</p>
+  </section>
+
+  <!-- 11 모델 3, 주변인 -->
+  <section class="scene" id="s11">
+    <div class="ent"><p class="et">일을 맡기는 쪽</p><p class="es">· 일의 범위, 일정, 보수를 정함</p><div class="ec"><div class="chip b sq">발주처</div><div class="chip b">개인 고객</div></div></div>
+    <div class="chip b sq plat" style="top:329px">중개 플랫폼</div>
+    <div class="legend"><i class="ld"></i><span class="lt">이해관계자    </span><span class="lp"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><span class="lt">문제</span></span></div>
+    <p class="t18" style="left:1371px;top:683px">24시간 일감을 주고받음</p>
+    <div class="bt" style="left:1370px;top:711px;gap:1px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16">서로 일하는 시간이 따로<br>정해져 있지 않다.</p></div>
+    <p class="t18" style="left:1370px;top:857px">일에 맞춰서 오래 일함</p>
+    <div class="bt" style="left:1370px;top:885px;gap:0px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16">일한 만큼 벌기에, 일감이<br>끊길까 불안해 맞춘다</p></div>
+    <img class="ar flip" data-src="assets/img/front1/fcm-a-r1.svg" alt="" width="406" height="77.87" style="left:1188px;top:371px">
+    <img class="ar flip" data-src="assets/img/front1/fcm-a-r2.svg" alt="" width="382" height="65.36" style="left:1212px;top:438.64px">
+    <ul class="bul" style="left:1407px;top:774px"><li>일 관련 연락도 끊김없이<br>24시간 주고받게 된다.</li></ul>
+    <ul class="bul" style="left:1304px;top:475px"><li>일감이 끊기지 않게<br>리뷰를 신경쓰게 됨</li></ul>
+    <ul class="bul" style="left:1304px;top:530px"><li>수익 최대화를 위한 구조로 인해<br>휴식이 손해가 되도록 만든다.</li></ul>
+    <ul class="bul" style="left:1304px;top:309px"><li>일감을 제공하고<br>별점, 리뷰를 받음</li></ul>
+    <img class="ar flip" data-src="assets/img/front1/fcm-a-r3.svg" alt="" width="400" height="66.24" style="left:1194px;top:706.76px">
+    <img class="ar flip" data-src="assets/img/front1/fcm-a-r4.svg" alt="" width="440.5" height="92.71" style="left:1153.5px;top:763px">
+    <div class="chip b plat" style="top:349px">중개 플랫폼</div>
+    <div class="dim"></div>
+    <div class="ring"></div><div class="reason"><p class="rt">이성</p></div><p class="me">나</p><p class="mes">일의 시간과 휴식을 스스로 정하는 프리워커</p>
+    <div class="core">본성, 체력</div>
+    <img class="ar w" data-src="assets/img/front1/fcm-a-l1.svg" alt="" width="373" height="75.67" style="left:363px;top:371px">
+    <p class="t18 w" style="left:385px;top:338px">열심히 하는 모습만 봄</p>
+    <img class="ar w" data-src="assets/img/front1/fcm-a-l2.svg" alt="" width="346.5" height="61.86" style="left:363px;top:438.64px">
+    <p class="t18 w" style="left:392px;top:410px">일하는 모습만 보여짐</p>
+    <div class="bt" style="left:388px;top:540px;gap:1px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16 w">지치는 모습을 서로<br>보여주지 않아서<br>바쁨을 당연시하게 됨</p></div>
+    <ul class="bul w" style="left:424px;top:462px"><li>일감이 끊기지 않게<br>잘하는 모습만 보이고<br>싶어 함</li></ul>
+    <div class="grp peer"><p class="gt">주변 사람</p><div class="gw"><div class="chip g">업계 동료,<br>선후배</div><div class="chip g">SNS 속<br>작업자</div><div class="chip g">일감 주선자</div></div></div>
+    <p class="fcm">Flow-Cultural Model</p>
+    <h2 class="hl">주변인은 도움을 주지 못해서 스스로 해결해야 했어요</h2>
+    <p class="pg">11</p>
+    <img class="ar w" data-src="assets/img/front1/fcm-a-l3.svg" alt="" width="538.5" height="106.86" style="left:363px;top:582.5px">
+    <p class="t18 w" style="left:392px;top:646px">몸의 신호를 봄</p>
+    <img class="ar w" data-src="assets/img/front1/fcm-a-l4.svg" alt="" width="492" height="105.1" style="left:363px;top:667.9px">
+    <img data-at="0" class="ar hit" data-src="assets/img/front1/fcm-block.svg" alt="" width="18.81" height="45.4" style="--d:800;left:847.13px;top:648.05px;rotate:-4.49deg">
+    <p class="t18 w" style="left:392px;top:736px">기다림, 걱정, 쉬라는 말</p>
+    <img class="ar w" data-src="assets/img/front1/fcm-a-l5.svg" alt="" width="414.5" height="83.21" style="left:363px;top:772.5px">
+    <p class="t18 w" style="left:399px;top:850px">미안함 · 본가에서도 일함</p>
+    <div class="bt" style="left:399px;top:878px;gap:0px"><img data-src="assets/img/front1/fcm-bolt.svg" alt="" width="35.26" height="40"><p class="t16 g w">걱정은 해결해 주지 못하고,<br>오히려 부담이 된다</p></div>
+    <p class="t16 g w" style="left:392px;top:778px">많은 작업양과 지친 몸상태를 보고<br>걱정하며 쉬라고 말한다.</p>
+    <div class="grp fam"><p class="gt">가족 · 친구</p><p class="gs">· 일 밖의 나를 아는 사람</p><div class="chip o" style="left:30px;top:124px">가족</div><div class="chip o" style="left:158px;top:124px">친구</div></div>
+    <i data-at="0" data-fx="fade" class="glow" style="--d:200;left:1534px;top:287px;width:516px;height:516px"></i>
+    <div data-at="0" class="card" style="--d:300;left:1166px;top:213px"><p class="ck">Problem &amp; Insight</p><p class="ch">나 ↔ 주변 사람</p><i class="csp"></i><div class="row"><img data-src="assets/img/front1/fcm-bolt-red.svg" alt="문제" width="16.39" height="20"><p>서로 일하는 모습만 보여 주고 지치는 모습은 감춰, 바쁨을 당연하게 여긴다.</p></div><div class="row"><img data-src="assets/img/front1/fcm-bolt-red.svg" alt="문제" width="16.39" height="20"><p>일감이 사람을 통해 이어지니, 잘하는 모습만 보이고 싶어 한다.</p></div><div class="row"><span class="cs"><img data-src="assets/img/front1/fcm-star.svg" alt="인사이트" width="19.02" height="18.09"></span><p>바쁘고 여가가 없는 사람은 유능하고 찾는 사람이 많다고 여겨진다.<span class="src">Bellezza 외 (2017), 미국 응답자</span></p></div><div class="row"><span class="cs"><img data-src="assets/img/front1/fcm-star.svg" alt="인사이트" width="19.02" height="18.09"></span><p>주변이 모두 바쁘면, 내 업무량이 많다는 것조차 느끼지 못한다.</p></div></div>
+    <div data-at="0" class="card" style="--d:300;left:1166px;top:577px"><p class="ck">Problem &amp; Insight</p><p class="ch">나 ↔ 가족 · 친구</p><i class="csp"></i><div class="row"><img data-src="assets/img/front1/fcm-bolt-red.svg" alt="문제" width="16.39" height="20"><p>지친 몸의 신호를 알아보는 건 가족·친구지만, 걱정과 쉬라는 말은 미안함으로만<br>남는다.</p></div><div class="row"><img data-src="assets/img/front1/fcm-bolt-red.svg" alt="문제" width="16.39" height="20"><p>가족이 기다리면 작업실에선 멈춰도, 본가에 일을 가져가 마저 한다.</p></div><div class="row"><span class="cs"><img data-src="assets/img/front1/fcm-star.svg" alt="인사이트" width="19.02" height="18.09"></span><p>밤에 일할수록 일·생활 균형과 삶의 만족이 낮아진다.<span class="src">Shevchuk 외 (2019), 온라인 프리랜서 4,280명</span></p></div><div class="row"><span class="cs"><img data-src="assets/img/front1/fcm-star.svg" alt="인사이트" width="19.02" height="18.09"></span><p>곁의 사람은 나보다 나에게 더 다정하다. 다만 그 다정함이 일하는 나에게 닿지<br>않는다.<span class="src">Petriglieri 외 (2019), 독립 노동자 65명 인터뷰 중 참여자 발언</span></p></div></div>
+    <p class="sec">User Modeling</p>
+  </section>
+
+  <!-- 12 Painpoint -->
+  <section class="scene" data-steps="1" id="s12">
+    <img class="glow" data-src="assets/img/front1/s12-glow.svg" alt="" width="2879" height="1725">
+    <h2 data-at="0" style="--d:0" class="word">Painpoint</h2>
+    <p class="uxg">UX Goal</p>
+    <img data-at="1" style="--d:0" class="arrow" data-src="assets/img/front1/s12-arrow.svg" alt="" width="100.25" height="18.41">
+    <div class="top">
+      <p data-at="0" style="--d:100" class="lead">서비스가 도울 수 있는 근본 원인, '나를 대하는 방식'에 집중하면 이런 문제가 있었어요.</p>
+      <div class="pains">
+        <div data-at="0" style="--d:250" class="pain">쉬는 시간이 손해처럼<br>느껴지고 불안해요</div>
+        <div data-at="0" style="--d:370" class="pain">쉴 때를 몰라요.<br>쉬어야 하는 때도, 쉬면 좋은 때도.</div>
+      </div>
+    </div>
+    <div data-at="1" style="--d:250" class="sol s1">
+      <div class="sh"><p class="k">내재적 동기</p><p class="t">쉬라고 시키지 않고,<br>스스로 쉬고 싶어지게 해요</p></div>
+      <div class="ev">
+        <p class="eh">불안한 일일수록, 강요보다 스스로 선택하게 할 때<br>덜 불안해하고 실제로 행동해요.</p>
+        <p class="eb">치과 치료가 불안한 사람도, 의사가 선택을 존중하면 덜 불안해하고<br>치과에 더 잘 갔어요.</p>
+        <p class="es">Halvari 외(2010), Motivation and Emotion</p>
+      </div>
+    </div>
+    <div data-at="1" style="--d:370" class="sol s2">
+      <div class="sh"><p class="k">상태 맞춤 추천</p><p class="t">내 상태를 알리고,<br>흐름에 맞게 휴식을 추천해요</p></div>
+      <div class="ev">
+        <p class="eh">지친 건 스스로 알기 어려워서,<br>일이 끊기는 순간에 알려 줘야 해요.</p>
+        <p class="eb">피로가 쌓여도 느끼는 졸림은 거의 늘지 않았고, 휴식을 작업 전환점에 제안하면 짜증과 방해가 줄었어요.</p>
+        <p class="es">Van Dongen 외(2003), Sleep · Iqbal &amp; Bailey(2008), CHI</p>
+      </div>
+    </div>
+    <p class="pg">12</p>
+  </section>
+
+  <!-- 13 Our Goal -->
+  <section class="scene" data-steps="1" id="s13">
+    <img data-at="1" style="--d:0" class="sun" data-src="assets/img/front1/s13-sun.svg" alt="" width="2508" height="1581">
+    <div class="pinw"><img data-at="1" style="--d:100" class="pin" data-src="assets/img/front1/s13-pin.svg" alt="" width="21.33" height="115.67"></div>
+    <p data-at="0" style="--d:450" class="ps">쉬는 순간도 혼자 정해야 해서,<br>“조금만 더”라는 목소리가 지친 몸의 신호를 이기고<br>몸이 한계에 이르러서야 멈추는 프리워커</p>
+    <p data-at="1" style="--d:300" class="goal">프리워커들이 지치기 전에 <b>자신의 상태를 알아차리고</b><br><b>스스로 휴식을 선택하도록</b> 돕는 서비스가 필요해요</p>
+    <p class="sec">Problem Statement</p>
+    <h2 data-at="0" style="--d:300" class="word">Our Goal</h2>
+    <p class="pg">13</p>
+  </section>
+
+  <!-- 14 기존 서비스 비교표 -->
+  <section class="scene" id="s14">
+    <h2 data-at="0" style="--d:0" class="title"><span>기존 서비스들은 사용자의 상태를 깨닫게하기 보다는</span><span><em>정해진 시간에 따라 정해진 제안</em>만 했어요.</span></h2>
+    <div class="tbl">
+    <div data-at="0" data-fx="fade" style="--d:100" class="frame">
+      <i class="pink"></i>
+      <p class="hd" style="left:570px;width:304px">언제 알리나</p>
+      <p class="hd" style="left:882px;width:304px">얼마나 부드럽게</p>
+      <p class="hd k" style="left:1194px;width:304px">휴식의 길이</p>
+      <p class="hd k" style="left:1506px;width:148px">트래킹</p>
+      <i class="strip"></i>
+      <p class="sub" style="left:566px">사용자의 흐름에<br>맞춰 제안</p>
+      <p class="sub" style="left:722px">일정에 맞춰<br>끼움</p>
+      <p class="sub" style="left:878px">부드럽게<br>제안함</p>
+      <p class="sub" style="left:1034px">사용자가<br>선택함</p>
+      <p class="sub n" style="left:1190px">짧은 휴식</p>
+      <p class="sub n" style="left:1346px">긴 휴식</p>
+      <p class="sub n" style="left:1502px">활동 · 몸 상태<br>트래킹</p>
+      <i class="hr" style="top:571px"></i>
+      <i class="hr" style="top:657px"></i>
+      <i class="hr" style="top:819px"></i>
+      <i class="hr" style="top:943px"></i>
+    </div>
+    <div data-at="0" style="--d:250" class="grp g1">
+      <div class="icg" style="top:343px;height:228px"><img data-src="assets/img/front1/s14-icons.webp" alt="" width="108" height="1180" style="top:0px"></div>
+      <i class="gbar" style="top:341px;height:222px"></i><p class="glab" style="top:436px">시간 알림<br>강제 휴식</p>
+      <div class="row" style="top:345px"><p class="nm" style="left:356px;top:4px">Stretchly</p><span class="d" style="left:566px">×</span><span class="g" style="left:722px">×</span><span class="g" style="left:878px">△</span><span class="g" style="left:1034px">△</span><span class="d" style="left:1190px">○</span><span class="g" style="left:1346px">△</span><span class="g" style="left:1502px">△</span></div>
+      <div class="row" style="top:383px"><p class="nm" style="left:356px;top:4px">Workrave</p><span class="d" style="left:566px">×</span><span class="g" style="left:722px">×</span><span class="g" style="left:878px">×</span><span class="g" style="left:1034px">△</span><span class="d" style="left:1190px">○</span><span class="d" style="left:1346px">○</span><span class="d" style="left:1502px">○</span></div>
+      <div class="row" style="top:421px"><p class="nm" style="left:356px;top:4px">Time Out</p><span class="d" style="left:566px">×</span><span class="g" style="left:722px">△</span><span class="g" style="left:878px">△</span><span class="d" style="left:1034px">○</span><span class="d" style="left:1190px">○</span><span class="d" style="left:1346px">○</span><span class="g" style="left:1502px">△</span></div>
+      <div class="row" style="top:459px"><p class="nm" style="left:376px;top:4px">메이퇀 · 어러머</p><span class="g" style="left:566px">△</span><span class="g" style="left:722px">×</span><span class="g" style="left:878px">×</span><span class="g" style="left:1034px">×</span><span class="g" style="left:1190px">×</span><span class="d" style="left:1346px">○</span><span class="d" style="left:1502px">○</span></div>
+      <div class="row" style="top:497px"><p class="nm" style="left:356px;top:4px">EyeLeo</p><span class="d" style="left:566px">×</span><span class="g" style="left:722px">×</span><span class="g" style="left:878px">△</span><span class="g" style="left:1034px">△</span><span class="d" style="left:1190px">○</span><span class="g" style="left:1346px">△</span><span class="g" style="left:1502px">×</span></div>
+      <div class="row" style="top:535px"><p class="nm" style="left:356px;top:4px">LookAway</p><span class="d" style="left:566px">×</span><span class="g" style="left:722px">△</span><span class="g" style="left:878px">△</span><span class="d" style="left:1034px">○</span><span class="d" style="left:1190px">○</span><span class="g" style="left:1346px">△</span><span class="d" style="left:1502px">○</span></div>
+    </div>
+    <div data-at="0" style="--d:400" class="grp g2">
+      <div class="icg" style="top:571px;height:86px"><img data-src="assets/img/front1/s14-icons.webp" alt="" width="108" height="1180" style="top:-228px"></div>
+      <i class="gbar" style="top:579px;height:70px"></i><p class="glab" style="top:598px">일정에<br>끼우기</p>
+      <div class="row" style="top:583px"><p class="nm" style="left:356px;top:4px">Reclaim.ai</p><span class="g" style="left:566px">○</span><span class="d" style="left:722px">○</span><span class="d" style="left:878px">○</span><span class="d" style="left:1034px">○</span><span class="g" style="left:1190px">△</span><span class="d" style="left:1346px">○</span><span class="g" style="left:1502px">×</span></div>
+      <div class="row" style="top:621px"><p class="nm" style="left:356px;top:4px">Sunsama</p><span class="d" style="left:566px">×</span><span class="d" style="left:722px">○</span><span class="d" style="left:878px">○</span><span class="d" style="left:1034px">○</span><span class="d" style="left:1190px">○</span><span class="d" style="left:1346px">○</span><span class="g" style="left:1502px">△</span></div>
+    </div>
+    <div data-at="0" style="--d:550" class="grp g3">
+      <div class="icg" style="top:657px;height:162px"><img data-src="assets/img/front1/s14-icons.webp" alt="" width="108" height="1180" style="top:-314px"></div>
+      <i class="gbar" style="top:665px;height:146px"></i><p class="glab n" style="top:724px">캐릭터가<br>휴식유도</p>
+      <div class="row" style="top:669px"><p class="nm" style="left:356px;top:4px">Pawse</p><span class="d" style="left:566px">×</span><span class="g" style="left:722px">×</span><span class="g" style="left:878px">△</span><span class="d" style="left:1034px">○</span><span class="d" style="left:1190px">○</span><span class="d" style="left:1346px">○</span><span class="g" style="left:1502px">×</span></div>
+      <div class="row" style="top:707px"><p class="nm" style="left:356px;top:4px">Yappie</p><span class="g" style="left:566px">△</span><span class="g" style="left:722px">×</span><span class="d" style="left:878px">○</span><span class="d" style="left:1034px">○</span><span class="d" style="left:1190px">○</span><span class="g" style="left:1346px">×</span><span class="g" style="left:1502px">△</span></div>
+      <div class="row" style="top:745px"><p class="nm" style="left:356px;top:4px">Stiff</p><span class="g" style="left:566px">×</span><span class="g" style="left:722px">△</span><span class="g" style="left:878px">△</span><span class="d" style="left:1034px">○</span><span class="d" style="left:1190px">○</span><span class="g" style="left:1346px">×</span><span class="g" style="left:1502px">×</span></div>
+      <div class="row" style="top:783px"><p class="nm" style="left:356px;top:4px">Finch</p><span class="g" style="left:566px">×</span><span class="g" style="left:722px">×</span><span class="d" style="left:878px">○</span><span class="d" style="left:1034px">○</span><span class="g" style="left:1190px">△</span><span class="g" style="left:1346px">×</span><span class="g" style="left:1502px">×</span></div>
+    </div>
+    <div data-at="0" style="--d:700" class="grp g4">
+      <div class="icg" style="top:819px;height:114px"><img data-src="assets/img/front1/s14-icons.webp" alt="" width="108" height="1180" style="top:-476px"></div>
+      <i class="gbar" style="top:827px;height:108px"></i><p class="glab n" style="top:867px">몸 상태<br>트래킹</p>
+      <div class="row" style="top:831px"><p class="nm" style="left:356px;top:4px">Apple Watch 일어서기</p><span class="d" style="left:566px">×</span><span class="g" style="left:722px">×</span><span class="d" style="left:878px">○</span><span class="g" style="left:1034px">△</span><span class="d" style="left:1190px">○</span><span class="g" style="left:1346px">×</span><span class="d" style="left:1502px">○</span></div>
+      <div class="row" style="top:869px"><p class="nm" style="left:356px;top:4px">Garmin 바디 배터리 · 휴식 알림</p><span class="g" style="left:566px">○</span><span class="g" style="left:722px">×</span><span class="d" style="left:878px">○</span><span class="g" style="left:1034px">△</span><span class="d" style="left:1190px">○</span><span class="g" style="left:1346px">△</span><span class="d" style="left:1502px">○</span></div>
+      <div class="row" style="top:907px"><p class="nm" style="left:356px;top:4px">Oura 준비도 점수 · 휴식 모드</p><span class="g" style="left:566px">○</span><span class="g" style="left:722px">×</span><span class="d" style="left:878px">○</span><span class="d" style="left:1034px">○</span><span class="g" style="left:1190px">×</span><span class="d" style="left:1346px">○</span><span class="d" style="left:1502px">○</span></div>
+    </div>
+    </div>
+    <div class="mine"><img data-at="0" style="--d:850" data-src="assets/img/front1/s14-phew.webp" alt="phew" width="328" height="114"><i data-at="0" style="--d:850" class="box"></i><span data-at="0" style="--d:1500;left:566px">○</span><span data-at="0" style="--d:1620;left:722px">○</span><span data-at="0" style="--d:1740;left:878px">○</span><span data-at="0" style="--d:1860;left:1034px">○</span><span data-at="0" style="--d:1980;left:1190px">○</span><span data-at="0" style="--d:2100;left:1346px">○</span><span data-at="0" style="--d:2220;left:1502px">○</span></div>
+    <p class="sec">Background</p>
+    <p class="pg">14</p>
+  </section>
+
+  <!-- 15 포지셔닝 맵 -->
+  <section class="scene" id="s15">
+    <p class="fcm">Positioning Map</p>
+    <h2 class="title"><em>내 상태에 맞게, 내재적 동기를 유도하는 도구</em>는 비어 있어요.</h2>
+    <i class="board"></i>
+    <i data-at="0" style="--d:2000" class="zone"></i>
+    <img data-at="0" style="--d:150" class="ax-h" data-src="assets/img/front1/s15-axis-h.svg" alt="" width="1321.94" height="14">
+    <img data-at="0" style="--d:150" class="ax-v" data-src="assets/img/front1/s15-axis-v.svg" alt="" width="14" height="768.94">
+    <p data-at="0" data-fx="fade" class="ax b" style="--d:650;left:980px;top:237px">내재적 동기 유도</p>
+    <p data-at="0" data-fx="fade" class="ax d" style="--d:650;left:1147px;top:248px">직접 시키지 않고, 지키고 싶은 대상을 통해 사용자가 스스로 하고 싶게 만들어요.</p>
+    <p data-at="0" data-fx="fade" class="ax b" style="--d:650;left:976px;top:984px">외재적 동기 유도</p>
+    <p data-at="0" data-fx="fade" class="ax d" style="--d:650;left:1143px;top:994px">알림 · 지시 · 강제로 지금 바로 행동하게 해요. (예: 일어서기 알림, 화면 가리기)</p>
+    <p data-at="0" data-fx="fade" class="ax b r" style="--d:650;right:1640px;top:610px">고정적인</p>
+    <p data-at="0" data-fx="fade" class="ax d r" style="--d:650;right:1640px;top:650px">정해진 시간 · 규칙대로 알리고,<br>강제로 일어나게 하거나 화면을 가려요.</p>
+    <p data-at="0" data-fx="fade" class="ax b" style="--d:650;left:1640px;top:610px">유기적인</p>
+    <p data-at="0" data-fx="fade" class="ax d" style="--d:650;left:1640px;top:650px">일의 흐름에 맞춰 휴식을 권하고,<br>쉴지 말지는 사용자가 정해요.</p>
+    <p data-at="0" style="--d:2300" class="zt">유기적 · 내재적 동기</p>
+    <div class="app"><span data-at="0" class="ic" style="--d:850;left:506px;top:825px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-0px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:950;left:504px;top:875px">Stretchly</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:930;left:611px;top:825px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-46px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1030;left:577px;top:875px">Apple Watch 일어서기</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1010;left:813px;top:323px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-92px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1110;left:818.5px;top:373px">Forest</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1090;left:497px;top:639px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-230px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1190;left:504px;top:689px">열품타</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1170;left:677px;top:399px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-276px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1270;left:665px;top:449px">Focus Friend</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1250;left:938px;top:329px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-322px"></span><p data-at="0" data-fx="fade" class="nm c" style="--d:1350;left:938px;top:379px">Finch</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1330;left:1207px;top:599px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-368px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1430;left:1204.5px;top:649px">Sunsama</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1410;left:1307px;top:759px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-414px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1510;left:1302px;top:809px">Reclaim.ai</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1490;left:907px;top:649px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-460px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1590;left:880px;top:699px">Breakthru (회사 팀)</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1570;left:437px;top:499px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-506px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1670;left:429.5px;top:549px">Focusmate</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1650;left:724px;top:827px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-552px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1750;left:721px;top:877px">Workrave</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1730;left:577px;top:719px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-598px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1830;left:575px;top:769px">Time Out</p></div>
+    <div class="app"><span data-at="0" class="ic" style="--d:1810;left:363px;top:871px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-138px"></span><span data-at="0" class="ic" style="--d:1810;left:413px;top:871px"><img data-src="assets/img/front1/s15-icons.webp" alt="" width="644" height="46" style="left:-184px"></span><p data-at="0" data-fx="fade" class="nm" style="--d:1910;left:375px;top:921px">메이퇀 · 어러머</p></div>
+    <div data-at="0" style="--d:2350" class="sym"><img data-src="assets/img/front1/s15-sym-bg.svg" alt="phew" width="88" height="88"><img class="mk" data-src="assets/img/front1/s15-sym.svg" alt="" width="57.75" height="45.65"></div>
+    <p data-at="0" style="--d:2650" class="zd">일의 흐름을 따라,<br>스스로 쉬고 싶게</p>
+    <p class="sec">Background</p>
+    <p class="pg">15</p>
+  </section>
+
+  <!-- 앞단 B 16~30. 그림은 피그마에서 2배로 뽑음 -->
+
+  <!-- 16 가설 -->
+  <section class="scene" id="s16">
+    <p class="lb">Background</p><p class="pg">16</p>
+    <h2 class="hy" data-fly="hy" data-at="0" data-fx="blur" style="position:absolute;margin:0;font-family:Poppins,sans-serif;font-weight:500;line-height:1.45;letter-spacing:-.03em;white-space:nowrap;color:transparent;background:linear-gradient(#FF8B24,#FFF1A8 118.3%);-webkit-background-clip:text;background-clip:text;font-size:100px;left:694.5px;top:373px">Hypothesis</h2>
+    <p class="st" data-fly="st" data-at="0" style="--d:450;position:absolute;width:1188px;margin:0;font-family:SUIT,sans-serif;font-size:44px;font-weight:700;line-height:1.35;letter-spacing:-.02em;color:#000;text-align:center;left:366px;top:550px">'아기 때의 나'를 닮은 캐릭터가 나의 선택에 따라 지친 상태를 보여 주면,<br>스스로 쉬고 싶은 마음(내재적 동기)이 생길 거라고 생각했어요.</p>
+  </section>
+
+  <!-- 17 가설의 근거 -->
+  <section class="scene" id="s17">
+    <i class="gl"></i>
+    <p class="lb">Background</p><p class="pg">17</p>
+    <h2 class="hy" data-fly="hy" style="position:absolute;margin:0;font-family:Poppins,sans-serif;font-weight:500;line-height:1.45;letter-spacing:-.03em;white-space:nowrap;color:transparent;background:linear-gradient(#FF8B24,#FFF1A8 118.3%);-webkit-background-clip:text;background-clip:text;font-size:64px;left:790px;top:88.5px">Hypothesis</h2>
+    <p class="st" data-fly="st" style="position:absolute;width:1188px;margin:0;font-family:SUIT,sans-serif;font-size:44px;font-weight:700;line-height:1.35;letter-spacing:-.02em;color:#000;text-align:center;left:366px;top:201.5px">'아기 때의 나'를 닮은 캐릭터가 나의 선택에 따라 지친 상태를 보여 주면,<br>스스로 쉬고 싶은 마음(내재적 동기)이 생길 거라고 생각했어요.</p>
+    <p class="sub" data-at="0" style="top:474px">이렇게 내재적 동기를 유도할 수 있어요</p>
+    <div class="cd" data-at="0" style="--d:150;left:241px;width:707px">
+      <p class="no">근거 1</p>
+      <p class="tt">나의 선택에 따라 상태가 달라지는 캐릭터가<br>건강한 선택을 유도해요</p>
+      <p class="bd">사용자가 먹는 음식을 캐릭터가 함께 먹고 상태가 바뀌자,<br>사용자는 불건강한 음식을 피하고 건강한 음식을 먹고자 했어요.</p>
+      <p class="sr">Byrne 외 (2012), Caring for Mobile Phone-Based Virtual Pets<br>Can Influence Youth Eating Behaviors</p>
+    </div>
+    <div class="cd" data-at="0" style="--d:300;left:972px;width:708px">
+      <p class="no">근거 2</p>
+      <p class="tt">지친 상태를 은유해 보여주는 것만으로도<br>휴식이 유도돼요</p>
+      <p class="bd">오래 앉아 있을수록 구부정해지는 책상 위 조형물이<br>사람들의 몸을 일으키고 쉬게 하는 효과가 있었어요.</p>
+      <p class="sr">Jafarinaimi 외 (2005), Breakaway: An Ambient Display Designed to Change Human<br>Behavior (CHI EA)</p>
+    </div>
+  </section>
+
+  <!-- 18 효과가 커지는 조건 -->
+  <section class="scene" id="s18">
+    <p class="lb">Background</p><p class="pg">18</p>
+    <h2 class="hy" data-fly="hy" style="position:absolute;margin:0;font-family:Poppins,sans-serif;font-weight:500;line-height:1.45;letter-spacing:-.03em;white-space:nowrap;color:transparent;background:linear-gradient(#FF8B24,#FFF1A8 118.3%);-webkit-background-clip:text;background-clip:text;font-size:64px;left:790px;top:88.5px">Hypothesis</h2>
+    <p class="st" data-fly="st" style="position:absolute;width:1188px;margin:0;font-family:SUIT,sans-serif;font-size:44px;font-weight:700;line-height:1.35;letter-spacing:-.02em;color:#000;text-align:center;left:366px;top:201.5px">'아기 때의 나'를 닮은 캐릭터가 나의 선택에 따라 지친 상태를 보여 주면,<br>스스로 쉬고 싶은 마음(내재적 동기)이 생길 거라고 생각했어요.</p>
+    <i class="gl"></i>
+    <p class="sub" data-at="0" style="top:490px">이 효과는 아래에 따라 강화돼요</p>
+    <div class="cd" data-at="0" style="--d:150;left:220px">
+      <p class="tt"><span>나를 닮은 캐릭터</span>일수록</p>
+      <p class="bd">나를 반영한 캐릭터에 더 높은 애착을 느끼고,<br>애착이 생길 가능성도 더 높았어요.</p>
+      <p class="sr">Ramsay, Jin, Maes, Picard,<br>Virtual Pets and Virtual Selves as Exercise Motivation Tools (MIT Media Lab)</p>
+    </div>
+    <div class="cd" data-at="0" style="--d:300;left:972px">
+      <p class="tt"><span>아기 같은 특징</span>이 강할수록</p>
+      <p class="bd">아기 같은 특징(베이비 스키마)이 강할수록 더 귀엽게<br>느끼고, 돌보고 싶은 마음도 더 강해졌어요.</p>
+      <p class="sr">Glocker 외 (2009), Baby Schema in Infant Faces Induces Cuteness<br>Perception and Motivation for Caretaking in Adults (Ethology)</p>
+    </div>
+  </section>
+
+  <!-- 19 누가 · 언제 · 무엇을 -->
+  <section class="scene" id="s19" data-steps="2">
+    <i class="fd"></i>
+    <p class="lb">Total Insight</p><p class="pg">19</p>
+    <p class="k" data-at="0" style="top:131px">WHO</p><p class="s" data-at="0" style="--d:100;left:836px;top:122px">나를 닮은 작은 나가,</p>
+    <p class="k" data-at="1" style="top:206px">WHEN</p><p class="s" data-at="1" style="--d:100;left:901px;top:197px">지친 순간에,</p>
+    <p class="k" data-at="2" style="top:281px">WHAT</p><p class="s" data-at="2" style="--d:100;left:771px;top:272px">따라 할 수 있는 휴식을 건네요</p>
+    <div class="col" style="left:63px">
+      <p class="ch" data-at="0" style="--d:250">누가</p><i class="ln" data-at="0" style="--d:500"></i>
+      <div class="cd" data-at="0" style="--d:750"><p class="tt">아기 때의 나를 닮은<br>작은 나가</p><p class="bd" style="width:487px">나를 닮으면서도 베이비 스키마가 센 캐릭터가<br>애착을 높여서 효과를 극대화할 것으로 기대했어요.</p></div>
+    </div>
+    <div class="col" style="left:670px">
+      <p class="ch" data-at="1" style="--d:250">언제</p><i class="ln" data-at="1" style="--d:500"></i>
+      <div class="cd" data-at="1" style="--d:750"><p class="tt">몸과 작업의 상태에 맞게<br>진짜 휴식이 필요한 순간에</p><p class="bd" style="width:494px">몰입 중엔 움직임으로만 상태를 보여 주고,<br>업무가 전환되는 순간에 짧게 말을 건네요.</p></div>
+    </div>
+    <div class="col" style="left:1277px">
+      <p class="ch" data-at="2" style="--d:250">무엇을</p><i class="ln" data-at="2" style="--d:500"></i>
+      <div class="cd" data-at="2" style="--d:750"><p class="tt">상태를 작은 나를 통해 보여줘<br>스스로 쉬고자 하도록</p><p class="bd" style="width:487px">나의 상태를 시각적으로 보이는 작은 나의 상태로 보여<br>줌으로써 휴식에 대한 내재적 동기를 자극해요.</p></div>
+    </div>
+  </section>
+
+  <!-- 20 Understanding 간지 -->
+  <section class="scene" id="s20">
+    <i class="bg"></i>
+    <h1 class="big" data-at="0" style="--d:150;right:189px;top:707px">Understanding</h1>
+  </section>
+
+  <!-- 21 워크숍 사진 -->
+  <section class="scene" id="s21">
+    <div class="ph" data-at="0" style="left:0"><span><img data-src="assets/img/front2/s21-left.webp" alt="" width="960" height="1080"></span></div>
+    <div class="ph r" data-at="0" style="left:960px"><span><img data-src="assets/img/front2/s21-right.webp" alt="" width="960" height="1080"></span></div>
+    <i class="dim"></i>
+    <p class="lb">Workshop</p><p class="pg">21</p>
+    <h2 class="hd" data-at="0" style="--d:800">마감에 맞춰 혼자 일해 본 사람들에게<br>작은 나를 직접 보여 주고 물었어요</h2>
+  </section>
+
+  <!-- 22 워크숍 결과 1 -->
+  <section class="scene" id="s22" data-steps="1">
+    <i class="fd"></i>
+    <p class="lb">Workshop</p><p class="pg">22</p>
+    <h2 class="hd" data-at="0">‘작은 나’가 아기의 모습일 때 효과적일 것이라는<br>우리의 예상과는 다른 결과가 나왔어요</h2>
+    <div class="ch" data-at="0" data-fx="scale" style="--d:200;left:1082px;top:184px"><img data-src="assets/img/front2/s22-1.webp" alt="" style="left:12px;top:12px;width:308px;height:308px"><p style="top:330px">1번</p></div>
+    <div class="ch" data-at="0" data-fx="scale" style="--d:330;left:1428px;top:184px"><img data-src="assets/img/front2/s22-2.webp" alt="" style="left:12px;top:12px;width:308px;height:308px"><p style="top:333px">7번</p></div>
+    <div class="ch ln" data-at="0" data-fx="scale" style="--d:460;left:1083px;top:581px"><img data-src="assets/img/front2/s22-3.webp" alt="" style="left:13px;top:13px;width:306px;height:306px"><p style="top:329px">10번</p></div>
+    <div class="ch ln" data-at="0" data-fx="scale" style="--d:590;left:1428px;top:581px"><img data-src="assets/img/front2/s22-4.webp" alt="" style="left:13px;top:13px;width:306px;height:306px"><p style="top:329px">14번</p></div>
+    <div class="cd" data-at="1" style="left:268px">
+      <i class="hl" data-at="1" style="--d:450;left:30px;top:56px;width:264px"></i>
+      <p class="tt">나를 닮은 아기의 모습은<br>공감되지 않았어요</p>
+      <div class="bb" data-at="1" style="--d:700;top:152px"><p style="width:424px">너무 아기 같으면 감정이 과하게 다가와 몰입이 안 되고,<br>자기연민이 심해질 것 같아요.</p><i>1조 공통</i></div>
+      <div class="bb" data-at="1" style="--d:980;top:307px"><p>사실적인 모습은 너무 불쾌해요.</p><i>1조 공통 · 2조에서도 3명이 불쾌한 골짜기 언급</i></div>
+      <div class="bb" data-at="1" style="--d:1260;top:433px"><p>작은 나보다 양육의 인상이 더 많이 느껴져요.</p><i>1조</i></div>
+    </div>
+  </section>
+
+  <!-- 23 워크숍 결과 2 -->
+  <section class="scene" id="s23" data-steps="1">
+    <i class="fd"></i>
+    <p class="lb">Workshop</p><p class="pg">23</p>
+    <h2 class="hd" data-at="0">상태와 함께 단순히 쉬자는 말만 했을 때<br>납득하지 못하고 반발</h2>
+    <img class="im" data-at="0" data-fx="scale" data-src="assets/img/front2/s23-1.webp" alt="" style="--d:200;left:1066px;top:235px">
+    <img class="im" data-at="0" data-fx="scale" data-src="assets/img/front2/s23-2.webp" alt="" style="--d:330;left:1423.9px;top:235px">
+    <img class="im" data-at="0" data-fx="scale" data-src="assets/img/front2/s23-3.webp" alt="" style="--d:460;left:1066px;top:630px">
+    <img class="im" data-at="0" data-fx="scale" data-src="assets/img/front2/s23-4.webp" alt="" style="--d:590;left:1423.9px;top:630px">
+    <div class="cd" data-at="1" style="left:251px">
+      <i class="hl" data-at="1" style="--d:450;left:32px;top:99px;width:85px"></i>
+      <p class="tt">쉬라는 말과 슬픈 모습 모두<br>거부감을 샀어요.</p>
+      <div class="bb" data-at="1" style="--d:700;top:152px"><p>작은 애가 쉬라고 하면 나를 가르치는 기분이에요.</p><i>2조</i></div>
+      <div class="bb" data-at="1" style="--d:980;top:264px"><p>슬퍼하고 화내는 건 너무 가학적이고, 불쌍해서 지울 것 같아요.</p><i>2조</i></div>
+      <div class="bb" data-at="1" style="--d:1260;top:376px"><p style="width:433px">캐릭터의 감정이 내가 느끼는 감정과 다르면 짜증 나거나<br>몰입이 깨져요.</p><i>1조 P1</i></div>
+    </div>
+  </section>
+
+  <!-- 24 워크숍 뒤에 고친 누가 · 언제 · 무엇을. 19번 내용으로 시작해 클릭1에 바뀐다 -->
+  <section class="scene" id="s24" data-steps="1">
+    <i class="fd" data-until="1" data-fx="fade"></i>
+    <p class="k" data-until="1" data-fx="fade" style="top:131px">WHO</p><p class="s" data-until="1" data-fx="fade" style="left:836px;top:122px">나를 닮은 작은 나가,</p>
+    <p class="k" data-until="1" data-fx="fade" style="top:206px">WHEN</p><p class="s" data-until="1" data-fx="fade" style="left:901px;top:197px">지친 순간에,</p>
+    <p class="k" data-until="1" data-fx="fade" style="top:281px">WHAT</p><p class="s" data-until="1" data-fx="fade" style="left:771px;top:272px">따라 할 수 있는 휴식을 건네요</p>
+    <p class="lb">Total Insight</p><p class="pg">24</p>
+    <h2 class="hd" data-at="1" style="--d:250">워크숍 결과를 토대로&nbsp;<br>‘누가, 언제, 무엇을’ 해야 하는지 수정했어요</h2>
+    <div class="col fl" style="left:63px">
+      <p class="ch">누가</p><i class="ln"></i>
+      <div class="cd o" data-until="1"><p class="tt">아기 때의 나를 닮은<br>작은 나가</p><p class="bd" style="width:487px">나를 닮으면서도 베이비 스키마가 센 캐릭터가<br>애착을 높여서 효과를 극대화할 것으로 기대했어요.</p></div>
+      <div class="cd" data-at="1" style="--d:350"><p class="tt">아기가 아닌,<br>지금의 나를 닮은 작은 나</p><p class="bd" style="width:487px">돌봐야 할 대상이 아니라 지금의 나를 담은 미니미가<br>내 속마음을 대신 말해요.</p></div>
+    </div>
+    <div class="col" style="left:670px">
+      <p class="ch">언제</p><i class="ln"></i>
+      <div class="cd o" data-until="1" data-fx="fade"><p class="tt">몸과 작업의 상태에 맞게<br>진짜 휴식이 필요한 순간에</p><p class="bd" style="width:494px">몰입 중엔 움직임으로만 상태를 보여 주고,<br>업무가 전환되는 순간에 짧게 말을 건네요.</p></div>
+      <div class="cd" data-at="1" data-fx="fade" style="--d:0"><p class="tt">몸과 작업의 상태에 맞게<br>진짜 휴식이 필요한 순간에</p><p class="bd" style="width:494px">몰입 중엔 움직임으로만 상태를 보여 주고,<br>업무가 전환되는 순간에 짧게 말을 건네요.</p></div>
+    </div>
+    <div class="col fl" style="left:1277px">
+      <p class="ch">무엇을</p><i class="ln"></i>
+      <div class="cd o" data-until="1"><p class="tt">상태를 작은 나를 통해 보여줘<br>스스로 쉬고자 하도록</p><p class="bd" style="width:487px">나의 상태를 시각적으로 보이는 작은 나의 상태로 보여<br>줌으로써 휴식에 대한 내재적 동기를 자극해요.</p></div>
+      <div class="cd" data-at="1" style="--d:350"><p class="tt">무작정 쉬라는 말대신<br>효율의 언어로</p><p class="bd" style="width:487px">작업 시간과 몸의 기록을 근거로 상태를 보여 주고,<br>물 한 잔 · 잠깐 걷기 같은 구체적인 휴식을 제안해요.</p></div>
+    </div>
+  </section>
+
+  <!-- 25 Solution 간지 -->
+  <section class="scene" id="s25">
+    <i class="bg"></i>
+    <h1 class="big" data-at="0" style="--d:150;left:526px;top:707px">Solution</h1>
+  </section>
+
+  <!-- 26 문제와 해결 -->
+  <section class="scene" id="s26" data-steps="1">
+    <i class="cn" style="left:0"></i><i class="cn r" style="left:1429px"></i><i class="tp"></i>
+    <h2 class="hd" data-at="0">우리는 문제를 이렇게 풀었어요</h2>
+    <img class="gw" data-src="assets/img/front2/s26-glow.webp" alt="" style="left:0">
+    <img class="gw r" data-src="assets/img/front2/s26-glow.webp" alt="" style="left:1120px">
+    <p class="pb" style="left:614px;width:323px"><span>쉬는 시간이 손해처럼</span><span>느껴지고 불안해요</span><b data-until="1" data-fx="fade">쉬는 시간이 손해처럼<br>느껴지고 불안해요</b></p>
+    <p class="pb" style="left:966px;width:331px"><span>쉬어야 하는 때도,</span><span>쉬면 좋은 때도 몰라요</span><b data-until="1" data-fx="fade">쉬어야 하는 때도,<br>쉬면 좋은 때도 몰라요</b></p>
+    <p class="k" style="top:188px">Problem</p>
+    <p class="k" data-at="1" style="top:704px">Solution</p>
+    <p class="pl" data-at="1" style="--d:200;left:343px;top:796px">나를 닮은 캐릭터가</p><b class="n" data-at="1" style="--d:200;left:303px;top:762px">1</b>
+    <p class="pl" data-at="1" style="--d:450;left:754px;top:796px">내 상태를 보여주고</p><b class="n" data-at="1" style="--d:450;left:724px;top:762px">2</b>
+    <p class="pl" data-at="1" style="--d:700;left:1172.5px;top:796px">작업과 몸의 흐름에 맞게</p><b class="n" data-at="1" style="--d:700;left:1135px;top:762px">3</b>
+    <p class="pl" data-at="1" style="--d:950;left:547px;top:903px">효율의 언어로, 구체적 행동과 함께 휴식을 제안해요</p><b class="n" data-at="1" style="--d:950;left:522px;top:877px">4</b>
+    <p class="pg">26</p>
+  </section>
+
+  <!-- 27 커스터마이징 -->
+  <section class="scene" id="s27" data-steps="1">
+    <div class="rw hat">
+    <img class="c0" data-src="assets/img/front2/s27-hat-0.webp" alt="" style="left:0;top:462.2px;width:126.5px;height:116.5px">
+    <img data-src="assets/img/front2/s27-hat-1.webp" alt="" style="left:158.4px;top:466.7px">
+    <img data-src="assets/img/front2/s27-hat-2.webp" alt="" style="left:384.9px;top:466.7px">
+    <img data-src="assets/img/front2/s27-hat-3.webp" alt="" style="left:611.3px;top:466.7px">
+    <img data-src="assets/img/front2/s27-hat-4.webp" alt="" style="left:837.8px;top:466.7px">
+    <img data-src="assets/img/front2/s27-hat-5.webp" alt="" style="left:1064.2px;top:466.7px">
+    </div>
+    <div class="rw shoes">
+    <img class="c0" data-src="assets/img/front2/s27-shoes-0.webp" alt="" style="top:519.5px">
+    <img data-src="assets/img/front2/s27-shoes-1.webp" alt="" style="left:158.4px;top:519.5px">
+    <img data-src="assets/img/front2/s27-shoes-2.webp" alt="" style="left:384.9px;top:519.5px">
+    <img data-src="assets/img/front2/s27-shoes-3.webp" alt="" style="left:611.3px;top:519.5px">
+    <img data-src="assets/img/front2/s27-shoes-4.webp" alt="" style="left:837.8px;top:519.5px">
+    <img data-src="assets/img/front2/s27-shoes-5.webp" alt="" style="left:1064.2px;top:519.5px">
+    </div>
+    <div class="rw pants">
+    <img class="c0" data-src="assets/img/front2/s27-pants-0.webp" alt="" style="top:480.3px">
+    <img data-src="assets/img/front2/s27-pants-1.webp" alt="" style="left:158.4px;top:480.3px">
+    <img data-src="assets/img/front2/s27-pants-2.webp" alt="" style="left:384.9px;top:480.3px">
+    <img data-src="assets/img/front2/s27-pants-3.webp" alt="" style="left:611.3px;top:480.3px">
+    <img data-src="assets/img/front2/s27-pants-4.webp" alt="" style="left:837.8px;top:480.3px">
+    <img data-src="assets/img/front2/s27-pants-5.webp" alt="" style="left:1064.2px;top:480.3px">
+    </div>
+    <div class="rw jacket">
+    <img class="c0" data-src="assets/img/front2/s27-jacket-0.webp" alt="" style="top:444px">
+    <img data-src="assets/img/front2/s27-jacket-1.webp" alt="" style="left:158.4px;top:444px">
+    <img data-src="assets/img/front2/s27-jacket-2.webp" alt="" style="left:384.9px;top:444px">
+    <img data-src="assets/img/front2/s27-jacket-3.webp" alt="" style="left:611.3px;top:444px">
+    <img data-src="assets/img/front2/s27-jacket-4.webp" alt="" style="left:837.8px;top:444px">
+    <img data-src="assets/img/front2/s27-jacket-5.webp" alt="" style="left:1064.2px;top:444px">
+    </div>
+    <div class="pn" data-at="1">
+      <img data-src="assets/img/front2/s27-paper.webp" alt="" style="left:42px;top:163px;width:650.4px;height:557px">
+      <p class="tt">아바타를 직접 꾸미게 했을 때<br>캐릭터와의 동일시 정도가 높아졌어요.</p>
+      <p class="sr">Turkay &amp; Kinzer (2014), The Effects of Avatar-Based Customization<br>on Player Identification (International Journal of Gaming and<br>Computer-Mediated Simulations)</p>
+    </div>
+    <p class="lb">Solution</p><p class="pg">27</p>
+    <h2 class="hd" data-at="0">캐릭터가 사용자를 닮고, 사용자는 캐릭터에<br>애착을 갖도록 직접 커스터마이징해요</h2>
+  </section>
+
+  <!-- 28 캐릭터 상태 단계 -->
+  <section class="scene" id="s28">
+    <i class="gl"></i>
+    <div class="cd" data-at="0" style="--d:500;left:120px"><img data-src="assets/img/front2/s28-1.webp" alt="" style="left:125px;width:289px"><p class="tt">01 몰입</p><p class="bd">입력이 고르고 빨라질 때<br>같이 달리며 몰입을 지켜요</p></div>
+    <div class="cd" data-at="0" style="--d:1150;left:690px"><img data-src="assets/img/front2/s28-2.webp" alt="" style="left:131px;width:278px"><p class="tt">04 지쳐 감</p><p class="bd">앉은 시간 · 심박 변화가 쌓이면<br>느려지고 색이 바래요</p></div>
+    <div class="cd" data-at="0" style="--d:1800;left:1260px"><img data-src="assets/img/front2/s28-3.webp" alt="" style="left:76px;width:388px"><p class="tt">09 한계</p><p class="bd">휴식 없이 이어지면<br>주저앉아 쉬자고 말을 걸어요</p></div>
+    <i class="br"><i></i></i>
+    <p class="cp" data-at="0" data-fx="fade" style="--d:300;left:120px">괜찮음</p><p class="cp" data-at="0" data-fx="fade" style="--d:2000;right:120px">지침</p>
+    <p class="lb">Solution</p><p class="pg">28</p>
+    <h2 class="hd" data-at="0">내 상태를 확인하기 쉽게<br>캐릭터의 상태를 단계화했어요</h2>
+  </section>
+
+  <!-- 29 화면과 워치가 읽는 신호 -->
+  <section class="scene" id="s29" data-steps="1">
+    <div class="tb" style="left:72px">
+      <p class="cp" data-at="0">화면이 읽는 일의 신호</p>
+      <div class="th" data-at="0" style="--d:110"><b class="h1">신호</b><b class="h2">근거</b><b class="h3" data-at="0" data-fx="fade" style="--d:900">이렇게 판단해요</b></div>
+      <div class="tr" data-at="0" style="--d:220"><div class="c1"><b>입력 밀도</b><i>분당 키·클릭 수</i></div><div class="c2"><p>입력이 평소 상위 9%면 몰입으로 보고<br>방해를 46% 줄였어요</p><i>FlowLight (2017)</i></div><div class="c3" data-at="0" data-fx="fade" style="--d:1000"><p>상위 약 10%<br><em>→ 몰입 중</em></p></div></div>
+      <div class="tr" data-at="0" style="--d:330"><div class="c1"><b>타이핑 리듬</b><i>키 간격 · 백스페이스<br>· 실행 취소</i></div><div class="c2"><p>오래 일할수록 키 간격이 벌어지고<br>백스페이스가 늘었어요</p><i>de Jong (2020) · Acien (2022)</i></div><div class="c3" data-at="0" data-fx="fade" style="--d:1110"><p>세션 초반보다 늘면<br><em>→ 느려짐</em></p></div></div>
+      <div class="tr" data-at="0" style="--d:440"><div class="c1"><b>창 · 앱 전환</b><i>업무 밖 이탈<br>· 한 화면 체류 시간</i></div><div class="c2"><p>업무 밖 창으로 자주 옮길수록<br>덜 생산적이었어요</p><i>Meyer (2017) · Pimenta (2015)</i></div><div class="c3" data-at="0" data-fx="fade" style="--d:1220"><p>평소보다 잦고 짧으면<br><em>→ 집중 이탈</em></p></div></div>
+      <div class="tr" data-at="0" style="--d:550"><div class="c1"><b>연속 작업 시간</b><i>마지막 휴식 이후 이어 온 시간</i></div><div class="c2"><p>쉬지 않고 3시간 일하자<br>주의가 눈에 띄게 흐려졌어요</p><i>Boksem (2005) · Ericsson (1993)</i></div><div class="c3" data-at="0" data-fx="fade" style="--d:1330"><p>90~120분 이어지면<br><em>→ 긴 휴식 권유</em></p></div></div>
+      <div class="tr" data-at="0" style="--d:660"><div class="c1"><b>업무 전환 신호</b><i>저장 · 내보내기<br>· 제출 · 파일 닫기</i></div><div class="c2"><p>알림을 작업의 마디로 미루면<br>짜증과 반응 시간이 줄었어요</p><i>Iqbal &amp; Bailey (2008)</i></div><div class="c3" data-at="0" data-fx="fade" style="--d:1440"><p>작업의 마디<br><em>→ 말을 걸어도 되는 순간</em></p></div></div>
+    </div>
+    <div class="tb" style="left:979px">
+      <p class="cp" data-at="1">워치가 읽는 몸의 신호</p>
+      <div class="th" data-at="1" style="--d:110"><b class="h1">신호</b><b class="h2">근거</b><b class="h3" data-at="1" data-fx="fade" style="--d:900">이렇게 판단해요</b></div>
+      <div class="tr" data-at="1" style="--d:220"><div class="c1"><b>HRV</b><i>아침 기준선에서 벗어난 정도</i></div><div class="c2"><p>HRV는 스트레스에 따라 변해<br>객관적 지표로 쓸 수 있어요</p><i>Kim (2018) · Apple (2026)</i></div><div class="c3" data-at="1" data-fx="fade" style="--d:1000"><p>15분 넘게 지속되면<br><em>→ 몸이 지침</em></p></div></div>
+      <div class="tr" data-at="1" style="--d:330"><div class="c1"><b>심박</b><i>심박과 입력 변화를 함께</i></div><div class="c2"><p>1.5시간 집중하자 심박이 내려가고<br>피로가 쌓였어요</p><i>Matuz 외 (2021)</i></div><div class="c3" data-at="1" data-fx="fade" style="--d:1110"><p>심박↓ + 입력 둔화<br><em>→ 졸음</em></p></div></div>
+      <div class="tr" data-at="1" style="--d:440"><div class="c1"><b>수면</b><i>전날 잔 시간</i></div><div class="c2"><p>6시간 수면이 2주 쌓이면<br>수행은 무너져도 본인은 잘 몰라요</p><i>Van Dongen (2003)</i></div><div class="c3" data-at="1" data-fx="fade" style="--d:1220"><p>잠이 짧은 날<br><em>→ 판단 기준을 앞당김</em></p></div></div>
+      <div class="tr" data-at="1" style="--d:550"><div class="c1"><b>앉은 시간</b><i>연속으로 앉아 있던 시간</i></div><div class="c2"><p>앉은 시간을 30분 안에 끊는 사람의<br>사망 위험이 가장 낮았어요</p><i>Diaz (2017)</i></div><div class="c3" data-at="1" data-fx="fade" style="--d:1330"><p>30분 / 60분<br><em>→ 거북목 / 허리 휴식</em></p></div></div>
+      <div class="tr" data-at="1" style="--d:660"><div class="c1"><b>화면 연속 시간</b><i>쉬지 않고 화면을 본 시간</i></div><div class="c2"><p>화면을 볼 땐 덜 깜빡여 눈이 마르니,<br>20분마다 20초 쉬어요</p><i>AAO 20-20-20</i></div><div class="c3" data-at="1" data-fx="fade" style="--d:1440"><p>20분 이어지면<br><em>→ 눈 휴식</em></p></div></div>
+    </div>
+    <p class="lb">Solution</p><p class="pg">29</p>
+    <h2 class="hd" data-at="0">화면은 일을, 워치는 몸의 상태를 읽고<br>흐름에 맞게 적절한 휴식을 제안해요</h2>
+  </section>
+
+  <!-- 30 휴식을 건네는 말 -->
+  <section class="scene" id="s30" data-steps="1">
+    <div class="cd" data-at="0" style="--d:150;left:53px;top:316px;width:893px;height:678px">
+      <p class="tg" style="width:106px">짧은 휴식</p>
+      <p class="tt">나를 닮은 작은 나가 먼저 쉬면,<br>나도 모르게 따라 쉬게 돼요</p>
+      <img data-at="0" data-fx="scale" data-src="assets/img/front2/s30-1.webp" alt="" style="--d:600;left:104px;top:173px;width:177px;height:264px">
+      <img data-at="0" data-fx="scale" data-src="assets/img/front2/s30-2.webp" alt="" style="--d:950;left:366px;top:173px;width:149px;height:264px">
+      <img data-at="0" data-fx="scale" data-src="assets/img/front2/s30-3.webp" alt="" style="--d:1300;left:596px;top:173px;width:149px;height:264px">
+      <p class="cp" data-at="0" data-fx="scale" style="--d:600;left:147.3px;width:91.8px">눈감기</p>
+      <p class="cp" data-at="0" data-fx="scale" style="--d:950;left:384.1px;width:96.8px">물 한잔</p>
+      <p class="cp" data-at="0" data-fx="scale" style="--d:1300;left:625.1px;width:91.8px">기지개</p>
+      <p class="k" style="top:533px">연구</p>
+      <p class="bd" style="top:559px">나를 닮은 아바타가 운동하는 모습을 본 사람은,<br>남을 닮은 아바타를 본 사람보다 운동을 더 많이 했어요.</p>
+      <p class="sr" style="top:621px">Fox &amp; Bailenson (2009), Virtual Self-Modeling (Media Psychology)</p>
+    </div>
+    <div class="cd" data-at="1" style="left:992px;top:318px;width:872px;height:676px">
+      <p class="tg" style="width:89px">긴 휴식</p>
+      <p class="tt">자리를 비우는 긴 휴식은,<br>효율의 말로 권해요</p>
+      <div class="dm" data-at="1" data-fx="scale" style="--d:400">
+        <div class="ct">
+          <p class="q">잠깐 쉬고 오는 건 어때?<br>더 능률이 오를 수도 있어.</p>
+          <p class="tr"><svg viewBox="0 0 25.914 25.914" width="25.9" height="25.9" fill="none" stroke="#646D79" stroke-width="2.159" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.239 3.239v19.435h19.435M19.432 18.352V9.714M14.033 18.352V5.395M8.635 18.352v-3.239"/></svg>연속 작업 3시간째</p>
+          <b class="b1">나중에 쉴게</b><b class="b2">같이 쉬자</b>
+        </div>
+      </div>
+      <p class="k" data-at="1" style="--d:900;top:541px">워크숍</p>
+      <p class="bd" data-at="1" style="--d:900;top:567px">“이 정도 효율 언어는 이해하기 쉽고,<br>스스로 생각하게 하니까 공감돼요.”</p>
+      <p class="sr" data-at="1" style="--d:900;top:629px">워크숍 참여자 · Field Research</p>
+    </div>
+    <p class="lb">Solution</p><p class="pg">30</p>
+    <h2 class="hd" data-at="0">단순한 알림이 아니라, 사용자에게<br>통하는 말로 휴식을 제안해요</h2>
+  </section>
 
   <!-- 2. 중간 31~60 -->
   <script src="2-middle/01-evaluation.js"></script>
@@ -49,8 +719,292 @@
   <script src="2-middle/29-ab-long.js"></script>
   <script src="2-middle/30-rest-setting.js"></script>
 
-  <!-- 3. 최종 UI 61~76: 이 줄을 지우고 여기에 넣는다 -->
-  <script src="3-final-ui/01-ready.js"></script>
+  <!-- 3. 최종 UI 61~76. 모양은 back.css -->
+
+  <!-- 뒷단 61~76. 그림은 피그마에서 2배로 뽑음 -->
+
+  <!-- 61 Final Design 간지 -->
+  <section class="scene" id="s61">
+    <div data-at="0" class="bg" style="--t:1400ms"></div>
+    <h1 data-at="0" class="big" style="--d:150;--f:translateY(90px);--t:900ms;left:317px;top:708.5px">Final Design</h1>
+  </section>
+
+  <!-- 62 서비스 흐름 -->
+  <section class="scene" id="s62" data-steps="1">
+    <i class="glow"></i>
+    <div data-at="0" data-fx="scale" class="nd gr" style="left:188px;top:423px;width:250px;height:140px"><p class="b24" style="top:38.5px">온보딩</p><p class="r18" style="top:80.5px">최초 1회</p></div>
+    <ul data-at="0" class="ls" style="--d:100;left:188px;top:583px"><li>작은 나 · 서비스 소개</li><li>캐릭터 꾸미기</li><li>이름 붙이기</li></ul>
+    <div data-at="0" data-fx="scale" class="nd or" style="--d:600;left:534px;top:423px;width:194px;height:140px"><p class="b24" style="top:53px">홈</p></div>
+    <ul data-at="0" class="ls" style="--d:700;left:534px;top:583px"><li>하루 계획</li><li>휴식 제안 설정</li><li>투두리스트</li><li>오늘의 근무 시작하기</li></ul>
+    <div data-at="0" data-fx="scale" class="nd gr" style="--d:2050;left:1595px;top:437px;width:250px;height:140px"><p class="b24" style="top:53px">종료 버튼</p></div>
+    <svg class="ar" style="left:454px;top:500px" width="66" height="1" aria-hidden="true"><path data-at="0" data-fx="x" d="M0 0L66 0" style="--d:350;--t:250ms;transform-origin:0px 0px"/><path data-at="0" class="hd" d="M58 -8L66 0L58 8" style="--d:350;--f:translate(-58px,0px);--t:250ms"/></svg>
+    <svg class="ar" style="left:749px;top:500px" width="262" height="1" aria-hidden="true"><path data-at="0" data-fx="x" d="M0 0L262 0" style="--d:950;--t:450ms;transform-origin:0px 0px"/><path data-at="0" class="hd" d="M254 -8L262 0L254 8" style="--d:950;--f:translate(-254px,0px);--t:450ms"/></svg>
+    <svg class="ar" style="left:1494px;top:500px" width="92" height="1" aria-hidden="true"><path data-at="0" data-fx="x" d="M0 0L92 0" style="--d:1800;--t:250ms;transform-origin:0px 0px"/><path data-at="0" class="hd" d="M84 -8L92 0L84 8" style="--d:1800;--f:translate(-84px,0px);--t:250ms"/></svg>
+    <div data-at="0" data-fx="scale" class="work" style="--d:1400;left:1045px;top:343px;width:440px;height:299px"><div class="nd pe" style="left:14px;top:12px;width:412px;height:130px"><p class="b24" style="top:17px">짧은 휴식</p><p class="r22 tight" style="top:54px">앉아서 1분 이내 할 수 있는 행동 제안<br>심호흡, 기지개, 눈감기</p></div><div class="nd pe" style="left:14px;top:157px;width:412px;height:130px"><p class="b24" style="top:31px">긴 휴식</p><p class="r22" style="top:73px;line-height:33px">10분 이상의 휴식</p></div></div>
+    <p data-at="0" class="r22" style="--d:1500;left:1095px;top:294px">업무 중엔 작은 나와 업무 시간 상시 표시</p>
+    <p data-at="0" class="r22 sb" style="--d:1500;left:1127px;top:684px">업무 중 자세한 흐름은 다음 장 →</p>
+    <svg class="ar sq" style="left:489px;top:576px" width="1234" height="274" aria-hidden="true"><path data-at="1" data-fx="y" d="M1234 0L1234 274" style="--t:250ms;transform-origin:1234px 0px"/><path data-at="1" data-fx="x" d="M1234 274L0 274" style="--d:250;--t:1126ms;transform-origin:1234px 274px"/><path data-at="1" data-fx="y" d="M0 274L0 138" style="--d:1376;--t:124ms;transform-origin:0px 274px"/><path data-at="1" class="hd" d="M-8 146L0 138L8 146" style="--d:1376;--f:translate(0px,128px);--t:124ms"/></svg>
+    <div data-at="1" data-fx="scale" class="lb wh" style="--d:800;left:1027px;top:821px;width:113px;height:58px"><p class="m22">다음 날</p></div>
+    <div data-at="0" data-fx="scale" class="lb wh" style="--d:1100;left:809px;top:471px;width:127px;height:58px"><p class="m22">시작하기</p></div>
+    <p class="kick" style="left:64px;top:48px">Flow Chart</p>
+    <h2 class="ttl" style="left:64px;top:103px">하루 일의 시작부터 종료까지 서비스 흐름</h2>
+    <p class="pno" style="left:1827px;top:49px">62</p>
+  </section>
+
+  <!-- 63 휴식 제안 흐름 -->
+  <section class="scene" id="s63" data-steps="2">
+    <i class="glow"></i>
+    <div data-at="2" data-fx="right" class="chat" style="--d:800;left:1423px;top:277px;width:440px;height:616px"><p class="h28" style="left:30px;top:24px">채팅</p><p class="g22" style="left:30px;top:79px">상시 표시 UI를 누르면 열려요</p><div class="it" style="left:30px;top:150px;width:380px;height:81px"><p class="s22">작은 나 상태 변경</p></div><div class="it" style="left:30px;top:239px;width:380px;height:81px"><p class="s22">휴식 제안</p></div><div class="it" style="left:30px;top:328px;width:380px;height:77px"><p class="s22">승낙 · 거절 버튼</p></div><div class="it on" style="left:30px;top:413px;width:380px;height:77px"><p class="s22">자유 입력</p></div><p class="g22" style="left:30px;top:530px">알림 · 제안 · 승낙과 거절이 모두<br>대화로도 남아요</p></div>
+    <div data-at="0" data-fx="scale" class="nd or dk" style="left:55px;top:536px;width:230px;height:110px"><p class="b24" style="top:23.5px">화면 위 위젯</p><p class="r18 w" style="top:65.5px">메뉴 바 위젯 + 화면 위 캐릭터</p></div>
+    <div data-at="0" data-fx="scale" class="dia" style="--d:450;left:340px;top:516px;width:150px;height:150px"><svg width="150" height="150" aria-hidden="true"><path d="M75 0L150 75L75 150L0 75Z"/></svg><p class="d17">객관적<br>지표</p></div>
+    <svg class="ar" style="left:285px;top:591px" width="51" height="1" aria-hidden="true"><path data-at="0" data-fx="x" d="M0 0L51 0" style="--d:300;--t:150ms;transform-origin:0px 0px"/><path data-at="0" class="hd" d="M43 -8L51 0L43 8" style="--d:300;--f:translate(-43px,0px);--t:150ms"/></svg>
+    <div data-at="0" data-fx="scale" class="nd pe" style="--d:1050;left:545px;top:381px;width:210px;height:80px"><p class="b24" style="top:23px">짧은 휴식 제안</p></div>
+    <div data-at="1" data-fx="scale" class="nd pe" style="--d:350;left:545px;top:721px;width:210px;height:80px"><p class="b24" style="top:23px">긴 휴식 제안</p></div>
+    <svg class="ar sq" style="left:415px;top:421px" width="126" height="95" aria-hidden="true"><path data-at="0" data-fx="y" d="M0 95L0 0" style="--d:750;--t:129ms;transform-origin:0px 95px"/><path data-at="0" data-fx="x" d="M0 0L126 0" style="--d:879;--t:171ms;transform-origin:0px 0px"/><path data-at="0" class="hd" d="M118 -8L126 0L118 8" style="--d:879;--f:translate(-118px,0px);--t:171ms"/></svg>
+    <svg class="ar sq" style="left:900px;top:591px" width="94" height="165" aria-hidden="true"><path data-at="1" data-fx="y" d="M0 165L0 0" style="--d:1050;--t:191ms;transform-origin:0px 165px"/><path data-at="1" data-fx="x" d="M0 0L94 0" style="--d:1241;--t:109ms;transform-origin:0px 0px"/></svg>
+    <div data-at="0" data-fx="scale" class="lb wh" style="--d:800;left:303px;top:456px;width:218px;height:58px"><p class="m22">트래킹 및 빈도 설정</p></div>
+    <svg class="ar sq" style="left:415px;top:666px" width="126" height="95" aria-hidden="true"><path data-at="1" data-fx="y" d="M0 0L0 95" style="--t:150ms;transform-origin:0px 0px"/><path data-at="1" data-fx="x" d="M0 95L126 95" style="--d:150;--t:200ms;transform-origin:0px 95px"/><path data-at="1" class="hd" d="M118 87L126 95L118 103" style="--d:150;--f:translate(-118px,0px);--t:200ms"/></svg>
+    <div data-at="1" data-fx="scale" class="lb wh" style="--d:50;left:297px;top:686px;width:236px;height:58px"><p class="m22">트래킹 및 온오프 여부</p></div>
+    <div data-at="1" data-fx="scale" class="nd pe" style="--d:800;left:804px;top:721px;width:190px;height:80px"><p class="b24" style="top:23px">알림창</p></div>
+    <div data-at="1" data-fx="scale" class="dia" style="--d:1350;left:948px;top:529px;width:124px;height:124px"><svg width="124" height="124" aria-hidden="true"><path d="M62 0L124 62L62 124L0 62Z"/></svg><p class="b24">반응</p></div>
+    <svg class="ar" style="left:758px;top:421px" width="423" height="1" aria-hidden="true"><path data-at="0" data-fx="x" d="M0 0L423 0" style="--d:1350;--t:450ms;transform-origin:0px 0px"/><path data-at="0" class="hd" d="M415 -8L423 0L415 8" style="--d:1350;--f:translate(-415px,0px);--t:450ms"/></svg>
+    <div data-at="2" data-fx="scale" class="nd pe" style="--d:300;left:1185px;top:546px;width:180px;height:90px"><p class="b24" style="top:13.5px">채팅창 켜짐</p><p class="r16" style="top:48.5px">“왜 안 쉬어?”</p></div>
+    <div data-at="2" data-fx="scale" class="nd pe" style="--d:400;left:1185px;top:721px;width:180px;height:80px"><p class="b24" style="top:11.5px">빨간 표시</p><p class="r16" style="top:43.5px">상시 표시 UI 한켠</p></div>
+    <svg class="ar" style="left:1072px;top:591px" width="109" height="1" aria-hidden="true"><path data-at="2" data-fx="x" d="M0 0L109 0" style="--t:250ms;transform-origin:0px 0px"/><path data-at="2" class="hd" d="M101 -8L109 0L101 8" style="--f:translate(-101px,0px);--t:250ms"/></svg>
+    <svg class="ar" style="left:1011px;top:421px" width="1" height="108" aria-hidden="true"><path data-at="2" data-fx="y" d="M0 108L0 0" style="--t:250ms;transform-origin:0px 108px"/></svg>
+    <svg class="ar" style="left:758px;top:761px" width="46" height="1" aria-hidden="true"><path data-at="1" data-fx="x" d="M0 0L46 0" style="--d:650;--t:120ms;transform-origin:0px 0px"/><path data-at="1" class="hd" d="M38 -8L46 0L38 8" style="--d:650;--f:translate(-38px,0px);--t:120ms"/></svg>
+    <div data-at="2" data-fx="scale" class="lb sm" style="--d:100;left:1090px;top:569px;width:65px;height:44px"><p class="m22">거절</p></div>
+    <svg class="ar sq" style="left:1010px;top:653px" width="175" height="128" aria-hidden="true"><path data-at="2" data-fx="y" d="M0 0L0 128" style="--t:148ms;transform-origin:0px 0px"/><path data-at="2" data-fx="x" d="M0 128L175 128" style="--d:148;--t:202ms;transform-origin:0px 128px"/><path data-at="2" class="hd" d="M167 120L175 128L167 136" style="--d:148;--f:translate(-167px,0px);--t:202ms"/></svg>
+    <div data-at="2" data-fx="scale" class="lb sm" style="--d:200;left:1090px;top:757px;width:65px;height:44px"><p class="m22">무시</p></div>
+    <svg class="ar sq" style="left:170px;top:306px" width="1105" height="226" aria-hidden="true"><path data-at="0" data-fx="y" d="M1105 76L1105 0" style="--d:2100;--t:54ms;transform-origin:1105px 76px"/><path data-at="0" data-fx="x" d="M1105 0L0 0" style="--d:2154;--t:785ms;transform-origin:1105px 0px"/><path data-at="0" data-fx="y" d="M0 0L0 226" style="--d:2939;--t:161ms;transform-origin:0px 0px"/><path data-at="0" class="hd" d="M-8 218L0 226L8 218" style="--d:2939;--f:translate(0px,-218px);--t:161ms"/></svg>
+    <div data-at="0" data-fx="scale" class="lb wh" style="--d:2550;left:661px;top:277px;width:194px;height:58px"><p class="m22">끝나면 다시 일로</p></div>
+    <svg class="ar" style="left:1365px;top:591px" width="56" height="1" aria-hidden="true"><path data-at="2" data-fx="x" d="M0 0L56 0" style="--d:600;--t:150ms;transform-origin:0px 0px"/><path data-at="2" class="hd" d="M48 -8L56 0L48 8" style="--d:600;--f:translate(-48px,0px);--t:150ms"/></svg>
+    <svg data-at="2" data-fx="fade" class="ar ds" style="--d:1000;left:170px;top:650px" width="1105" height="201" aria-hidden="true"><path d="M1105 150L1105 201" stroke-dasharray="7.29 5.46" stroke-dashoffset="3.64"/><path d="M1105 201L0 201" stroke-dasharray="7.99 5.99" stroke-dashoffset="4"/><path d="M0 201L0 0" stroke-dasharray="8.2 6.15" stroke-dashoffset="4.1"/><path class="hd" d="M-8 8L0 0L8 8"/></svg>
+    <div data-at="2" data-fx="scale" class="lb wh" style="--d:1100;left:690.5px;top:822px;width:113px;height:58px"><p class="m22 sb">계속 일</p></div>
+    <div data-at="0" data-fx="scale" class="nd pe" style="--d:1800;left:1185px;top:381px;width:180px;height:80px"><p class="b24" style="top:23px">휴식 UI</p></div>
+    <div data-at="2" data-fx="scale" class="lb sm" style="--d:100;left:978px;top:456px;width:65px;height:44px"><p class="m22">승낙</p></div>
+    <p class="kick" style="left:64px;top:48px">Flow Chart</p>
+    <h2 class="ttl" style="left:64px;top:103px">업무 중 휴식을 제안하는 흐름</h2>
+    <p class="pno" style="left:1826px;top:49px">63</p>
+  </section>
+
+  <!-- 64 트래킹 표 -->
+  <section class="scene" id="s64" data-steps="1">
+    <div data-at="0" class="th h1" style="left:120px;top:252px;width:290px;height:52px"><p>상황</p></div>
+    <div data-at="0" class="th h2" style="left:418px;top:252px;width:400px;height:52px"><p>화면 트래킹이 읽는 것</p></div>
+    <div data-at="0" class="th h2" style="left:826px;top:252px;width:400px;height:52px"><p>워치가 읽는 것</p></div>
+    <div data-at="0" class="th h4" style="left:1234px;top:252px;width:566px;height:52px"><p>교차하면 알 수 있는 것</p></div>
+    <div data-at="0" class="td c1" style="--d:150;left:120px;top:316px;width:290px;height:150px"><p>입력이 5분째 멈춤</p></div>
+    <div data-at="0" class="td c2" style="--d:150;left:418px;top:316px;width:400px;height:150px"><p>키보드·마우스 입력 멈춤<br>작업 창은 그대로 열려 있음</p></div>
+    <div data-at="0" class="td c2" style="--d:150;left:826px;top:316px;width:400px;height:150px"><p>심박 · 움직임 · 걸음 수</p></div>
+    <div data-at="1" class="td c4" style="left:1234px;top:316px;width:566px;height:150px"><p>심박↓·움직임 없음 <em>→ 조는 중</em><br>걸음↑ <em>→ 이미 쉬는 중, 말 걸지 않음</em><br>몸은 그대로 <em>→ 생각 중, 지켜봐요</em></p></div>
+    <div data-at="0" class="td c1" style="--d:300;left:120px;top:474px;width:290px;height:120px"><p>잠 4시간, 입력은 폭발</p></div>
+    <div data-at="0" class="td c2" style="--d:300;left:418px;top:474px;width:400px;height:120px"><p>분당 입력이 평소 상위권<br>연속 작업 시간이 길어짐</p></div>
+    <div data-at="0" class="td c2" style="--d:300;left:826px;top:474px;width:400px;height:120px"><p>전날 수면 4시간<br>HRV가 아침 기준보다 낮음</p></div>
+    <div data-at="1" class="td c4" style="--d:150;left:1234px;top:474px;width:566px;height:120px"><p>효율은 질주, 몸은 지친 상태<br><em>→ 다음 업무 전환시기에 짧은 휴식 권유</em></p></div>
+    <div data-at="0" class="td c1" style="--d:450;left:120px;top:602px;width:290px;height:120px"><p>심박이 올라감</p></div>
+    <div data-at="0" class="td c2" style="--d:450;left:418px;top:602px;width:400px;height:120px"><p>입력 리듬 · 수정 횟수<br>딴 창으로의 전환</p></div>
+    <div data-at="0" class="td c2" style="--d:450;left:826px;top:602px;width:400px;height:120px"><p>심박 상승 · HRV 하락</p></div>
+    <div data-at="1" class="td c4" style="--d:300;left:1234px;top:602px;width:566px;height:120px"><p>입력 안정 <em>→ 몰입의 각성, 그대로 두기</em><br>수정↑·딴 창↑ <em>→ 막힘·스트레스, 짧은 휴식 권유</em></p></div>
+    <div data-at="0" class="td c1" style="--d:600;left:120px;top:730px;width:290px;height:120px"><p>창 전환이 잦음</p></div>
+    <div data-at="0" class="td c2" style="--d:600;left:418px;top:730px;width:400px;height:120px"><p>전환 횟수<br>업무 묶음 안인지 밖인지</p></div>
+    <div data-at="0" class="td c2" style="--d:600;left:826px;top:730px;width:400px;height:120px"><p>몸의 안정 · 뒤척임 · 심박</p></div>
+    <div data-at="1" class="td c4" style="--d:450;left:1234px;top:730px;width:566px;height:120px"><p>묶음 안 + 몸 안정 <em>→ 원래 오가는 작업 리듬</em><br>묶음 밖 + 몸 뒤척임 <em>→ 집중이 흐트러짐</em></p></div>
+    <div data-at="0" class="td c1" style="--d:750;left:120px;top:858px;width:290px;height:126px"><p>화면 밖 작업<br>(전화·스케치)</p></div>
+    <div data-at="0" class="td c2" style="--d:750;left:418px;top:858px;width:400px;height:126px"><p>입력 없음</p></div>
+    <div data-at="0" class="td c2" style="--d:750;left:826px;top:858px;width:400px;height:126px"><p>깨어 있음 · 손 움직임<br>심박 유지</p></div>
+    <div data-at="1" class="td c4" style="--d:600;left:1234px;top:858px;width:566px;height:126px"><p>쉬는 게 아니라 일하는 중<br><em>→ 연속 작업 시간을 계속 세요</em></p></div>
+    <p class="kick" style="left:64px;top:48px">Tracking</p>
+    <h2 class="ttl" style="left:64px;top:103px"><em>화면은 일을, 워치는 몸을</em> 채워요</h2>
+    <p class="pno" style="left:1827px;top:49px">64</p>
+  </section>
+
+  <!-- 65 두 트래킹 합치기 -->
+  <section class="scene" id="s65" data-steps="1">
+    <div data-at="0" class="cd" style="left:311px;top:288px;width:621px;height:463px"><img class="im" data-src="assets/img/back/s65-screen.webp" alt="휴대폰 화면 사용 시간 그래프" width="557" height="167" style="left:32px;top:32px;width:557px;height:167px"><h3 style="left:260px;top:231px">화면 추적</h3><div data-at="0" data-fx="pop" class="cp" style="--d:400;left:85px;top:303px;width:127px;height:51px"><p>입력 밀도</p></div><div data-at="0" data-fx="pop" class="cp" style="--d:510;left:228px;top:303px;width:148px;height:51px"><p>타이핑 리듬</p></div><div data-at="0" data-fx="pop" class="cp" style="--d:620;left:392px;top:303px;width:144px;height:51px"><p>창 · 앱 전환</p></div><div data-at="0" data-fx="pop" class="cp" style="--d:730;left:130px;top:372px;width:173px;height:51px"><p>연속 작업 시간</p></div><div data-at="0" data-fx="pop" class="cp" style="--d:840;left:319px;top:372px;width:173px;height:51px"><p>업무 전환 신호</p></div></div>
+    <div data-at="0" class="cd" style="--d:150;left:988px;top:288px;width:621px;height:463px"><img class="im" data-src="assets/img/back/s65-watch.webp" alt="심박과 수면을 보여 주는 워치" width="557" height="167" style="left:32px;top:32px;width:557px;height:167px"><h3 style="left:287px;top:231px">워치</h3><div data-at="0" data-fx="pop" class="cp" style="--d:550;left:169px;top:303px;width:88px;height:51px"><p>HRV</p></div><div data-at="0" data-fx="pop" class="cp" style="--d:660;left:273px;top:303px;width:82px;height:51px"><p>심박</p></div><div data-at="0" data-fx="pop" class="cp" style="--d:770;left:371px;top:303px;width:82px;height:51px"><p>수면</p></div><div data-at="0" data-fx="pop" class="cp" style="--d:880;left:153px;top:372px;width:127px;height:51px"><p>앉은 시간</p></div><div data-at="0" data-fx="pop" class="cp" style="--d:990;left:296px;top:372px;width:173px;height:51px"><p>화면 연속 시간</p></div></div>
+    <div data-at="1" class="ex" style="left:311px;top:791px;width:1298px;height:220px"><p class="sm" style="left:567.5px;top:33px">화면 추적</p><p class="sm plus" style="left:663.5px;top:33px">+</p><p class="sm" style="left:688.5px;top:33px">워치</p><p class="lg" style="top:77px">예를 들어, 창의 전환이 잦은데 심박수도 같이 상승했다면<br>업무의 막힘과 스트레스로 감지하고 짧은 휴식을 권유해요.</p></div>
+    <p class="kick" style="left:64px;top:48px">Tracking</p>
+    <h2 class="ttl" style="left:64px;top:103px">두 트래킹 자료를 종합해서 사용자의 업무 효율과<br>휴식 제안 시점을 판단할 거예요.</h2>
+    <p class="pno" style="left:1827px;top:49px">65</p>
+  </section>
+
+  <!-- 66 프로토타입 -->
+  <section class="scene" id="s66">
+    <i class="glow"></i>
+    <img data-at="0" class="im" data-src="assets/img/back/s66-laptop.webp" alt="노트북에 띄운 phew 첫 화면" width="1174" height="725" style="--d:300;--f:translateY(120px);--t:1000ms;left:373px;top:355px;width:1174px;height:725px">
+    <p class="kick" style="left:64px;top:48px">Prototype</p>
+    <h2 data-at="0" class="ttl" style="left:629px;top:143px">프로토타입 링크로 함께 확인해 볼까요?</h2>
+    <a data-at="0" class="url" style="--d:120;left:483.5px;top:221px;width:954px" href="https://phew-prototype.vercel.app/" target="_blank" rel="noopener"><span>https://phew-prototype.vercel.app/</span></a>
+    <p class="pno" style="left:1827px;top:49px">66</p>
+  </section>
+
+  <!-- 67 온보딩 -->
+  <section class="scene" id="s67">
+    <i class="sky"><b></b></i>
+    <div data-at="0" class="ui" style="--d:150;--f:translateY(70px);--t:900ms;left:371px;top:271px;width:1179px;height:736.88px">
+      <img class="im" data-src="assets/img/back/s67-panel.webp" alt="캐릭터 만들기 화면" width="1179" height="737" style="left:0px;top:0px;width:1179px;height:737px">
+      <img class="im" data-src="assets/img/back/s67-me.webp" alt="작은 나" width="208" height="326.5" style="left:132px;top:232px;width:208px;height:326.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-1.webp" alt="긴 생머리" width="115.5" height="122.5" style="left:500.5px;top:288.5px;width:115.5px;height:122.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-2.webp" alt="긴 웨이브" width="115.5" height="122.5" style="left:624.5px;top:288.5px;width:115.5px;height:122.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-3.webp" alt="프렌치 단발" width="115.5" height="122.5" style="left:749px;top:288.5px;width:115.5px;height:122.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-4.webp" alt="반묶음" width="115.5" height="122.5" style="left:873.5px;top:288.5px;width:115.5px;height:122.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-5.webp" alt="높은 포니테일" width="115.5" height="122.5" style="left:997.5px;top:288.5px;width:115.5px;height:122.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-6.webp" alt="양갈래 땋은 머리" width="115.5" height="122.5" style="left:500.5px;top:420.5px;width:115.5px;height:122.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-7.webp" alt="가운데 가르마" width="115.5" height="122.5" style="left:624.5px;top:420.5px;width:115.5px;height:122.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-8.webp" alt="웨이브 숏컷" width="115.5" height="122.5" style="left:749px;top:420.5px;width:115.5px;height:122.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-9.webp" alt="사이드 픽시" width="115.5" height="122.5" style="left:873.5px;top:420.5px;width:115.5px;height:122.5px">
+      <img class="im" data-src="assets/img/back/s67-hair-10.webp" alt="없음" width="115.5" height="122.5" style="left:997.5px;top:420.5px;width:115.5px;height:122.5px">
+    </div>
+    <p class="kick" style="left:64px;top:48px">Final UI</p>
+    <h2 class="ttl" style="left:64px;top:103px">온보딩: 내 사진으로 나를 닮은 모습의 작은 나를 추천해줘요</h2>
+    <p class="sub" style="left:64px;top:176px">헤어, 눈, 안경에 더해 원하는 그림을 캐릭터에 그려 나를 닮도록 만들 수 있어요.</p>
+    <p class="pno" style="left:1827px;top:49px">67</p>
+  </section>
+
+  <!-- 68 홈 화면 -->
+  <section class="scene" id="s68">
+    <i class="sky"><b></b></i>
+    <div data-at="0" class="ui" style="--d:150;--f:translateY(70px);--t:900ms;left:367px;top:264px;width:1185px;height:740.63px">
+      <img class="im" data-src="assets/img/back/s68-panel.webp" alt="홈 화면" width="1185" height="740.5" style="left:0px;top:0px;width:1185px;height:740.5px">
+      <img class="im" data-src="assets/img/back/s68-day-1.webp" alt="전력질주하는 하루" width="149" height="135" style="left:30px;top:436px;width:149px;height:135px">
+      <img class="im" data-src="assets/img/back/s68-day-2.webp" alt="뛰어다니는 하루" width="149" height="135" style="left:179px;top:436px;width:149px;height:135px">
+      <img class="im on" data-src="assets/img/back/s68-day-3.webp" alt="바쁘게 걷는 하루" width="149" height="146" style="left:328px;top:430px;width:149px;height:146px">
+      <img class="im" data-src="assets/img/back/s68-day-4.webp" alt="천천히 걷는 하루" width="149" height="135" style="left:477px;top:436px;width:149px;height:135px">
+      <img class="im" data-src="assets/img/back/s68-day-5.webp" alt="여유로운 하루" width="149" height="135" style="left:626px;top:436px;width:149px;height:135px">
+      <img class="im" data-src="assets/img/back/s68-bubble.webp" alt="재영키즈: 적당히 바쁜 날이네. 틈 날 때마다 잠깐씩 쉬어 가자." width="188" height="91" style="left:459px;top:127px;width:188px;height:91px">
+    </div>
+    <p class="kick" style="left:64px;top:48px">Final UI</p>
+    <h2 class="ttl" style="left:64px;top:103px">홈 화면: 오늘 하루 계획을 하고 휴식 횟수를 정해요</h2>
+    <p class="sub" style="left:64px;top:176px">오늘 바쁜 정도에 따라 휴식 제안 횟수를 추천해줘요. 원하는 경우 직접 선택할 수도 있어요</p>
+    <p class="pno" style="left:1827px;top:49px">68</p>
+  </section>
+
+  <!-- 69 하나의 위젯 -->
+  <section class="scene" id="s69" data-steps="2">
+    <div class="floor"></div>
+    <div data-at="2" data-fx="fade" class="tag" style="left:1000px;top:319.88px;width:811px;height:34.24px;border-radius:14.42px">확장 2</div>
+    <div data-at="0" class="tag" style="left:133px;top:319px;width:164px;height:38px;border-radius:16px">메뉴바</div>
+    <div data-at="0" class="tag" style="--d:120;left:365px;top:319px;width:164px;height:38px;border-radius:16px">축소</div>
+    <div data-at="1" data-fx="fade" class="tag" style="left:580px;top:319px;width:359px;height:38px;border-radius:16px">확장 1</div>
+    <img data-at="0" class="im" data-src="assets/img/back/s69-menubar.webp" alt="메뉴바에 뜬 작은 나" width="191" height="34" style="left:119px;top:398px;width:191px;height:34px">
+    <img data-at="0" class="im" data-src="assets/img/back/s69-mini.webp" alt="축소 위젯" width="196" height="182" style="--d:120;left:355px;top:382px;width:196px;height:182px">
+    <img data-at="0" class="im" data-src="assets/img/back/s69-mini-hover.webp" alt="마우스를 올린 축소 위젯" width="196" height="204" style="--d:120;left:349px;top:583px;width:196px;height:204px">
+    <div data-at="1" data-fx="fade" class="one">
+      <div class="wg w1" style="left:580px;top:386px;width:359.5px;height:539px"><img class="im old" data-src="assets/img/back/s69-body.webp" alt="" width="359.5" height="539" style="left:0px;top:0px;width:359.5px;height:539px"><img class="im new" data-src="assets/img/back/s69-wide1.webp" alt="확장 1 위젯" width="359.5" height="539" style="left:0px;top:0px;width:359.5px;height:539px"></div>
+      <div class="tb t1" style="left:699px;top:933px;width:122px;height:43px"><img class="im" data-src="assets/img/back/s69-bar1.webp" alt="크기 탭: 확장 1" width="122" height="43" style="left:0px;top:0px;width:122px;height:43px"><div class="kn" style="left:42.5px;top:3px;width:37px;height:37px"><img class="im" data-src="assets/img/back/s69-knob2.webp" alt="" width="37" height="37" style="left:0px;top:0px;width:37px;height:37px"><img class="im old" data-src="assets/img/back/s69-knob1.webp" alt="" width="37" height="37" style="left:0px;top:0px;width:37px;height:37px"></div></div>
+    </div>
+    <div data-at="2" data-fx="fade" class="one">
+      <div class="wg w2" style="left:1002px;top:386px;width:811px;height:543px"><img class="im old" data-src="assets/img/back/s69-wide1.webp" alt="" width="811" height="543" style="left:0px;top:0px;width:811px;height:543px"><img class="im new" data-src="assets/img/back/s69-wide2.webp" alt="확장 2 위젯" width="811" height="543" style="left:0px;top:0px;width:811px;height:543px"></div>
+      <div class="tb t2" style="left:1346.5px;top:935.5px;width:122.5px;height:43.5px"><img class="im" data-src="assets/img/back/s69-bar2.webp" alt="크기 탭: 확장 2" width="122.5" height="43.5" style="left:0px;top:0px;width:122.5px;height:43.5px"><div class="kn" style="left:82.5px;top:3.5px;width:37px;height:37px"><img class="im" data-src="assets/img/back/s69-knob3.webp" alt="" width="37" height="37" style="left:0px;top:0px;width:37px;height:37px"><img class="im old" data-src="assets/img/back/s69-knob2.webp" alt="" width="37" height="37" style="left:0px;top:0px;width:37px;height:37px"></div></div>
+    </div>
+    <p class="kick" style="left:64px;top:48px">Final UI</p>
+    <h2 class="ttl" style="left:64px;top:103px">메뉴바 · 작은 위젯 · 채팅 창으로 흩어져 잘 보이지 않았던 기존의 제안은,<br>이제 메뉴바와 하나의 위젯이 필요한 만큼만 커지는 형태로 되어 좀 더 쉽게 볼 수 있어요</h2>
+    <p class="pno" style="left:1827px;top:49px">69</p>
+  </section>
+
+  <!-- 70 확장 1의 화면들 -->
+  <section class="scene" id="s70">
+    <div class="floor"></div>
+    <img data-at="0" class="im" data-src="assets/img/back/s70-track.webp" alt="오늘의 트래킹 화면" width="422" height="633" style="--f:translateY(50px);--t:700ms;left:123px;top:345px;width:422px;height:633px">
+    <img data-at="0" class="im" data-src="assets/img/back/s70-rest.webp" alt="휴식 화면" width="422" height="633" style="--d:250;--f:translateY(50px);--t:700ms;left:587px;top:345px;width:422px;height:633px">
+    <img data-at="0" class="im" data-src="assets/img/back/s70-todo.webp" alt="오늘의 할 일 화면" width="422" height="633" style="--d:500;--f:translateY(50px);--t:700ms;left:1051px;top:345px;width:422px;height:633px">
+    <img data-at="0" class="im" data-src="assets/img/back/s70-chat.webp" alt="채팅 화면" width="285.5" height="356" style="--d:750;--f:translateY(50px);--t:700ms;left:1512px;top:345px;width:285.5px;height:356px">
+    <p class="kick" style="left:64px;top:48px">Final UI</p>
+    <h2 class="ttl" style="left:64px;top:103px">첫 번째로 확장된 화면에서는<br>트래킹 확인, 휴식, 할 일, 채팅을 할 수 있어요</h2>
+    <p class="pno" style="left:1827px;top:49px">70</p>
+  </section>
+
+  <!-- 71 짧은 휴식 제안 -->
+  <section class="scene" id="s71" data-steps="2">
+    <div class="floor"></div>
+    <div data-at="0" class="scr" style="left:91px;top:370px;width:500.19px;height:438.67px"><img class="im" data-src="assets/img/back/s71-desk.webp" alt="작업 중인 컴퓨터 화면" width="500" height="439" style="left:0px;top:0px;width:500px;height:439px"><i class="green"></i><img class="im" data-src="assets/img/back/s71-me-a.webp" alt="심호흡하는 작은 나" width="118" height="126" style="left:370px;top:299.5px;width:118px;height:126px"></div>
+    <div data-at="0" class="cap" style="--d:150;left:113px;top:858px;width:456px;height:127px"><h3 style="width:99px">심호흡</h3><p>호흡하는 작은 나와 함께 호흡해요<br>들이마시고 내쉬는 호흡에 따라 가장자리가 빛나요</p></div>
+    <div data-at="1" class="scr" style="left:711px;top:370px;width:497.16px;height:438.67px"><img class="im" data-src="assets/img/back/s71-desk.webp" alt="작업 중인 컴퓨터 화면" width="500" height="439" style="left:0px;top:0px;width:500px;height:439px"><div class="rays"><i class="light"></i><i class="beam" style="left:4.12px;top:0px;width:3.05px;height:76.31px;opacity:0.55"></i><i class="beam" style="left:116.04px;top:0px;width:5.09px;height:111.91px;opacity:0.8"></i><i class="beam" style="left:227.95px;top:0px;width:3.05px;height:88.51px;opacity:0.55"></i><i class="beam" style="left:334.78px;top:0px;width:4.07px;height:70.71px;opacity:0.6"></i></div><img class="im" data-src="assets/img/back/s71-me-b.webp" alt="기지개 켜는 작은 나" width="118" height="121.5" style="left:369px;top:304.5px;width:118px;height:121.5px"></div>
+    <div data-at="1" class="cap" style="--d:150;left:732px;top:858px;width:456px;height:127px"><h3 style="width:99px">기지개</h3><p>기지개 피는 작은 나와 함께,<br>화면에 밝은 빛이 떠올라요.</p></div>
+    <div data-at="2" class="scr" style="left:1328px;top:370px;width:500.19px;height:438.67px"><img class="im" data-src="assets/img/back/s71-desk.webp" alt="작업 중인 컴퓨터 화면" width="500" height="439" style="left:1.5px;top:0px;width:500px;height:439px"><img class="im" data-src="assets/img/back/s71-me-c.webp" alt="눈 감은 작은 나" width="118" height="121.5" style="left:371px;top:306px;width:118px;height:121.5px"><i class="shade"></i></div>
+    <div data-at="2" class="cap" style="--d:150;left:1350px;top:858px;width:456px;height:127px"><h3 style="width:103px">눈 감기</h3><p>화면 끝이 살짝 어두워 져요.<br>더블클릭해서 끌 수 있어요</p></div>
+    <p class="kick" style="left:64px;top:48px">Final UI</p>
+    <h2 class="ttl" style="left:64px;top:103px">짧은 휴식 제안</h2>
+    <p class="sub pr" style="left:64px;top:167px">일정 시간이 되면 작은 나가 짧은 휴식을 제안해요.<br>작은 나가 우측하단에서 특정 행동을 하면서 나의 행동을 유도해요.</p>
+    <p class="pno" style="left:1827px;top:49px">71</p>
+  </section>
+
+  <!-- 72 긴 휴식 제안 -->
+  <section class="scene" id="s72" data-steps="1">
+    <div data-at="0" class="one" style="--d:150;--f:translateY(60px);--t:900ms">
+      <div style="position:absolute;left:-1159px;top:478px;width:1651.12px;height:1022.59px;border-radius:32.57px;background:linear-gradient(211.43deg,#222831 24.83%,#f6f7f8 232.11%);box-shadow:inset 0 0 0 9.77px #a7adb8"></div>
+      <img class="im" data-src="assets/img/back/s72-me.webp" alt="지친 작은 나: 잠깐 쉬고 오는 건 어때? 더 능률이 오를 수도 있어." width="256.5" height="289.5" style="left:163px;top:540px;width:256.5px;height:289.5px">
+      <img class="im btn" data-src="assets/img/back/s72-yes.webp" alt="10분 쉬자" width="122" height="38" style="left:282.5px;top:776.5px;width:122px;height:38px">
+    </div>
+    <div class="sheet"></div>
+    <div data-at="1" class="one" style="--d:550;--f:translateY(40px);--t:800ms">
+      <img class="im win" data-src="assets/img/back/s72-rest.webp" alt="쉬고 있는 작은 나" width="676" height="407.5" style="left:1151px;top:607px;width:676px;height:407.5px">
+      <img class="im win" data-src="assets/img/back/s72-set.webp" alt="얼마나 쉬고 올까요? 시간 설정 창" width="676" height="407" style="left:809px;top:361px;width:676px;height:407px">
+    </div>
+    <svg class="long" style="left:445.5px;top:558.5px" width="341" height="64" viewBox="0 0 341 64" aria-hidden="true"><path data-at="1" data-fx="x" d="M1.5 62H339.5" style="--t:450ms;transform-origin:1.5px 62px"/><path data-at="1" d="M339.5 62L257.5 1.5" style="--d:450;--f:scale(0);--t:150ms;transform-origin:339.5px 62px"/></svg>
+    <p class="kick" style="left:64px;top:48px">Final UI</p>
+    <h2 class="ttl" style="left:64px;top:103px">긴 휴식 제안</h2>
+    <p class="sub pr" style="left:64px;top:171px">일정 시간이 되면 작은 나가 긴 휴식을 제안해요.<br>긴 휴식은 수락하거나 거절할 수 있어요. 수락은 휴식 추천으로, 거절은 채팅으로 이어져요.</p>
+    <p class="pno" style="left:1827px;top:49px">72</p>
+  </section>
+
+  <!-- 73 쉬는 중 -->
+  <section class="scene" id="s73">
+    <div class="floor"></div>
+    <svg class="long" style="left:409.5px;top:558.5px" width="341" height="64" viewBox="0 0 341 64" aria-hidden="true"><path data-at="0" data-fx="x" d="M1.5 62H339.5" style="--d:500;--t:450ms;transform-origin:1.5px 62px"/><path data-at="0" d="M339.5 62L257.5 1.5" style="--d:950;--f:scale(0);--t:150ms;transform-origin:339.5px 62px"/></svg>
+    <div data-at="0" data-fx="scale" class="win" style="--d:1050;--t:900ms;left:781px;top:328px;width:1096px;height:685px"><img class="im" data-src="assets/img/back/s73-timer.webp" alt="쉬는 중 타이머 화면" width="1096" height="685" style="left:0px;top:0px;width:1096px;height:685px"><p class="clock" style="left:510.38px;top:349.38px;width:76px">8:20</p></div>
+    <div style="position:absolute;left:-1159px;top:485px;width:1651.12px;height:1022.59px;border-radius:32.57px;background:linear-gradient(211.43deg,#222831 24.83%,#f6f7f8 232.11%);box-shadow:inset 0 0 0 9.77px #a7adb8"></div>
+    <img class="im" data-src="assets/img/back/s73-me.webp" alt="지금은 쉬는 중이야. 8분 20초동안 쉬는 중" width="238" height="281" style="left:173px;top:530px;width:238px;height:281px">
+    <p class="kick" style="left:64px;top:48px">Final UI</p>
+    <h2 class="ttl" style="left:64px;top:103px">긴 휴식 제안</h2>
+    <p class="sub pr" style="left:64px;top:171px">일정 시간이 되면 작은 나가 긴 휴식을 제안해요.<br>긴 휴식은 수락하거나 거절할 수 있어요. 수락은 휴식 추천으로, 거절은 채팅으로 이어져요.</p>
+    <p class="pno" style="left:1828px;top:49px">73</p>
+    <script>
+    /* 73 타이머: 화면이 켜진 뒤 8:20에서 1초씩 줄고, 장표를 떠나면 멈추고 8:20으로 돌아간다 */
+    (() => {
+      const s = document.getElementById('s73'), c = s.querySelector('.clock');
+      if (new URLSearchParams(location.search).has('static')) return;
+      let id = 0, on = false;
+      const run = () => {
+        if (on === s.classList.contains('on')) return;
+        on = !on; clearInterval(id);
+        if (!on) { id = setTimeout(() => { c.textContent = '8:20'; }, 500); return; }
+        const t0 = performance.now() + 1500;
+        c.textContent = '8:20';
+        id = setInterval(() => {
+          const left = Math.max(0, 500 - Math.max(0, Math.floor((performance.now() - t0) / 1000)));
+          c.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0');
+        }, 200);
+      };
+      new MutationObserver(run).observe(s, { attributes: true, attributeFilter: ['class'] });
+    })();
+    </script>
+  </section>
+
+  <!-- 74 마무리 -->
+  <section class="scene" id="s74">
+    <img data-at="0" class="im" data-src="assets/img/back/s74-logo.webp" alt="phew" width="1200" height="495" style="--d:500;--f:translateY(330px);--t:1500ms;left:360px;top:45px;width:1200px;height:495px">
+    <img data-at="0" class="im" data-src="assets/img/back/s74-sun.webp" alt="" width="2704" height="1944" style="--f:translateY(800px);--t:1900ms;left:-425px;top:286px;width:2704px;height:1944px">
+    <h2 data-at="0" class="say" style="--d:1300;--t:800ms;top:622px">세상의 모든 '작은 나'가 오래도록 빛날 수 있게</h2>
+    <p data-at="0" class="more" style="--d:1450;--t:800ms;top:754px">휴식 없이 달려온 프리워커들이 일하면서도 스스로를 챙길 수 있도록.<br>phew는 일과 휴식의 균형을 지향합니다.</p>
+  </section>
+
+  <!-- 75 감사 인사 -->
+  <section class="scene" id="s75">
+    <img class="im" data-src="assets/img/back/s75-sun.webp" alt="" width="2704" height="2672" style="left:-392px;top:-316px;width:2704px;height:2672px">
+    <i class="eye" style="left:680px;top:874px"></i>
+    <i class="eye" style="left:1136px;top:874px"></i>
+    <div data-at="0" data-fx="pop" class="talk" style="--d:1300;left:1240px;top:306.5px;width:475px;height:234px"><svg width="475" height="234" viewBox="0 0 475 234" aria-hidden="true"><path d="M47.502 113L1.002 156.5L63.502 173L85.502 195L151.502 233.5H266.502H428.002L474.502 156.5V50L411.502 .5H206.002C188.402 .5 145.669 9.833 126.502 14.5L47.502 50V113Z" fill="#fff" stroke="#000"/></svg><p style="left:197px;top:44px;width:141px">감사합<br>니다</p></div>
+  </section>
+
+  <!-- 76 마지막 -->
+  <section class="scene" id="s76">
+    <img data-at="0" data-fx="fade" class="im" data-src="assets/img/back/s76-photo.webp" alt="팔짱을 낀 사람" width="742" height="924" style="--d:900;--t:2400ms;left:1178px;top:156px;width:742px;height:924px">
+    <p data-at="0" data-fx="fade" class="cls" style="--d:400;--t:800ms;left:64px;top:49px">사회문화적디자인스튜디오(2)</p>
+    <p data-at="0" data-fx="fade" class="who" style="--d:400;--t:800ms;left:64px;top:86px">T4  |  박하경  문수인  안가은  오상헌  최영재</p>
+    <h2 data-at="0" data-fx="blur" class="end" style="--d:600;--t:1600ms;left:64px;top:872px">감사합니다.</h2>
+  </section>
 
   <div id="bar"></div>
   <div id="no"></div>
