@@ -141,7 +141,7 @@
 #ab-task.out :is(.h,.meta,.ask,.hl){opacity:0;transition:opacity .35s}
 #ab-result .left{opacity:1}
 #ab-result .task{transition:opacity .6s var(--ease)}
-#ab-result[data-step="2"] .task:not(:has([data-until])){opacity:.3}
+#ab-result[data-step="1"] .task:not(:has([data-until])){opacity:.3}
 
 /* 24, 25, 28, 29 A안은 1단계에서 흐리게 */
 .middle[data-ab] .plan-a{transition:opacity .6s var(--ease)}
