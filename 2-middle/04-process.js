@@ -1,12 +1,14 @@
 /* 04 Evaluation Process (3:6942) */
 {
-  const dot = (k, t, x, y, d, css) => `<i class="dot" data-at="${k}" data-fx="pop" style="${px(x, y, d, d)};${css};--d:${t}"></i>`;
-  const line = (k, t, dur, x, y, w, h, color) => `<i class="a" data-at="${k}" data-fx="draw" style="${px(x, y, w, h)};background:${color};--d:${t};--t:${dur}s"></i>`;
+  /* 클릭 없이 이어서: 단계마다 앞 단계가 끝난 뒤 시작(ms) */
+  const O = [0, 2800, 4900];
+  const dot = (k, t, x, y, d, css) => `<i class="dot" data-at="0" data-fx="pop" style="${px(x, y, d, d)};${css};--d:${t + O[k]}"></i>`;
+  const line = (k, t, dur, x, y, w, h, color) => `<i class="a" data-at="0" data-fx="draw" style="${px(x, y, w, h)};background:${color};--d:${t + O[k]};--t:${dur}s"></i>`;
   /* 교수님 피드백 선을 가로, 세로, 가로 세 조각으로 나눠 이어 그린다 */
-  const bend = (fx, t, dur, x, y, w, h) => `<div class="a" data-at="1" data-fx="${fx}" style="${px(x, y, w, h)};--e:linear;--d:${t};--t:${dur}s"><svg width="${w}" height="${h}" viewBox="${x} ${y} ${w} ${h}" fill="none" style="display:block"><path d="M708.5 408h139.24c32.13 0 32.13 0 32.13 40v68c0 40 20 40 62.13 40" stroke="#D1D1D6" stroke-width="4"/></svg></div>`;
+  const bend = (fx, t, dur, x, y, w, h) => `<div class="a" data-at="0" data-fx="${fx}" style="${px(x, y, w, h)};--e:linear;--d:${t + O[1]};--t:${dur}s"><svg width="${w}" height="${h}" viewBox="${x} ${y} ${w} ${h}" fill="none" style="display:block"><path d="M708.5 408h139.24c32.13 0 32.13 0 32.13 40v68c0 40 20 40 62.13 40" stroke="#D1D1D6" stroke-width="4"/></svg></div>`;
   const ring = (c, w) => `background:#fff;border:${w}px solid ${c}`;
   deck.push(`
-<section class="scene middle" id="process" data-steps="2">
+<section class="scene middle" id="process">
   <div class="glow"></div>
   <p class="a k">Evaluation Process</p>
   <h2 class="a h" data-at="0">HE로 설계를 다듬고, UT를 두 번 진행하여
@@ -46,32 +48,32 @@ Think Aloud - 개선안 도출</p>
   </div>
   <div class="g at-prof">
     ${dot(1, 0, 705, 399, 18, ring('#8C8C8C', 3))}
-    <p class="a p22s c1" data-at="1" style="--d:150;${px(705, 317)}">교수님 피드백</p>
-    <p class="a p22r" data-at="1" style="--d:240;${px(705, 351)};color:#6B7078">방향 점검 (작은 나 캐릭터 / 위젯)</p>
+    <p class="a p22s c1" data-at="0" style="--d:2950;${px(705, 317)}">교수님 피드백</p>
+    <p class="a p22r" data-at="0" style="--d:3040;${px(705, 351)};color:#6B7078">방향 점검 (작은 나 캐릭터 / 위젯)</p>
   </div>
   <div class="g at-ui2">
     ${dot(1, 1150, 969, 543, 26, ring('var(--orange2)', 4))}
-    <p class="a p24s c1" data-at="1" style="--d:1300;${px(969, 492)}">2차 개선 UI</p>
-    <p class="a p22m c2" data-at="1" style="--d:1390;${px(968, 605)}">1차 UT + 교수님 피드백 종합</p>
-    <p class="a p22r c4" data-at="1" style="--d:1480;${px(968, 645)}">제안 타이밍 · 거절 후 말투
+    <p class="a p24s c1" data-at="0" style="--d:4100;${px(969, 492)}">2차 개선 UI</p>
+    <p class="a p22m c2" data-at="0" style="--d:4190;${px(968, 605)}">1차 UT + 교수님 피드백 종합</p>
+    <p class="a p22r c4" data-at="0" style="--d:4280;${px(968, 645)}">제안 타이밍 · 거절 후 말투
 마감 모드 · 작은 나 캐릭터</p>
   </div>
   <div class="g at-ut2">
     ${dot(2, 850, 1269, 520, 72, 'background:rgba(255,139,36,.2)')}
-    <i class="dot wave" data-at="2" style="${px(1269, 520, 72, 72)}"></i>
+    <i class="dot wave" data-at="0" style="${px(1269, 520, 72, 72)}"></i>
     ${dot(2, 850, 1285, 536, 40, 'background:var(--orange2)')}
-    <p class="a or2" data-at="2" style="--d:1000;${px(1282, 451)};font:700 44px/1.35 SUIT;letter-spacing:-.02em">2차 UT</p>
-    <p class="a p22m c2" data-at="2" style="--d:1090;${px(1282, 605)}">효과 확인</p>
-    <p class="a p28s c2" data-at="2" style="--d:1180;${px(1282, 645)}">올바른 방향성으로 개선됐는지,
+    <p class="a or2" data-at="0" style="--d:5900;${px(1282, 451)};font:700 44px/1.35 SUIT;letter-spacing:-.02em">2차 UT</p>
+    <p class="a p22m c2" data-at="0" style="--d:5990;${px(1282, 605)}">효과 확인</p>
+    <p class="a p28s c2" data-at="0" style="--d:6080;${px(1282, 645)}">올바른 방향성으로 개선됐는지,
 더 수정할 것은 없는지 확인했어요.</p>
-    <p class="a p22r c4" data-at="2" style="--d:1270;${px(1282, 743)}">참여자 7명 (12/13–12/15)
+    <p class="a p22r c4" data-at="0" style="--d:6170;${px(1282, 743)}">참여자 7명 (12/13–12/15)
 변경 전과 개선안 비교</p>
   </div>
   <div class="g at-final">
     ${dot(2, 1850, 1715, 543, 26, 'background:var(--orange2)')}
-    <p class="a p24s c1" data-at="2" style="--d:2000;${px(1715, 492)}">최종 디자인</p>
-    <p class="a p22m c2" data-at="2" style="--d:2090;${px(1715, 605)}">Hi-fi 완성</p>
-    <p class="a p22r c4" data-at="2" style="--d:2180;${px(1715, 645)}">2차 UT 결과를
+    <p class="a p24s c1" data-at="0" style="--d:6900;${px(1715, 492)}">최종 디자인</p>
+    <p class="a p22m c2" data-at="0" style="--d:6990;${px(1715, 605)}">Hi-fi 완성</p>
+    <p class="a p22r c4" data-at="0" style="--d:7080;${px(1715, 645)}">2차 UT 결과를
 반영한 최종 화면</p>
   </div>
 </section>`);
