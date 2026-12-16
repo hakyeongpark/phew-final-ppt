@@ -167,10 +167,7 @@
 #s22 .bb[data-at],#s23 .bb[data-at]{transform:translateY(16px) scale(.9);transform-origin:0 100%}
 #s22 .bb[data-at].in,#s23 .bb[data-at].in{transform:none}
 #s27 .rw{position:absolute;inset:0;mix-blend-mode:multiply}
-#s27.on .rw.jacket{animation:s27-roll 1.3s cubic-bezier(.2,.9,.3,1.12) both}
-#s27.on .rw.hat{animation:s27-roll 1.3s .12s cubic-bezier(.2,.9,.3,1.12) both}
-#s27.on .rw.pants{animation:s27-roll 1.3s .24s cubic-bezier(.2,.9,.3,1.12) both}
-#s27.on .rw.shoes{animation:s27-roll 1.3s .36s cubic-bezier(.2,.9,.3,1.12) both}
+#s27.on .rw{animation:s27-roll 1.3s cubic-bezier(.2,.9,.3,1.12) both}
 @keyframes s27-roll{from{transform:translateX(-680px);opacity:0}30%{opacity:1}to{transform:none;opacity:1}}
 #s27 .pn[data-at]{opacity:1;transform:translateX(741px);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 #s27 .pn[data-at].in{transform:none}

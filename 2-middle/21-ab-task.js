@@ -14,7 +14,7 @@
   ];
   let n = 0;
   deck.push(`
-<section class="scene middle" id="ab-task" data-steps="1" data-out="450">
+<section class="scene middle" id="ab-task" data-out="450">
   <p class="a k">User Test 02</p>
   <h2 class="a h" data-at="0">개선 여부를 확인하기 위해서 빠르게 프로토타입을 제작해
 A/B테스트 형식으로 테스트했어요.</h2>
@@ -26,7 +26,7 @@ A/B테스트 형식으로 테스트했어요.</h2>
   </div>
   ${rows.map(([y, name, text, hl, qs], i) => `
   <div class="g task" data-at="0" style="--d:${200 + 130 * i}">
-    ${hl.map(([x, hy, w]) => `<i class="a hl" data-at="1" data-fx="draw" style="--d:${420 * n++};--t:.42s;${px(x, hy, w, 22)};background:rgba(255,139,36,.24)"></i>`).join('')}
+    ${hl.map(([x, hy, w]) => `<i class="a hl" data-at="0" data-fx="draw" style="--d:${1300 + 420 * n++};--t:.42s;${px(x, hy, w, 22)};background:rgba(255,139,36,.24)"></i>`).join('')}
     <div class="g left">
     <i class="a" style="${px(64, y - .75, 1791, 1.5)};background:var(--line2)"></i>
     <p class="a p24m c4" style="${px(64, y + 32)}">Task 0${i + 1}</p>
