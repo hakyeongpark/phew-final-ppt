@@ -1,0 +1,9 @@
+{
+  "name": "phew-final-ppt",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 4190 --bind 127.0.0.1",
+    "check": "node scripts/check.mjs",
+    "setup": "git config core.hooksPath .githooks"
+  }
+}

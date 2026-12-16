@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>phew · 기말 발표</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css">
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<main id="stage">
+
+  <!-- 아래 다섯 장면은 쓰는 법을 보여 주는 견본이다. 피그마 장표가 나오면 지우고 실제 장면으로 바꾼다 -->
+
+  <!-- 견본 1: 표지. 주황 점은 다음 장면으로 이어진다(data-fly) -->
+  <section class="scene" id="cover">
+    <div class="pad center">
+      <img src="assets/logo.svg" alt="phew" width="240" height="96">
+      <h1 class="t-hero">견본 표지</h1>
+      <p class="t-body">→ 키나 화면을 눌러 넘긴다</p>
+      <i class="sample-dot" data-fly="dot"></i>
+    </div>
+  </section>
+
+  <!-- 견본 2: 단계별로 나타나기. data-steps 만큼 눌러야 다음 장면으로 간다 -->
+  <section class="scene" id="steps" data-steps="3">
+    <div class="pad">
+      <i class="sample-dot" data-fly="dot" style="width:64px;height:64px;display:block;margin-bottom:40px"></i>
+      <h2 class="t-title">한 번 누를 때마다 <span class="pt">하나씩</span> 나타난다</h2>
+      <div class="sample-row">
+        <div class="sample-card" data-at="1"><p class="t-cap">data-at="1"</p><p class="t-body">아래에서 올라옴</p></div>
+        <div class="sample-card" data-at="2" data-fx="scale"><p class="t-cap">data-at="2" data-fx="scale"</p><p class="t-body">커지며 나타남</p></div>
+        <div class="sample-card" data-at="3" data-fx="blur"><p class="t-cap">data-at="3" data-fx="blur"</p><p class="t-body">흐렸다가 또렷해짐</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 견본 3: 숫자 올리기 -->
+  <section class="scene dark" id="number" data-steps="1">
+    <div class="pad center">
+      <p class="t-cap" style="color:var(--mute)">data-count</p>
+      <div class="t-num pt"><span data-count="100">0</span>%</div>
+      <p class="t-body" style="color:#fff" data-at="1">견본 숫자다. 실제 수치는 출처와 함께 넣는다</p>
+    </div>
+  </section>
+
+  <!-- 견본 4: 앞 내용이 사라지고 다음 내용으로 바뀌기(data-until) -->
+  <section class="scene" id="swap" data-steps="1">
+    <div class="pad center">
+      <h2 class="t-title" data-until="1" data-fx="fade">먼저 보이는 문장</h2>
+      <h2 class="t-title pt" data-at="1" style="position:absolute">바뀐 뒤의 문장</h2>
+    </div>
+  </section>
+
+  <!-- 견본 5: 그림·영상 넣는 법. src 대신 data-src를 쓰면 이 장면 근처에서만 불러온다
+       <img class="fill" data-src="assets/img/파일.webp" alt="" width="1920" height="1080">
+       <video class="fill" data-src="assets/video/파일.mp4" data-autoplay muted playsinline loop preload="none"></video> -->
+  <section class="scene dark" id="media">
+    <div class="pad center">
+      <h2 class="t-title">그림은 webp, 영상은 mp4</h2>
+      <p class="t-body" style="color:var(--mute)">올리기 전에 npm run check 로 용량을 확인한다</p>
+    </div>
+  </section>
+
+  <div id="bar"></div>
+  <div id="no"></div>
+</main>
+<script src="deck.js"></script>
+</body>
+</html>
