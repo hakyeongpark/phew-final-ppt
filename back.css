@@ -176,13 +176,18 @@
 
 /* ───── 74, 75, 76 ───── */
 :is(#s74,#s75){background:#222831}
+/* 어두운 장면끼리 넘어갈 때 밝은 무대 바탕이 번쩍 비치지 않게, 나가는 장면은 그대로 두고 새 장면만 그 위에 나타남 */
+:is(#s74,#s75,#s76):not(.on){transition:opacity 0s .5s,visibility 0s .5s}
 #s74 .im[data-at]{--ez:cubic-bezier(.22,.7,.25,1)}
 #s74 .im[src*=sun],#s74 .im[data-src*=sun]{opacity:1}
 #s74 :is(.say,.more){position:absolute;left:0;width:1920px;text-align:center}
 #s74 .say{font-size:64px;font-weight:700;line-height:1.45;letter-spacing:-.02em;color:#222831}
 #s74 .more{font:400 40px/1.45 Pretendard;letter-spacing:-.02em;color:#323a44}
 #s75 .eye{position:absolute;width:104px;height:104px;border-radius:50%;background:#464646}
-#s75.on .eye{animation:s75-blink 1s ease-in-out .3s both}
+/* 74의 머리가 그 자리에서 이어져 올라옴. 74 그림과 같은 자리(-33, +602)에서 시작 */
+#s75 .head{position:absolute;inset:0;--ez:cubic-bezier(.22,.7,.25,1)}
+#s75 .head[data-at]{opacity:1}
+#s75.on .eye{animation:s75-blink 1s ease-in-out 1.5s both}
 @keyframes s75-blink{0%{transform:scaleY(0)}30%{transform:none}50%{transform:none}62%{transform:scaleY(.06)}78%,100%{transform:none}}
 #s75 .talk{position:absolute;transform-origin:0 66%}
 #s75 .talk svg{position:absolute;left:0;top:0}

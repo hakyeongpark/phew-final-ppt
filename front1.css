@@ -293,6 +293,8 @@
 #s03 .word.in,#s08 .word.in{transform:none}
 
 /* 04: 사진이 왼쪽부터 어둠 속에서 켜지고, 장면에 있는 동안만 아주 천천히 확대 */
+/* 04~07은 모두 어두운 장면이라, 둘 다 반쯤 비칠 때 밝은 무대 바탕이 번쩍 비쳤음. 나가는 장면은 그대로 두고 새 장면만 그 위에 나타나게 함 */
+:is(#s04,#s05,#s06,#s07):not(.on){transition:opacity 0s .5s,visibility 0s .5s}
 #s04 .ph[data-at]{opacity:1;transform:none;filter:brightness(0);transition:filter 1.4s ease calc(var(--d,0)*1ms)}
 #s04 .ph.in{filter:none}
 #s04 .ph img{animation:s04-zoom 18s ease-in-out infinite alternate paused}
