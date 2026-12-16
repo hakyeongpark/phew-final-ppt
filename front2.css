@@ -80,10 +80,7 @@
 #s26 .gw.r{transform:scaleX(-1)}
 #s26 .hd{position:absolute;left:0;top:54px;width:1920px;margin:0;font-size:42px;font-weight:700;line-height:57px;letter-spacing:0;color:#000;text-align:center}
 #s26 .k{position:absolute;left:0;width:1920px;margin:0;font-size:36px;font-weight:600;line-height:50px;color:#FF640A;text-align:center}
-#s26 .pb{position:absolute;top:252px;margin:0;font-size:40px;font-weight:600;line-height:1.4;letter-spacing:-.02em;text-align:center;white-space:nowrap}
-#s26 .pb span{display:block;color:transparent;-webkit-background-clip:text;background-clip:text}
-#s26 .pb span:first-child{background-image:linear-gradient(#000,#5C5C5C);filter:blur(.6px)}
-#s26 .pb span:nth-of-type(2){background-image:linear-gradient(#5C5C5C,#B8B8B8);filter:blur(1.9px)}
+#s26 .pb{position:absolute;top:252px;margin:0;font-size:40px;font-weight:600;line-height:1.4;letter-spacing:-.02em;text-align:center;white-space:nowrap;color:#000}
 #s26 .pl{position:absolute;height:80px;margin:0;padding:12px 40px;border-radius:20px;background:rgba(237,164,20,.2);font-size:40px;font-weight:600;line-height:56px;color:#222831;white-space:nowrap}
 #s26 .n{position:absolute;width:52px;height:52px;border-radius:20px;background:#fff;font-size:32px;font-weight:600;line-height:52px;color:#FF640A;text-align:center}
 
@@ -169,9 +166,6 @@
 #s22 .hl[data-at].in,#s23 .hl[data-at].in{transform:none}
 #s22 .bb[data-at],#s23 .bb[data-at]{transform:translateY(16px) scale(.9);transform-origin:0 100%}
 #s22 .bb[data-at].in,#s23 .bb[data-at].in{transform:none}
-#s26 .pb b{position:absolute;left:0;top:0;width:100%;font-weight:600;color:#000}
-#s26 .pb span{transition:opacity .6s}
-#s26[data-step="0"] .pb span{opacity:0}
 #s27 .rw{position:absolute;inset:0;mix-blend-mode:multiply}
 #s27.on .rw.jacket{animation:s27-roll 1.3s cubic-bezier(.2,.9,.3,1.12) both}
 #s27.on .rw.hat{animation:s27-roll 1.3s .12s cubic-bezier(.2,.9,.3,1.12) both}
@@ -186,6 +180,11 @@
 @keyframes s28-fill{from{transform:scaleX(0)}to{transform:none}}
 #s24 .fd[data-until]{opacity:0}
 #s24 .fd[data-until].in{opacity:.7}
-#s24 .fl .cd[data-until]{transform:perspective(1400px) rotateX(88deg);transition-duration:.45s}
-#s24 .fl .cd[data-at]{transform:perspective(1400px) rotateX(-88deg);transition-duration:.45s}
-#s24 .fl .cd[data-until].in,#s24 .fl .cd[data-at].in{transform:none}
+/* 카드 세 장이 한꺼번에 반 바퀴 돌아 뒷면(고친 내용)이 나온다. .o가 앞면 */
+#s24 .cd{opacity:1;backface-visibility:hidden;transform:perspective(1800px) rotateY(0deg);transition:transform .9s cubic-bezier(.5,0,.2,1)}
+#s24.on .cd.o:not(.in){transform:perspective(1800px) rotateY(180deg)}
+#s24.on .cd[data-at]:not(.in){transform:perspective(1800px) rotateY(-180deg)}
+/* 떠난 뒤에는 앞면으로 되돌려 둔다 */
+#s24:not(.on) .cd{transition:transform 0s .5s}
+#s24:not(.on) .cd.o{transform:perspective(1800px) rotateY(0deg)}
+#s24:not(.on) .cd[data-at]{transform:perspective(1800px) rotateY(-180deg)}
