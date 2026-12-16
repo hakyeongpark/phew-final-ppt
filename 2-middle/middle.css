@@ -1,0 +1,176 @@
+/* 중간 장표(31~60번)에만 쓰는 모양. 장면에 class="scene middle" 이 있을 때만 걸린다.
+   색과 글꼴은 deck.css 의 공통 값을 쓴다. 움직임 이름은 다른 장표와 겹치지 않게 mid- 를 붙인다 */
+
+/* 전환: 앞 장표 위로 새 장표가 0.55초 동안 겹쳐 나타난다 */
+.scene.middle{transition:opacity 0s .55s,visibility 0s .55s}
+.scene.middle.on{transition:opacity .55s ease}
+
+/* 다음 장표로 넘어갈 때: 앞 장표(.out)가 위에 남아 움직이고, 새 장표(.flat)는 밑에 바로 깔린다 */
+.scene.middle.out{opacity:1;visibility:visible;transition:none;z-index:2}
+.scene.flat.on{transition:none}
+
+/* 처음 들어올 때 되돌리는 동안은 움직임 없이 */
+.middle.jump *{transition:none !important;animation:none !important}
+/* 뒤로 와서 끝 단계부터 보일 때. 모든 움직임은 끝난 모습이 기본 스타일이어야 한다 */
+.middle.still *{animation:none !important}
+
+/* 옮겨 가는 요소를 잠깐 담는 자리 */
+.fliers{position:absolute;inset:0;z-index:5;pointer-events:none}
+
+/* 단계에 따라 나타나는 요소. data-at="0" 은 장표에 들어올 때.
+   data-fx 로 움직임을 고른다(기본: 28px 아래에서 올라옴). --d 늦추기(ms), --t 걸리는 시간, --e 빠르기, --y 올라오는 거리 */
+.middle [data-at],.middle [data-until]{--d:0;--t:.8s;--e:var(--ease);--y:28px;opacity:0;transform:translateY(var(--y));transition:opacity .3s var(--ease),transform .3s var(--ease),filter .3s var(--ease)}
+.middle [data-fx=fade]{transform:none}
+.middle [data-fx=scale]{transform:scale(.94)}
+.middle [data-fx=left]{transform:translateX(-40px)}
+.middle [data-fx=right]{transform:translateX(40px)}
+.middle [data-fx=blur]{transform:none;filter:blur(16px)}
+.middle [data-fx=pop]{--t:.6s;--e:cubic-bezier(.34,2.1,.5,1);transform:scale(0)}                       /* 통통 튀며 켜짐 */
+.middle [data-fx=bounce]{--e:cubic-bezier(.34,1.6,.5,1);transform:scale(.8)}                              /* 화면이 톡 뜸 */
+.middle [data-fx=chat]{--t:.5s;--e:cubic-bezier(.34,1.5,.6,1);transform:translateY(16px) scale(.85);transform-origin:0 100%} /* 채팅처럼 톡 */
+.middle [data-fx=draw]{--e:linear;opacity:1;transform:scaleX(0);transform-origin:0 50%}                 /* 선이 왼쪽부터 그려짐 */
+.middle [data-fx=wipe],.middle [data-fx=open],.middle [data-fx=down]{opacity:1;overflow:hidden;transform:translateX(-101%)}            /* 왼쪽(open 은 오른쪽)부터, 위부터 드러남. 안에 같은 크기 요소 하나를 둔다 */
+.middle [data-fx=wipe]>*{transform:translateX(101%);transition:transform .3s var(--ease)}
+.middle [data-fx=open]{transform:translateX(101%)}
+.middle [data-fx=open]>*{transform:translateX(-101%);transition:transform .3s var(--ease)}
+.middle [data-fx=down]{transform:translateY(-101%)}
+.middle [data-fx=down]>*{transform:translateY(101%);transition:transform .3s var(--ease)}
+.middle [data-at].in,.middle [data-until].in{opacity:1;transform:none;filter:none}
+.middle [data-at].in,.middle [data-until].in,.middle [data-at].in:is([data-fx=wipe],[data-fx=open],[data-fx=down])>*{transition-duration:var(--t);transition-timing-function:var(--e);transition-delay:calc(var(--d) * 1ms)}
+.middle [data-at].in:is([data-fx=wipe],[data-fx=open],[data-fx=down])>*{transform:none}
+.middle .stretch{transform-origin:0 0}
+.middle .stretch:not(.in){transform:var(--from)}                                                        /* --from 모양에서 늘어나며 제자리로 */
+
+/* 장면 사이를 옮겨 가는 요소 */
+.middle .flier{position:absolute !important;z-index:5;margin:0;transform-origin:0 0;transition:transform var(--fly,800ms) var(--ease),opacity calc(var(--fly,800ms)*.6) ease;pointer-events:none}
+
+/* ───── 피그마 장표용 글자·색. 값은 피그마 그대로 ───── */
+.middle .a{position:absolute;margin:0;white-space:pre}
+.middle .g{position:absolute;inset:0}                       /* 같이 움직일 묶음 */
+.middle .k{left:64px;top:48px;font:600 24px/normal SUIT;letter-spacing:-.02em;color:var(--ink3)}
+.middle .h{left:64px;top:103px;font:700 44px/1.35 SUIT;letter-spacing:-.02em;color:var(--ink)}
+.middle .h.mid{left:0;width:1920px;text-align:center}
+.middle .pg{right:64px;top:48px;font:400 24px/1.4 Pretendard;letter-spacing:-.02em;color:var(--mute)}
+.middle .p22r{font:400 22px/1.5 Pretendard;letter-spacing:-.02em}
+.middle .p22m{font:500 22px/1.45 Pretendard;letter-spacing:-.02em}
+.middle .p22s{font:600 22px/1.45 Pretendard;letter-spacing:-.02em}
+.middle .p24r{font:400 24px/1.5 Pretendard;letter-spacing:-.02em}
+.middle .p24m{font:500 24px/1.45 Pretendard;letter-spacing:-.02em}
+.middle .p24s{font:600 24px/1.45 Pretendard;letter-spacing:-.02em}
+.middle .p28m{font:500 28px/1.45 Pretendard;letter-spacing:-.02em}
+.middle .p28s{font:600 28px/1.45 Pretendard;letter-spacing:-.02em}
+.middle .p32m{font:500 32px/1.45 Pretendard;letter-spacing:-.02em}
+.middle .p32s{font:600 32px/1.45 Pretendard;letter-spacing:-.02em}
+.middle .p36s{font:600 36px/1.45 Pretendard;letter-spacing:-.02em}
+.middle .s24m{font:500 24px/1.4 SUIT;letter-spacing:-.02em}
+.middle .s28m{font:500 28px/1.4 SUIT;letter-spacing:-.02em}
+.middle .ls0{letter-spacing:0}
+.middle .c1{color:var(--ink)} .middle .c2{color:#323A44} .middle .c3{color:var(--ink2)} .middle .c4{color:var(--ink3)} .middle .c5{color:var(--mute)}
+.middle .or{color:var(--orange)} .middle .or2{color:var(--orange2)} .middle .red{color:#EF4444} .middle .wh{color:#fff}
+.middle .tc{text-align:center} .middle .tr{text-align:right}
+.middle .box{position:absolute;display:flex;align-items:center;justify-content:center;white-space:pre}
+/* 색이 켜지는 글자와 커서 그림 */
+.middle .key{display:inline-grid}
+.middle .key i{font-style:normal;transition:opacity .3s}
+.middle .key:has(b.in) i{opacity:0;transition:opacity .8s calc(var(--d)*1ms)}
+.middle .key :is(i,b){grid-area:1/1}
+.middle .key b{font-weight:inherit}
+.middle .cursor{opacity:0;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+.middle .breath{opacity:0}
+.middle.on .breath{animation:mid-breath 4s 1.2s ease-in-out infinite}
+@keyframes mid-breath{50%{opacity:1}}
+.middle .card{position:absolute;background:#fff;border-radius:24px;box-shadow:0 4px 32px #F3F6FA}
+.middle .dot{position:absolute;border-radius:50%}
+.middle .bl{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--orange2)}
+.middle .label{background:var(--bg2);border-radius:16px;font:500 22px/1.45 Pretendard;letter-spacing:-.02em;color:#323A44}
+
+/* 피그마보다 1px 높게 그려지는 글자를 맞춘다 */
+.middle .a.p22m,.middle .a.p22s,.middle .a.p24r,.middle .a.p24m,.middle .a.p24s,.middle .a.p36s{margin-top:1px}
+.middle .a.voc{margin-top:0}
+.middle .label,.middle .box.p24s{padding-top:2px !important}
+
+/* 간지 아래쪽 노란 빛 */
+.middle .glow{position:absolute;left:-99px;top:646px;width:2119px;height:1228px;border-radius:50%;background:radial-gradient(closest-side,#fff 22.6%,rgba(255,246,227,.8) 37.5%,rgba(255,238,200,.6) 52.4%,rgba(255,229,172,.4) 67.3%,rgba(255,220,144,.2) 82.2%);filter:blur(47.5px)}
+
+/* ───── 장표별 움직임 ───── */
+
+/* 01 배경이 확대됐다 제자리로. 다음으로 갈 때 위로 걷힌다 */
+#evaluation.on .bg{animation:mid-settle 1.8s var(--ease)}
+@keyframes mid-settle{from{transform:scale(1.12)}}
+#evaluation.out{animation:mid-lift .9s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes mid-lift{to{transform:translateY(-100%)}}
+
+/* 04 2차 UT 점에서 퍼지는 파동 한 번 */
+#process .wave{opacity:0;border:4px solid var(--orange2)}
+#process .wave.in{animation:mid-wave 1.3s .95s ease-out}
+@keyframes mid-wave{from{opacity:.8;transform:scale(.5)}to{opacity:0;transform:scale(3.4)}}
+
+/* 06 오각형은 가운데에서 펼쳐진다. 1단계에서 낮은 두 항목만 남기고 흐리게 */
+#he-score .open{transform-origin:535.7px 640.3px;transform:scale(0)}
+#he-score .open.in{transform:none}
+#he-score :is(.radar,.avg,.bar,.dim){transition:opacity .6s var(--ease)}
+#he-score[data-step="1"] :is(.radar,.avg,.tag:not(.low) .dim,.bar:not(.low)){opacity:.3}
+
+/* 12 맥 화면 안에서 카메라가 움직인다: 전체 → 1번 → 2번 → 다시 전체 */
+#ut1-app .cam{transform-origin:0 0;transition:transform 1.3s cubic-bezier(.6,0,.2,1)}
+#ut1-app.on[data-step="0"] .cam{transform:translate(-1496px,-480px) scale(2.4);transition-delay:1s}
+#ut1-app[data-step="1"] .cam{transform:translate(-800px,-296px) scale(1.7)}
+#ut1-app :is(.note1,.note2,.note3){opacity:.3;transition:opacity .6s var(--ease)}
+#ut1-app[data-step="0"] .note1,#ut1-app[data-step="1"] .note2,#ut1-app[data-step="2"] .note3{opacity:1}
+#ut1-app.on[data-step="0"] .pose{animation:mid-pose .75s calc(2300ms + var(--i)*480ms) ease-in-out}
+@keyframes mid-pose{50%{transform:scale(1.3)}}
+
+/* 13 사진이 아주 천천히 커진다 */
+#ut1-photo.on .photo img{animation:mid-zoom 16s ease-out forwards}
+@keyframes mid-zoom{to{transform:scale(1.06)}}
+
+/* 16~19 AS IS / TO BE 비교. 설명하는 쪽만 밝게 */
+.middle[data-compare] :is(.asis,.tobe){transition:opacity .6s var(--ease),filter .6s var(--ease),transform .8s var(--ease)}
+.middle[data-compare] .tobe{opacity:.3;transform-origin:1399px 664px}
+.middle[data-compare][data-step="1"] .tobe{opacity:1;transform:scale(1.03)}
+.middle[data-compare][data-step="1"] .asis{opacity:.3;filter:grayscale(1)}
+
+/* 17 위젯이 커질 때 오른쪽 위를 한 번 확대 */
+#widget .view{transform-origin:100% 0}
+#widget[data-step="1"] .tobe .view{animation:mid-peek 3.6s 1.2s ease-in-out}
+@keyframes mid-peek{25%,70%{transform:scale(1.4)}}
+
+/* 21 다음: Task 이름은 그대로 두고 질문만 사라진다. 22 에서 줄이 제자리로 올라가며 점수가 들어온다 */
+#ab-task.out{background:none!important}
+#ab-task.out :is(.k,.pg,.left,.edge){visibility:hidden}
+#ab-task.out :is(.h,.meta,.ask,.hl){opacity:0;transition:opacity .35s}
+#ab-result .left{opacity:1}
+#ab-result .task{transition:opacity .6s var(--ease)}
+#ab-result[data-step="2"] .task:not(:has([data-until])){opacity:.3}
+
+/* 24, 25, 28, 29 A안은 1단계에서 흐리게 */
+.middle[data-ab] .plan-a{transition:opacity .6s var(--ease)}
+.middle[data-ab][data-step="1"] .plan-a{opacity:.3}
+
+/* 26 커서가 왼쪽 아래 핸들을 끌며 크기를 바꾼다. 다음: 배지가 뒤집혀 27 의 TO BE 가 된다 */
+#resize-asis.on .cursor{animation:mid-drag 4.6s .6s ease-in-out}
+@keyframes mid-drag{0%{opacity:0;transform:translate(60px,60px)}12%,18%{opacity:1;transform:none}42%,50%{opacity:1;transform:translate(181px,122px)}74%,90%{opacity:1;transform:translate(524px,240px)}to{opacity:0;transform:translate(524px,240px)}}
+#resize-asis.out{background:none!important}
+#resize-asis.out :is(.k,.h,.pg){visibility:hidden}
+#resize-asis.out :is(.dark,.s28m,.size1,.size2,.size3){opacity:0;transition:opacity .4s}
+#resize-asis.out .badge{transform:rotateX(90deg);transition:transform .28s ease-in}
+#resize-tobe.flat .badge{animation:mid-flip .32s .28s ease-out backwards}
+@keyframes mid-flip{from{transform:rotateX(-90deg)}}
+
+/* 27 핸들을 끌면 캐릭터만 커지고, 흰 동그라미가 크기 아이콘을 차례로 옮겨 간다 */
+#resize-tobe .grow{transform-origin:1102px 487px}
+#resize-tobe.on[data-step="0"] .grow{animation:mid-grow 1.5s 1.8s cubic-bezier(.6,0,.2,1) backwards}
+@keyframes mid-grow{from{transform:scale(.5)}}
+#resize-tobe.on[data-step="0"] .cursor{animation:mid-pull 3.6s .9s cubic-bezier(.6,0,.2,1)}
+@keyframes mid-pull{0%{opacity:0;transform:translate(260px,-150px)}12%{opacity:1}25%{opacity:1;transform:translate(202px,-196px)}66.7%,85%{opacity:1;transform:none}to{opacity:0;transform:none}}
+#resize-tobe[data-step="1"] .knob{animation:mid-knob 4.2s .9s ease-in-out}
+@keyframes mid-knob{12%{transform:none}25%,40%{transform:translateX(132px)}55%,75%{transform:translateX(264px)}}
+
+/* 30 다음: 5분 쉬기 버튼 자리에서 주황색이 화면을 채운다 */
+#rest-setting .asis{transition:opacity .6s var(--ease)}
+#rest-setting[data-step="1"] .asis{opacity:.3}
+#rest-setting .flood{transform:scale(0)}
+#rest-setting.out{animation:mid-gone .35s .75s forwards}
+#rest-setting.out .flood{animation:mid-flood .75s cubic-bezier(.6,0,.3,1) forwards}
+@keyframes mid-flood{to{transform:scale(18)}}
+@keyframes mid-gone{to{opacity:0}}
