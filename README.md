@@ -28,6 +28,17 @@ npm run setup
 
 ## 장면 만드는 법
 
+`index.html`의 `#stage` 안에 적힌 순서가 발표 순서다. 맡은 자리(인트로 01~30, 중간 31~60, 최종 UI 61~76)에 `<section class="scene">`을 직접 쓰거나, 파일로 나눠 쓴다. 섞어 써도 된다.
+
+파일로 나누면 장표 하나가 파일 하나다. 맡은 폴더에 `.js` 파일을 만들고 아래처럼 감싼 뒤, 들어갈 자리에 `<script src="폴더/파일.js"></script>` 한 줄을 넣는다.
+
+```js
+deck.push(`
+<section class="scene" id="problem">
+  …
+</section>`);
+```
+
 장면 하나가 `<section class="scene">` 하나다. 무대는 1920×1080 고정이고 화면에 맞춰 통째로 줄어든다. 그래서 피그마 수치(px)를 그대로 쓰면 된다.
 
 ```html
@@ -57,7 +68,18 @@ npm run setup
 
 색과 글자 크기는 `deck.css` 위쪽 변수와 `t-hero` `t-title` `t-body` `t-cap` `t-num`을 쓴다. 프로토타입에서 쓰는 값 그대로라 새 색을 만들지 않는다. 한 장면에만 필요한 모양은 그 장면 `id`로 `deck.css` 아래쪽에 적는다.
 
-`index.html`의 견본 다섯 장면은 실제 장표를 넣을 때 지운다.
+### 중간 장표(31~60)에만 있는 것
+
+`class="scene middle"`인 장면에서만 켜지고 다른 장표에는 영향이 없다. 모양은 `2-middle/middle.css`, 같이 쓰는 조각은 `parts.js`(`${part.이름(...)}`), 장표별 움직임 메모는 `NOTES.md`에 있다.
+
+| 속성 | 뜻 |
+|---|---|
+| `<p class="a pg"></p>` | 쪽 번호가 자동으로 들어감. 첫 장면의 `data-no="31"`부터 센다 |
+| `data-at="0"` | 장면에 들어올 때마다 나타남 |
+| `data-fx` 추가 | `pop` `bounce` `chat` `draw` `wipe` `open` `down`. `--t`는 걸리는 시간 |
+| `data-wait` | `data-count`가 기다리는 시간(밀리초) |
+| `data-play="k"` | k번째에 영상을 처음부터 재생하고, 다른 단계에서는 멈춤 |
+| `data-out="ms"` | 다음 장표로 갈 때 앞 장표가 위에 남아 움직이는 시간 |
 
 ## 조작
 
@@ -70,6 +92,8 @@ npm run setup
 | N | 쪽 번호와 진행 막대 켜고 끄기 |
 
 주소 끝의 `#3`은 3번째 장면, `#3.2`는 그 장면의 2번째 단계다. `?static`을 붙이면 움직임 없이 끝 상태만 보여서 화면을 확인하거나 캡처할 때 편하다.
+
+마우스를 움직이면 모든 장표에서 레이저 포인터가 나오고, 2.5초 멈추면 숨는다.
 
 ## 용량 기준
 
@@ -96,9 +120,15 @@ sh scripts/optimize.sh assets/img/foo.png assets/video/bar.mov
 ## 폴더
 
 ```
-index.html      장면
+index.html      장면과 발표 순서
+2-middle/       중간 장표 30장과 middle.css
+front1.css      01~15 모양
+front2.css      16~30 모양
+back.css        61~76 모양
+parts.js        중간 장표가 같이 쓰는 조각
 deck.css        공통 모양 + 장면별 모양
 deck.js         넘기기, 단계, 이어지는 요소, 숫자 올리기
+assets/fonts    글꼴(SUIT, Pretendard, Poppins, Noto Sans KR)과 라이선스. 인터넷이 없어도 보인다
 assets/img      그림(webp, svg)
 assets/video    영상(mp4)
 scripts/        검수(check.mjs), 용량 줄이기(optimize.sh)

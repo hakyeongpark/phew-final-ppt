@@ -22,7 +22,7 @@ const IMAGE = new Set(['.webp', '.png', '.jpg', '.jpeg', '.svg', '.avif', '.gif'
 const VIDEO = new Set(['.mp4', '.webm']);
 const BANNED = new Set(['.mov', '.avi', '.psd', '.ai', '.fig', '.zip', '.pptx', '.key', '.tif', '.tiff', '.heic', '.bmp']);
 const SKIP = new Set(['.git', 'node_modules', '.github', '.githooks', 'scripts', '.vercel', '_src']);
-const NOT_DEPLOYED = new Set(['README.md', 'CLAUDE.md', 'package.json', '.gitignore', '.vercelignore']);
+const NOT_DEPLOYED = new Set(['README.md', 'CLAUDE.md', 'NOTES.md', 'package.json', '.gitignore', '.vercelignore']);
 
 const errors = [], warns = [];
 const err = m => errors.push(m), warn = m => warns.push(m);
@@ -56,8 +56,20 @@ if (total > LIMIT.total.max) err(`전체 ${size(total)} — 한도 ${size(LIMIT.
 else if (total > LIMIT.total.warn) warn(`전체 ${size(total)} — 권장 ${size(LIMIT.total.warn)}를 넘었다`);
 
 /* ── 2. 코드가 가리키는 파일이 실제로 있는지(대소문자까지) ── */
-const html = existsSync(join(ROOT, 'index.html')) ? readFileSync(join(ROOT, 'index.html'), 'utf8') : (err('index.html 이 없다'), '');
-const css = existsSync(join(ROOT, 'deck.css')) ? readFileSync(join(ROOT, 'deck.css'), 'utf8') : '';
+let html = existsSync(join(ROOT, 'index.html')) ? readFileSync(join(ROOT, 'index.html'), 'utf8') : (err('index.html 이 없다'), '');
+{ /* 장표 파일(parts.js, 2-middle/… 등)이 등록하는 실제 HTML 을 모아 index.html 과 함께 본다 */
+  const list = [...html.replace(/<!--[\s\S]*?-->/g, '').matchAll(/<script\b[^>]*\bsrc\s*=\s*["']([^"':]+\.js)["']/g)].map(m => m[1]).filter(s => s !== 'deck.js');
+  const slides = list.filter(s => s.includes('/')), deck = [];
+  try {
+    const src = list.filter(s => existsSync(join(ROOT, s))).map(s => readFileSync(join(ROOT, s), 'utf8')).join('\n');
+    new Function('deck', src)(deck);
+  } catch (e) { err(`장표 파일을 읽다가 멈췄다: ${e.message}`); }
+  if (deck.length !== slides.length) err(`장표 파일은 ${slides.length}개인데 등록된 장표는 ${deck.length}개다(파일 하나에 장표 하나)`);
+  for (const f of files) if (/^\d-[^/]+\/.+\.js$/.test(f.path) && !slides.includes(f.path)) warn(`${f.path}: index.html 목록에 없다`);
+  html += deck.join('\n');
+}
+/* index.html 이 연결한 스타일 파일을 모두 본다 */
+const css = [...html.matchAll(/<link\b[^>]*\bhref\s*=\s*["']([^"':]+\.css)["']/g)].map(m => join(ROOT, m[1])).filter(existsSync).map(f => readFileSync(f, 'utf8')).join('\n');
 const noComments = html.replace(/<!--[\s\S]*?-->/g, '');
 const refs = new Set();
 for (const m of noComments.matchAll(/\b(?:src|href|data-src|poster)\s*=\s*["']([^"'#?]+)/g)) refs.add(m[1]);

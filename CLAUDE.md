@@ -31,6 +31,8 @@
 ## 코드 모양
 
 - 빌드 없음. `index.html`, `deck.css`, `deck.js` 그대로 배포된다.
+- 장표는 `index.html`에 바로 쓰거나(01~30, 61~76) `2-middle` 안의 `.js` 파일 하나에 하나씩 쓴다(31~60). 순서는 `index.html`에 적힌 순서다.
+- 중간 장표(`class="scene middle"`)의 모양은 `2-middle/middle.css`에만 적는다. 01~15는 `front1.css`, 16~30은 `front2.css`, 61~76은 `back.css`.
 - 무대는 1920×1080 고정. 수치는 px로, 피그마 값 그대로.
 - 한 장면에만 쓰는 모양은 그 장면 `id`를 앞에 붙여 `deck.css` 아래쪽에 적는다(예: `#problem .card{…}`).
 - 파일 이름은 영문 소문자, 숫자, `-`, `_`만.
