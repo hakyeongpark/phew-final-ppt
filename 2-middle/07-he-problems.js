@@ -14,19 +14,19 @@
 다소 가리는 느낌이 있어요.`, `호흡 유도가 선택 없이 시작되고
 건너뛰는 버튼이 없어요.`],
   ];
-  const voc = (x, y, t, n) => `<div class="a p24m c4 voc" data-at="1" data-fx="chat" style="--d:${150 + 280 * n};${px(x + 40, y, 490.3, 118)};padding:25px 40px 23px;border-radius:40px 40px 40px 8px;background:var(--bg)">${t}</div>`;
+  const voc = (x, y, t, n) => `<div class="a p24m c4 voc" data-at="0" data-fx="chat" style="--d:${1050 + 280 * n};${px(x + 40, y, 490.3, 118)};padding:25px 40px 23px;border-radius:40px 40px 40px 8px;background:var(--bg)">${t}</div>`;
   deck.push(`
-<section class="scene middle" id="he-problems" data-steps="1" style="background:#F8F9FA">
+<section class="scene middle" id="he-problems" style="background:#F8F9FA">
   <p class="a k">Heuristic Evaluation</p>
   <h2 class="a h" data-at="0">프리워커를 배려하기 위한 다양한 설정/위젯/휴식UI가
-오히려 ${part.key('업무를 방해', 1, 2100)}하는 요소로 보인 점이 문제였어요.</h2>
+오히려 ${part.key('업무를 방해', 0, 3000)}하는 요소로 보인 점이 문제였어요.</h2>
   <p class="a pg"></p>
   ${cards.map(([x, tag, text, v1, v2], i) => `
   <div class="g prob" data-at="0" style="--d:${150 + 140 * i}">
     <div class="a" style="${px(x, 304, 570.3, 640)};border-radius:24px;background:#fff"></div>
     <div class="box p24s or" ${i === 2 ? 'data-fly="deadline"' : ''} style="${px(x + 40, 336)};height:67px;padding:0 24px;border-radius:16px;background:var(--orange-bg)">${tag}</div>
     <p class="a p32m c1" style="${px(x + 40, 427)}">${text}</p>
-    <p class="a p22m c4" data-at="1" data-fx="fade" style="${px(x + 40, 604)}">VoC</p>
+    <p class="a p22m c4" data-at="0" data-fx="fade" style="--d:900;${px(x + 40, 604)}">VoC</p>
     ${voc(x, 660, v1, 2 * i)}${voc(x, 794, v2, 2 * i + 1)}
   </div>`).join('')}
 </section>`);

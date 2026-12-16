@@ -43,6 +43,8 @@
 /* ───── 62, 63 흐름도 ───── */
 #s62 .glow{top:489px}
 #s63 .glow{top:438px}
+/* 62·63은 조금 빠르게: 따로 정하지 않은 움직임도 0.42초로 */
+#s62,#s63{--t:420ms}
 :is(#s62,#s63) :is(.nd,.lb,.work,.chat,.it,.dia,.ls){position:absolute}
 :is(#s62,#s63) .nd{border-radius:18px}
 :is(#s62,#s63) .nd p{position:absolute;left:0;width:100%;text-align:center;white-space:nowrap}
@@ -107,7 +109,7 @@
 #s65 .ex{border-radius:32px;background:#2e3135}
 #s65 .sm{font:600 24px/1.45 Pretendard;letter-spacing:-.02em;color:#ff8b24;white-space:nowrap}
 #s65 .lg{left:0;width:100%;text-align:center;font:500 36px/1.45 Pretendard;letter-spacing:-.02em;color:#fff}
-#s65.on .ex.in .plus{animation:s65-plus .7s var(--ease) .6s}
+#s65.on .ex.in .plus{animation:s65-plus .7s var(--ease) 2.2s}
 @keyframes s65-plus{45%{transform:scale(1.9)}}
 
 /* ───── 66 ───── */
