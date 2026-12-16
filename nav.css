@@ -1,20 +1,27 @@
 /* 위쪽 메뉴. 평소에는 화면 위로 숨어 있다 */
 #nav{position:absolute;left:80px;top:40px;width:1760px;height:75px;z-index:20;transform:translateY(-135px);opacity:0;visibility:hidden;pointer-events:none;transition:transform .45s var(--ease),opacity .3s,visibility 0s .45s}
 #nav.show,#nav:has(:focus-visible){transform:none;opacity:1;visibility:visible;transition:transform .45s var(--ease),opacity .3s}
-#nav :is(.tabs,.now,.list){position:absolute;background:#fff;filter:drop-shadow(0 0 20px rgba(34,40,49,.08));pointer-events:none}
-#nav.show :is(.tabs,.now),#nav.open .list{pointer-events:auto}
+#nav :is(.tabs,.now,.list){position:absolute;background:#fff;box-shadow:0 0 40px rgba(34,40,49,.08)}
+#nav.show :is(.tabs,.now),#nav .open .list{pointer-events:auto}
 #nav button{border:0;margin:0;background:none;font:500 20px/1.35 Pretendard;letter-spacing:-.4px;color:#757a88;white-space:nowrap}
+#nav button:hover{color:#2a3143}
 #nav .tabs{left:50%;top:0;transform:translateX(-50%);display:flex;padding:8px;border-radius:999px}
-#nav .tabs button{padding:16px 40px;border-radius:999px}
-#nav .tabs button:hover{color:#2a3143}
-#nav .tabs button.on{background:#f5f6fa;color:#2a3143}
-#nav .now{right:0;top:0;width:186px;height:75px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:999px}
-#nav .now span{width:80px;text-align:left}
-#nav .now svg{transition:transform .3s var(--ease)}
-#nav.open .now svg{transform:rotate(180deg)}
-#nav .list{right:0;top:91px;width:340px;padding:16px;border-radius:32px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:transform .3s var(--ease),opacity .2s,visibility 0s .3s}
-#nav.open .list{transform:none;opacity:1;visibility:visible;transition:transform .3s var(--ease),opacity .2s}
-#nav .list button{display:flex;justify-content:space-between;width:100%;padding:10px 20px;border-radius:999px}
-#nav .list .big{color:#2a3143}
-#nav .list .small{padding:6px 20px 6px 36px}
-#nav .list button:hover{background:#f5f6fa;color:#2a3143}
+#nav .tab{position:relative}
+#nav .tab .top{display:flex;align-items:center;gap:8px;height:59px;padding:0 40px;border-radius:999px}
+#nav .tab.on .top{background:#f5f6fa;color:#2a3143}
+#nav .tab:not(.on) svg{display:none}
+#nav .now{right:0;top:0;width:186px;height:75px;border-radius:999px}
+#nav .now .top{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:100%}
+#nav .now .top span{width:80px;text-align:left}
+#nav svg{transition:transform .3s var(--ease)}
+#nav .open svg{transform:rotate(180deg)}
+
+/* 펼친 목록: 탭 아래에는 소제목, 쪽 번호 아래에는 모든 쪽 */
+#nav .list{left:50%;top:83px;min-width:300px;padding:12px;border-radius:32px;transform:translate(-50%,-12px);opacity:0;visibility:hidden;pointer-events:none;transition:transform .3s var(--ease),opacity .2s,visibility 0s .3s}
+#nav .open .list{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .3s var(--ease),opacity .2s}
+#nav .list button{display:flex;justify-content:space-between;gap:32px;width:100%;padding:12px 20px;border-radius:999px}
+#nav .list .n{color:#bcc1cc}
+#nav .list button:is(:hover,.cur){background:#f5f6fa;color:#2a3143}
+#nav .pages{top:91px;left:auto;right:0;min-width:0;width:260px;max-height:720px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;transform:translateY(-12px)}
+#nav .open .pages{transform:none}
+#nav .pages p{margin:0;padding:18px 20px 6px;font:500 16px/1.35 Pretendard;letter-spacing:-.32px;color:#bcc1cc}
