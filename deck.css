@@ -1,3 +1,15 @@
+/* 글꼴은 프로젝트 안에 있다(인터넷이 끊겨도 열리게) */
+@font-face{font-family:SUIT;font-weight:400;font-display:block;src:url(assets/fonts/suit-regular.woff2) format('woff2')}
+@font-face{font-family:SUIT;font-weight:500;font-display:block;src:url(assets/fonts/suit-medium.woff2) format('woff2')}
+@font-face{font-family:SUIT;font-weight:600;font-display:block;src:url(assets/fonts/suit-semibold.woff2) format('woff2')}
+@font-face{font-family:SUIT;font-weight:700;font-display:block;src:url(assets/fonts/suit-bold.woff2) format('woff2')}
+@font-face{font-family:SUIT;font-weight:800;font-display:block;src:url(assets/fonts/suit-extrabold.woff2) format('woff2')}
+@font-face{font-family:SUIT;font-weight:900;font-display:block;src:url(assets/fonts/suit-heavy.woff2) format('woff2')}
+@font-face{font-family:Pretendard;font-weight:400;font-display:block;src:url(assets/fonts/pretendard-regular.woff2) format('woff2')}
+@font-face{font-family:Pretendard;font-weight:500;font-display:block;src:url(assets/fonts/pretendard-medium.woff2) format('woff2')}
+@font-face{font-family:Pretendard;font-weight:600;font-display:block;src:url(assets/fonts/pretendard-semibold.woff2) format('woff2')}
+@font-face{font-family:Pretendard;font-weight:700;font-display:block;src:url(assets/fonts/pretendard-bold.woff2) format('woff2')}
+
 /* 색·글꼴은 phew 프로토타입에서 쓰는 값 그대로. 새 값을 만들지 말고 여기 변수만 쓴다 */
 :root{
   --ink:#222831; --ink2:#4C5561; --ink3:#646D79; --mute:#A7ADB8;

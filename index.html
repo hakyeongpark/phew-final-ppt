@@ -5,63 +5,52 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>phew · 기말 발표</title>
 <link rel="icon" href="assets/favicon.svg">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css">
 <link rel="stylesheet" href="deck.css">
+<link rel="stylesheet" href="2-middle/middle.css">
 </head>
 <body>
+<!-- 장표 파일(.js)은 아래에 적힌 그 자리에 장면이 되어 들어간다. <section class="scene"> 을 직접 써도 된다. 위에서 아래가 발표 순서 -->
+<script>const deck = { push: html => document.currentScript.insertAdjacentHTML('beforebegin', html) };</script>
+<script src="parts.js"></script>
 <main id="stage">
 
-  <!-- 아래 다섯 장면은 쓰는 법을 보여 주는 견본이다. 피그마 장표가 나오면 지우고 실제 장면으로 바꾼다 -->
+  <!-- 1. 인트로 01~30: 이 줄을 지우고 여기에 넣는다 -->
+  <script src="1-intro/01-ready.js"></script>
 
-  <!-- 견본 1: 표지. 주황 점은 다음 장면으로 이어진다(data-fly) -->
-  <section class="scene" id="cover">
-    <div class="pad center">
-      <img src="assets/logo.svg" alt="phew" width="240" height="96">
-      <h1 class="t-hero">견본 표지</h1>
-      <p class="t-body">→ 키나 화면을 눌러 넘긴다</p>
-      <i class="sample-dot" data-fly="dot"></i>
-    </div>
-  </section>
+  <!-- 2. 중간 31~60 -->
+  <script src="2-middle/01-evaluation.js"></script>
+  <script src="2-middle/02-wireframe.js"></script>
+  <script src="2-middle/03-midfi.js"></script>
+  <script src="2-middle/04-process.js"></script>
+  <script src="2-middle/05-he.js"></script>
+  <script src="2-middle/06-he-score.js"></script>
+  <script src="2-middle/07-he-problems.js"></script>
+  <script src="2-middle/08-he-deadline.js"></script>
+  <script src="2-middle/09-he-start.js"></script>
+  <script src="2-middle/10-he-widget.js"></script>
+  <script src="2-middle/11-ut1.js"></script>
+  <script src="2-middle/12-ut1-app.js"></script>
+  <script src="2-middle/13-ut1-photo.js"></script>
+  <script src="2-middle/14-ut1-result.js"></script>
+  <script src="2-middle/15-ut1-screens.js"></script>
+  <script src="2-middle/16-character.js"></script>
+  <script src="2-middle/17-widget.js"></script>
+  <script src="2-middle/18-short-rest.js"></script>
+  <script src="2-middle/19-long-rest.js"></script>
+  <script src="2-middle/20-ut2.js"></script>
+  <script src="2-middle/21-ab-task.js"></script>
+  <script src="2-middle/22-ab-result.js"></script>
+  <script src="2-middle/23-ut2-photo.js"></script>
+  <script src="2-middle/24-ab-start.js"></script>
+  <script src="2-middle/25-ab-widget.js"></script>
+  <script src="2-middle/26-resize-asis.js"></script>
+  <script src="2-middle/27-resize-tobe.js"></script>
+  <script src="2-middle/28-ab-short.js"></script>
+  <script src="2-middle/29-ab-long.js"></script>
+  <script src="2-middle/30-rest-setting.js"></script>
 
-  <!-- 견본 2: 단계별로 나타나기. data-steps 만큼 눌러야 다음 장면으로 간다 -->
-  <section class="scene" id="steps" data-steps="3">
-    <div class="pad">
-      <i class="sample-dot" data-fly="dot" style="width:64px;height:64px;display:block;margin-bottom:40px"></i>
-      <h2 class="t-title">한 번 누를 때마다 <span class="pt">하나씩</span> 나타난다</h2>
-      <div class="sample-row">
-        <div class="sample-card" data-at="1"><p class="t-cap">data-at="1"</p><p class="t-body">아래에서 올라옴</p></div>
-        <div class="sample-card" data-at="2" data-fx="scale"><p class="t-cap">data-at="2" data-fx="scale"</p><p class="t-body">커지며 나타남</p></div>
-        <div class="sample-card" data-at="3" data-fx="blur"><p class="t-cap">data-at="3" data-fx="blur"</p><p class="t-body">흐렸다가 또렷해짐</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 견본 3: 숫자 올리기 -->
-  <section class="scene dark" id="number" data-steps="1">
-    <div class="pad center">
-      <p class="t-cap" style="color:var(--mute)">data-count</p>
-      <div class="t-num pt"><span data-count="100">0</span>%</div>
-      <p class="t-body" style="color:#fff" data-at="1">견본 숫자다. 실제 수치는 출처와 함께 넣는다</p>
-    </div>
-  </section>
-
-  <!-- 견본 4: 앞 내용이 사라지고 다음 내용으로 바뀌기(data-until) -->
-  <section class="scene" id="swap" data-steps="1">
-    <div class="pad center">
-      <h2 class="t-title" data-until="1" data-fx="fade">먼저 보이는 문장</h2>
-      <h2 class="t-title pt" data-at="1" style="position:absolute">바뀐 뒤의 문장</h2>
-    </div>
-  </section>
-
-  <!-- 견본 5: 그림·영상 넣는 법. src 대신 data-src를 쓰면 이 장면 근처에서만 불러온다
-       <img class="fill" data-src="assets/img/파일.webp" alt="" width="1920" height="1080">
-       <video class="fill" data-src="assets/video/파일.mp4" data-autoplay muted playsinline loop preload="none"></video> -->
-  <section class="scene dark" id="media">
-    <div class="pad center">
-      <h2 class="t-title">그림은 webp, 영상은 mp4</h2>
-      <p class="t-body" style="color:var(--mute)">올리기 전에 npm run check 로 용량을 확인한다</p>
-    </div>
-  </section>
+  <!-- 3. 최종 UI 61~76: 이 줄을 지우고 여기에 넣는다 -->
+  <script src="3-final-ui/01-ready.js"></script>
 
   <div id="bar"></div>
   <div id="no"></div>
