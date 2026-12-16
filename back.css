@@ -146,17 +146,7 @@
 /* ───── 71 ───── */
 #s71 .scr{position:absolute;overflow:hidden;border-radius:15.27px;background:#fff}
 #s71 .scr::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1.53px #bbb}
-#s71 .scr i{position:absolute}
-#s71 .green{left:-200.68px;top:0;width:699.25px;height:437.03px;box-shadow:inset 0 0 58.27px -.49px rgba(43,250,191,.38)}
-#s71 .light{left:-201.66px;top:0;width:699.29px;height:118px;background:linear-gradient(rgba(255,224,191,.4),rgba(255,237,217,0))}
-#s71 .beam{border-radius:3px;background:linear-gradient(#fff,rgba(255,255,255,0))}
-#s71 .shade{left:-202.06px;top:0;width:701.88px;height:438.67px;box-shadow:inset 0 0 58.49px 15.6px rgba(0,0,0,.4)}
-#s71.on .scr.in .green{animation:s71-breathe 3.2s ease-in-out infinite alternate}
-@keyframes s71-breathe{to{opacity:.35;transform:scale(1.05)}}
-#s71 .rays{position:absolute;inset:0;opacity:0;transform:translateY(-118px)}
-#s71 .scr.in .rays{opacity:1;transform:none;transition:opacity 1.2s .5s,transform 1.6s var(--ease) .5s}
-#s71 .shade{opacity:0}
-#s71 .scr.in .shade{opacity:1;transition:opacity 1.6s .6s}
+#s71 .scr .im{left:0;top:0;width:100%;height:100%;object-fit:cover}
 #s71 .cap{position:absolute;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;color:#fff}
 #s71 .cap h3{height:51px;border:1px solid #f9fafb;border-radius:14px;font:600 22px/49px Pretendard;letter-spacing:-.02em;color:#f9fafb}
 #s71 .cap p{font:400 20px/1.5 Pretendard;letter-spacing:-.02em;white-space:nowrap}

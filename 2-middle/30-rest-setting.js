@@ -9,11 +9,13 @@ deck.push(`
     ${part.ab(64, 304, 'AS IS', 'a', `다양한 휴식 선택지를 주면
 사용자가 자유롭게 선택할 거라고 생각했지만,`)}
     ${part.img('mid-30-asis', 64, 424, 856, 608, 'border-radius:24px')}
+    ${part.clip('mid-30-asis', 64, 424, 856, 608, 0, 'border-radius:24px')}
   </div></div>
   <div class="g tobe" data-at="1" style="--d:200">
     ${part.ab(1000, 305, 'TO BE', 'b', `휴식을 시작하는 데에 방해되지 않도록,
 최대한 간단한 과정이 중요했어요.`)}
     ${part.img('mid-30-tobe', 1000, 424, 856, 608, 'border-radius:24px')}
+    ${part.clip('mid-30-tobe', 1000, 424, 856, 608, 1, 'border-radius:24px')}
     <i class="dot flood" style="${px(1328, 780, 200, 200)};background:var(--orange2)"></i>
   </div>
 </section>`);

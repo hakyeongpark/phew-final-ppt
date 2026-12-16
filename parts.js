@@ -6,6 +6,10 @@ const part = {
   img: (name, x, y, w, h, css = '') =>
     `<img class="a" data-src="assets/img/${name}.webp" alt="" width="${w}" height="${h}" style="${px(x, y, w, h)};${css}">`,
 
+  /* 프로토타입 녹화. k단계에서 처음부터 재생된다. 같은 자리에 part.img 를 먼저 깔아 두면 불러오는 동안 그 그림이 보인다 */
+  clip: (name, x, y, w, h, k, css = '', loop = true) =>
+    `<video class="a" data-src="assets/video/${name}.mp4" data-play="${k}" muted${loop ? ' loop' : ''} playsinline preload="auto" style="${px(x, y, w, h)};object-fit:cover;${css}"></video>`,
+
   /* k단계에서 색이 켜지는 글자. d = 늦추기(ms) */
   key: (text, k, d, color = 'or') => `<span class="key" style="--d:${d}"><i>${text}</i><b class="${color}" data-at="${k}" data-fx="fade" style="--d:${d}">${text}</b></span>`,
 

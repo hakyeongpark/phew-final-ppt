@@ -147,6 +147,11 @@
 .middle[data-ab] .plan-a{transition:opacity .6s var(--ease)}
 .middle[data-ab][data-step="1"] .plan-a{opacity:.3}
 
+/* 29 영상에서 제안 카드가 뜬 뒤에 근거 줄을 짚는다 */
+#ab-long .hot{opacity:0}
+#ab-long[data-step="1"] .hot{opacity:1;transition:opacity .5s 4.4s}
+#ab-long.still .hot{transition:none}
+
 /* 26 커서가 왼쪽 아래 핸들을 끌며 크기를 바꾼다. 다음: 배지가 뒤집혀 27 의 TO BE 가 된다 */
 #resize-asis.on .cursor{animation:mid-drag 4.6s .6s ease-in-out}
 @keyframes mid-drag{0%{opacity:0;transform:translate(60px,60px)}12%,18%{opacity:1;transform:none}42%,50%{opacity:1;transform:translate(181px,122px)}74%,90%{opacity:1;transform:translate(524px,240px)}to{opacity:0;transform:translate(524px,240px)}}
