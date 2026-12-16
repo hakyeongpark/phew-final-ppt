@@ -41,6 +41,11 @@ body{font-family:SUIT,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var
 .flier{position:absolute;z-index:5;margin:0;transform-origin:0 0;transition:transform var(--fly,800ms) var(--ease);pointer-events:none}
 .hold{visibility:hidden !important}
 
+/* 레이저 포인터 커서. 모든 장표에서 켜지고, 링크나 버튼 위에서도 화살표 대신 보인다 */
+#laser{position:fixed;left:-11px;top:-11px;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,#fff 0 18%,var(--orange) 42%,rgba(255,100,10,.35) 62%,rgba(255,100,10,0) 100%);z-index:99;pointer-events:none;opacity:0;transition:opacity .25s}
+#laser.on{opacity:1}
+.laser,.laser *{cursor:none !important}
+
 /* 쪽 번호와 진행 막대. N 키로 켜고 끈다 */
 #bar{position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--orange);z-index:9;transition:width .4s var(--ease);opacity:0}
 #no{position:absolute;right:40px;bottom:32px;z-index:9;font-size:20px;font-weight:600;color:var(--mute);opacity:0}

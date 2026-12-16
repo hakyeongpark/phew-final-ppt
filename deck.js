@@ -6,7 +6,7 @@
    - 그림·영상: src 대신 data-src를 쓰면 그 장면 근처에 왔을 때만 불러온다
    - 장표 파일: .js 파일 하나에 장표 하나. deck.push(`<section …>`) 로 쓰면 index.html 에 적힌 그 자리에 들어간다
    - 아래는 class="scene middle" 인 장면에서만 쓴다(모양은 2-middle/middle.css)
-     · 들어올 때마다 등장이 처음부터 나온다. 어디를 눌러도 다음으로 간다. 커서는 레이저 포인터
+     · 들어올 때마다 등장이 처음부터 나온다
      · 쪽 번호: <p class="a pg"></p> 에 자동으로 채운다. data-no="31" 을 주면 거기부터 31, 32… 로 센다
      · data-count 에 data-wait(기다리는 시간, 밀리초), 영상에 data-play="k"(k단계에서 처음부터 재생, loop 를 같이 주면 반복)
      · data-out="밀리초": 다음 장표로 갈 때 그동안 .out 이 붙어 새 장표 위에 남는다
@@ -176,7 +176,6 @@
         prev.classList.add('out'); next.classList.add('flat');
         outs = setTimeout(clearOut, +prev.dataset.out);
       }
-      document.documentElement.classList.toggle('laser', own(next) && !STATIC);
       cur = i;
       if (own(next)) enter(prev, next, k);
       else {
@@ -212,16 +211,17 @@
     else if (k === 'n' || k === 'N') document.documentElement.classList.toggle('hud');
   });
 
-  /* 화면 왼쪽 1/4을 누르면 뒤로, 나머지는 앞으로. 중간 장표는 어디를 눌러도 앞으로. 조작이 필요한 요소에는 data-nonav */
+  /* 화면 왼쪽 1/4을 누르면 뒤로, 나머지는 앞으로. 조작이 필요한 요소에는 data-nonav */
   addEventListener('click', e => {
     if (e.target.closest('a,button,input,video[controls],[data-nonav]')) return;
-    e.clientX < innerWidth / 4 && !own(scenes[cur]) ? back() : fwd();
+    e.clientX < innerWidth / 4 ? back() : fwd();
   });
 
   /* 레이저 포인터 커서. 2.5초 멈추면 숨는다 */
   if (!STATIC) {
     const laser = document.body.appendChild(document.createElement('div'));
     laser.id = 'laser';
+    document.documentElement.classList.add('laser');
     let idle;
     addEventListener('pointermove', e => {
       if (e.pointerType === 'touch') return;

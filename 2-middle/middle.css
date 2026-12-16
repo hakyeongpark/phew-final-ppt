@@ -14,11 +14,6 @@
 /* 뒤로 와서 끝 단계부터 보일 때. 모든 움직임은 끝난 모습이 기본 스타일이어야 한다 */
 .middle.still *{animation:none !important}
 
-/* 레이저 포인터 같은 커서. 중간 장표에서만 켜진다(html.laser) */
-#laser{position:fixed;left:-11px;top:-11px;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,#fff 0 18%,var(--orange) 42%,rgba(255,100,10,.35) 62%,rgba(255,100,10,0) 100%);z-index:99;pointer-events:none;opacity:0;transition:opacity .25s}
-.laser #laser.on{opacity:1}
-.laser body{cursor:none}
-
 /* 옮겨 가는 요소를 잠깐 담는 자리 */
 .fliers{position:absolute;inset:0;z-index:5;pointer-events:none}
 
