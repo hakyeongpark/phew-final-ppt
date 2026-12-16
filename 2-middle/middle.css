@@ -102,7 +102,7 @@
 
 /* 04 2차 UT 점에서 퍼지는 파동 한 번 */
 #process .wave{opacity:0;border:4px solid var(--orange2)}
-#process .wave.in{animation:mid-wave 1.3s .95s ease-out}
+#process .wave.in{animation:mid-wave 1.3s 5.85s ease-out}
 @keyframes mid-wave{from{opacity:.8;transform:scale(.5)}to{opacity:0;transform:scale(3.4)}}
 
 /* 06 오각형은 가운데에서 펼쳐진다. 1단계에서 낮은 두 항목만 남기고 흐리게 */
