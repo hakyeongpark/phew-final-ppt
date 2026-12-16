@@ -121,10 +121,27 @@
 
 /* ───── 69, 70 ───── */
 #s69 .tag{position:absolute;display:flex;align-items:center;justify-content:center;background:#ff9436;font:600 20px/24px Pretendard;color:#fff}
-#s69 .grow{transform-origin:0 0}
-#s69 .grow[data-at].in{transition:transform var(--t) cubic-bezier(.5,0,.15,1),opacity 1ms}
-#s69 .from{transition:opacity .2s}
-#s69 .in .from{opacity:0;transition:opacity .22s .04s}
+/* 클릭하면: 앞 위젯이 복제돼 다음 자리로 이동(0~0.65초) → 탭의 동그라미가 다음 칸으로(0.6~0.95초) → 위젯이 커짐(0.85~1.6초) */
+#s69 .one.in{transition:opacity 1ms}
+#s69 :is(.wg,.tb,.kn){position:absolute;transform-origin:0 0}
+#s69 .old{opacity:0}
+#s69 .w1 .im{border-radius:16px}
+#s69 .w2 .im{border-radius:16px}
+#s69 .in .w1{animation:s69-w1 1.6s both}
+#s69 .in .w2{animation:s69-w2 1.6s both}
+#s69 .in .t1{animation:s69-t1 .65s cubic-bezier(.45,0,.15,1) both}
+#s69 .in .t2{animation:s69-t2 .65s cubic-bezier(.45,0,.15,1) both}
+#s69 .in .kn{animation:s69-kn .35s cubic-bezier(.45,0,.15,1) .6s both}
+#s69 .in .kn .old{animation:s69-out .18s linear .68s both}
+#s69 .in .wg .old{animation:s69-out 1ms linear 1.07s both}
+#s69 .in .wg .new{animation:s69-in .2s linear .86s both}
+@keyframes s69-w1{0%{transform:translate(-212px,201.5px) scale(.43672,.29128);animation-timing-function:cubic-bezier(.45,0,.15,1)}40.6%,53%{transform:translate(71.2px,321.4px) scale(.60529,.40371);animation-timing-function:cubic-bezier(.45,0,.1,1)}100%{transform:none}}
+@keyframes s69-w2{0%{transform:translate(-422px,0) scale(.44328,.99263);animation-timing-function:cubic-bezier(.45,0,.15,1)}40.6%,53%{transform:translate(225.75px,4px) scale(.44328,.99263);animation-timing-function:cubic-bezier(.45,0,.1,1)}100%{transform:none}}
+@keyframes s69-t1{0%{transform:translate(-296px,-178px) scale(.7213)}}
+@keyframes s69-t2{0%{transform:translate(-647.5px,-2.5px)}}
+@keyframes s69-kn{0%{transform:translateX(-39.7px)}}
+@keyframes s69-out{0%{opacity:1}}
+@keyframes s69-in{0%{opacity:0}}
 
 /* ───── 71 ───── */
 #s71 .scr{position:absolute;overflow:hidden;border-radius:15.27px;background:#fff}
