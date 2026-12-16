@@ -127,6 +127,7 @@ front2.css      16~30 모양
 back.css        61~76 모양
 parts.js        중간 장표가 같이 쓰는 조각
 deck.css        공통 모양 + 장면별 모양
+nav.js, nav.css 화면 위쪽에 마우스를 올리면 내려오는 목차
 deck.js         넘기기, 단계, 이어지는 요소, 숫자 올리기
 assets/fonts    글꼴(SUIT, Pretendard, Poppins, Noto Sans KR)과 라이선스. 인터넷이 없어도 보인다
 assets/img      그림(webp, svg)
